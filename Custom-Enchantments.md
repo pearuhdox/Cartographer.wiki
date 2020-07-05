@@ -1,6 +1,10 @@
 **Custom Enchantments** is a module provided in Cartographer. It adds a plethora of new enchantments to armor, tools, weapons, and held items. This wiki page will not only detail how each custom enchantment works, but also detail how to apply them to items.
+
+***
+
 # Limitations
 Currently, Custom Enchantments have notable limitations with vanilla Minecraft systems. The biggest limitations are that Custom Enchantments do not act like vanilla enchantments in Anvils. Custom Enchantments can not be further improved or added to items by combining them together in an anvil. Additionally, Custom Enchantments will not appear on items when using the Enchanting Table.
+
 
 # Advancement Handbook
 Custom Enchantments features its own Advancement tab, known as the "Enchantment Handbook". This serves as an in-game guide for players to learn what each enchantment does. Advancements in this tab unlock when a player picks up an item with any (supported) level of a custom enchantment on it.
