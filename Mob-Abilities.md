@@ -7,7 +7,9 @@ To apply a custom ability to a mob, it simply needs to be given an entity tag co
 Additionally, if it is an "active" ability, it will need to be given the tag "has_active".
 
 Examples:
+
 `summon zombie ~ ~1 ~ {Tags:["breaker"]}` summons a basic zombie with the "breaker" ability.
+
 `summon zombie ~ ~1 ~ {Tags:["flame_nova","has_active"]}` summons a basic zombie with the "flame nova" ability. ("has_active" must also be applied, as this is an active ability.)
 
 A mob may only have one "Active" ability at a time.
