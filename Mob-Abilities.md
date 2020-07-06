@@ -20,6 +20,8 @@ A mob can have as many "Passive" abilities as you want.
 ## Active
 Active abilities are abilities that have a cooldown and telegraphed attack. While enemies are telegraphing an active ability, they receive Glowing.
 
+A mob will only use its active attack if the cooldown is finished, and if there is a nearby player in **Survival** mode. ("Nearby" is dependent on the ability, but in all cases, "nearby" exceeds the range of the attack.)
+
 ### Ambush
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ambush","has_active"]}`
 
