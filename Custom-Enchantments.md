@@ -56,7 +56,7 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 **Description:** The holder/wearer can jump an additional 1 block higher per level. (Up to a total of 5 more blocks).
 
 ### Aquadynamic
-**Custom Tag:** `{Adrenaline:1}`
+**Custom Tag:** `{Aquadynamic:1}`
 
 **Maximum Supported Level:** 1
 
