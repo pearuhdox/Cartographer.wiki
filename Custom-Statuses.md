@@ -1,5 +1,3 @@
-_This page and module are currently not finished, and will be updated as development continues._
-
 **Custom Statuses** is a module provided in Cartographer. It adds new status effects or modifies existing ones, which can be applied to mobs. Custom Enchantments utilizes its features, and without this module, several enchantments in Custom Enchantments will not function.
 # Statuses
 ## Blindness
