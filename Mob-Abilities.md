@@ -1,6 +1,11 @@
 **Mob Abilities** is a module provided in Cartographer. It adds custom ability attacks which can be applied to mobs, which makes them more dangerous. This wiki page will explain what each ability does, as well as how to apply abilities to mobs.
 # Getting Started
-Before getting started with mob abilities, it is important to set the scoreboard objective "helper_diff" to either 1, 2, or 3. Short for "Helper Difficulty" this is a scoreboard that controls how frequently mobs can use abilities, and how many mobs can use abilities at the same time. The higher the value is set, the more frequently mobs can attack with their custom abilities. A score of 1 is balanced around Easy difficulty, 2 for Normal difficulty, and 3 for Hard difficulty.
+Before getting started with mob abilities, it is important to set the scoreboard objective "helper_diff" to either 1, 2, 3, 4, or 5. Short for "Helper Difficulty" this is a scoreboard that controls how frequently mobs can use abilities, and how many mobs can use abilities at the same time. The higher the value is set, the more frequently mobs can attack with their custom abilities. A score of 1 is balanced around Easy difficulty, 2 for Normal difficulty, and 3 for Hard difficulty. While scores 4 and 5 exist, they are not recommended, nor balanced around.
+
+The number of attacks that can occur in quick succession is equal to the helper_diff score. So with a helper difficulty score of 2, only 2 attacks can be used in quick succession.
+
+In multiplayer, this value scales per nearby player. If 2 players are grouped together, nearby mobs can cast up to 4 abilities in quick succession.
+
 # Applying A Custom Ability to a Mob
 To apply a custom ability to a mob, it simply needs to be given an entity tag corresponding to the ability's name.
 
@@ -20,7 +25,7 @@ A mob can have as many "Passive" abilities as you want.
 ## Active
 Active abilities are abilities that have a cooldown and telegraphed attack. While enemies are telegraphing an active ability, they receive Glowing.
 
-A mob will only use its active attack if the cooldown is finished, and if there is a nearby player in **Survival** mode. ("Nearby" is dependent on the ability, but in all cases, "nearby" exceeds the range of the attack.)
+A mob will only use its active attack if the cooldown is finished, and if there is a nearby player in **Survival** mode. ("Nearby" is dependent on the ability, but in all cases, "nearby" exceeds the range of the attack.) When a mob checks if it can use an ability, it also checks if it can see the player. If it cannot see the nearest player (the target) it will not begin the attack.
 
 ### Ambush
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ambush","has_active"]}`
@@ -57,6 +62,13 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Effect:** The enemy shouts, and after a brief delay, creates two copies of itself. These copies replicate held items and armor. Copies are spawned with 5 health and vanish after existing for 10 seconds. Currently, only Zombies, Husks, Drowned, Skeletons, Strays, Wither Skeletons, Pillagers, and Vindicators can have Duplicator.
 
+### Fireball
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["fireball","has_active"]}`
+
+**Cooldown:** 10 Seconds
+
+**Effect:** The enemy charges up, and after a delay, shoots a fireball aimed at the nearest player. When the projectile collides with a block, it explodes. The projectile deals equivalent damage and destruction to a Ghast fireball.
+
 ### Flame Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["flame_nova","has_active"]}`
 
@@ -90,7 +102,7 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 12 Seconds
 
-**Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser deals 12 damage if it connects with a player. The laser can be blocked by moving out of line of sight of the enemy.
+**Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser casts an explosion at the end of it, dealing 18 damage and knocking entities back. The laser can be blocked by moving out of line of sight of the enemy, exploding instead at the obstruction. The explosion can break blocks.
 
 ### Magic Missile
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["magic_missile","has_active"]}`
@@ -106,12 +118,26 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Effect:** The enemy growls and leaps into the air. When it lands, it smashes the ground in front of it, dealing 8 damage to players caught in the blast, and inflicting them with Slowness III for 5 seconds.
 
+### Soulfire Nova
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["soulfire_nova","has_active"]}`
+
+**Cooldown:** 10 Seconds
+
+**Effect:** The enemy charges up, and after a delay, releases a burst of soul flames all around it. Players within the burst take 8 damage, and if a player is hit, the casting mob heals 8 health.
+
 ### Sweep
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["sweep","has_active"]}`
 
 **Cooldown:** 10 Seconds
 
 **Effect:** The enemy pauses and readies an attack. After a brief delay, it slashes a wide arc in front and around it, dealing 8 damage, and inflicing Weakness III for 5 seconds.
+
+### Trapper
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["trapper","has_active"]}`
+
+**Cooldown:** 10 Seconds
+
+**Effect:** The enemy charges up, and after a delay, releases a cone burst of 5 trap projectiles aimed behind the player. These projectiles arm when they hit the ground, creating fields of Slowness III and Instant Damage I.
 
 ### Venom Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["venom_nova","has_active"]}`
@@ -149,6 +175,31 @@ Death abilities are abilities that trigger when the enemy is killed. Enemies wit
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["pyromania"]}`
 
 **Effect:** When the enemy dies, they drop a lava source block where they die.
+
+### Spectral
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["spectral"]}`
+
+**Effect:** When the enemy dies, they spawn in a Spectre where they die. Spectres are high damage enemies, faster movement speed, and the "Ambush" ability.
+
+### Brutal Blood
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["brutal_blood"]}`
+
+**Effect:** When the enemy dies, all enemies within 16 blocks gain +1 Melee Attack Damage, and are healed 4 health. This buff can stack, but caps at +5 Attack Damage.
+
+### Relentless Blood
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["relentless_blood"]}`
+
+**Effect:** When the enemy dies, all enemies within 16 blocks gain +10% Movement Sppeed, and are healed 4 health. This buff can stack, but caps at +50% Movement Speed.
+
+### Devious Blood
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["devious_blood"]}`
+
+**Effect:** When the enemy dies, all enemies within 16 blocks have their cooldown reset, and are healed 4 health. If an enemy would have their cooldown reset, but they do not have an active ability, they instead receive 10 seconds of Speed I.
+
+### Sacrificial Blood
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["sacrificial_blood"]}`
+
+**Effect:** When the enemy dies, all enemies within 16 blocks gain a 4 health Absorption shield, and are healed 4 health. Absorption Shields cannot be stacked.
 
 ## Passive
 Passive abilities are abilities that trigger and affect the enemy at all times.
