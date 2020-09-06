@@ -7,9 +7,7 @@ Currently, Custom Enchantments have notable limitations with vanilla Minecraft s
 
 
 # Advancement Handbook
-Custom Enchantments features its own Advancement tab, known as the "Enchantment Handbook". This serves as an in-game guide for players to learn what each enchantment does. Advancements in this tab unlock when a player picks up an item with any (supported) level of a custom enchantment on it.
-
-_Currently, this feature is not fully implemented, nor is it accurate for each enchantment. This is a noted issue for future releases of Custom Enchantments._
+Custom Enchantments features its own Advancement handbook page, known as "Arcane Notes". This serves as an in-game guide for players to learn what each enchantment does. Advancements in this tab unlock when a player picks up an item with any (supported) level of a custom enchantment on it.
 
 # Applying Enchantments to Items
 Each enchantment is tracked via a custom NBT tag placed on an item.
@@ -31,7 +29,11 @@ You can also add these custom enchantments using [MCStacker](https://mcstacker.n
 
 If a number or tag is placed on an item that is not supported, enchantments will not work properly (or at all).
 
-_A more user-friendly system to add custom enchantments to items is currently in active development for future versions of Cartographer._
+_A more user-friendly system to add custom enchantments to items is currently in active development for future versions of Cartographer. It is planned for version 1.2._
+
+# Vanilla Modifications
+Cartographer makes some modifications to existing enchantments:
+- Flame will now work on Crossbows it is applied to. _(This is currently the only vanilla tweak made by Custom Enchantments)_
 
 # Enchantment Descriptions
 This is a list of all custom enchantments currently included in **Cartographer - Custom Enchantments**. Each description will provide its custom tag, maximum supported level, and a description of what the enchantment does.
@@ -84,19 +86,19 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Description:** The holder/wearer cannot be inflicted with debuffs. There are 5 variants of Cleansing. Each protects against one debuff (Mining Fatigue, Slowness, Weakness, Poison, or Wither Cleansing).
 
+### Energetic
+**Custom Tags:** `{Energetic:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** When the holder/wearer kills a mob, they gain 2 seconds of Haste I per every level of Energetic they are wearing/holding. (Up to a total of 12 seconds).
+
 ### Evasion
 **Custom Tags:** `{Evasion:1}`
 
 **Maximum Supported Level:** 5
 
 **Description:** When the holder/wearer takes damage, they have a 5% chance per level to dodge, capping at 50%. Dodging negates all damage that would have been dealt. Attacks cannot be dodged in succession.
-
-### Second Wind
-**Custom Tags:** `{SecondWind:1}`
-
-**Maximum Supported Level:** 1
-
-**Description:** An enchant that boosts the power of Evasion. If the holder would take lethal damage, they instead are guaranteed to dodge that attack. However, if they do not kill 5 mobs in the next 15 seconds, they suffer 12 damage.
 
 ### Frenzy
 **Custom Tags:** `{Frenzy:1}`
@@ -126,8 +128,38 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Description:** When the holder/wearer kills a mob, they gain 1 hunger and saturation per every level of Satiation they are wearing. (Up to a total of 6).
 
+### Second Wind
+**Custom Tags:** `{SecondWind:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** With Evasion, If you would take a fatal hit from a mob, Evasion automatically triggers. You are then granted a "Volatile Shield" of 8 health for 8 seconds. If you lose that shielding, it detonates, hurting you. If you kill a mob, the shielding is defused, and you heal equal to the shielding's total. Repeated triggers of Second Wind in succession make the shielding less effective, and more dangerous.
+
+### Soulbound
+**Custom Tags:** `{Soulbound:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** When dropped on death (and not destroyed), this item is immediately returned to your inventory when you respawn.
+
+### Spurs
+**Custom Tags:** `{Spurs:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** When worn or held, walking into a cobweb instantly destroys it.
+
 ## Melee Enchantments
 Melee Enchantments are enchantments that apply when attacking mobs with a melee weapon.
+
+### Committed
+**Custom Tag:** `{Committed:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** This weapon inflicts Vulnerability for 3 seconds when hitting an enemy. The Vulnerability potency is equal to the level of Committed.
+
+_Custom Statuses is required for this enchant to work properly!_
 
 ### Decay
 **Custom Tag:** `{Decay:1}`
@@ -143,6 +175,20 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 
 **Description:** This weapon deals an additional 2/5/7/10/12 damage to "Illager" enemies. Illager enemies include Evokers, Illusioners, Pillagers, Ravagers, Vindicators, and Vexes.
 
+### Echo
+**Custom Tag:** `{Echo:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** Striking a mob with this weapon has a 20% chance per level to increase your attack speed briefly by 100%.
+
+### Evocation
+**Custom Tag:** `{Evocation:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** Killing a mob with this weapon has a 25% chance per level to summon a pattern of evoker fangs on or directed at a nearby foe.
+
 ### Frostbite
 **Custom Tag:** `{Frostbite:1}`
 
@@ -157,12 +203,30 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 
 **Description:** This weapon deals an additional 2/5/7/10/12 damage to "monstrous" enemies. Monstrous enemies include Blazes, Creepers, Endermen, Guardians, Elder Guardians, Hoglins, and Piglins.
 
+### Overload
+**Custom Tag:** `{Overload:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** This weapon inflicts Shocked for 1 + 2*(level) seconds when hitting an enemy.
+
+_Custom Statuses is required for this enchant to work properly!_
+
 ### Stunning
 **Custom Tag:** `{Stunning:1}`
 
 **Maximum Supported Level:** 5
 
 **Description:** This weapon has a 10% chance per level to stun a hit enemy for 1 second. A stunned enemy cannot attack or move.
+
+_Custom Statuses is required for this enchant to work properly!_
+
+### Surging Strike
+**Custom Tag:** `{SurgingStrike:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** Sprint attacks with this weapon are surge attacks. Surge attacks do 2*(level) damage to enemies up to 4 blocks behind the attacked target.
 
 ### Transfiguration
 **Custom Tag:** `{Transfiguration:1}`
@@ -171,22 +235,57 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 
 **Description:** This weapon has a 3% chance per level to turn a hostile hit enemy into a chicken.
 
+### Vicious
+**Custom Tag:** `{Vicious:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** This weapon inflicts Bleeding for 1 + 2*(level) seconds when hitting an enemy. When you strike an enemy that is already Bleeding, instead, add 1 second to the remaining duration, and increase the potency by 1.
+
+_Custom Statuses is required for this enchant to work properly!_
+
 ## Ranged Enchantments
 Ranged Enchantments are enchantments that apply to projectiles from ranged weapons (Bows, Crossbows, and Tridents).
+
+### Conductive
+**Custom Tag:** `{Conductive:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Arrows from this weapon inflict Shocked for 5 seconds.
+
+_Tempo Theft, Rend, and Conductive are mutually exclusive to each other (they cannot be combined)._
+_Custom Statuses is required for this enchant to work properly!_
+
+### Frost
+**Custom Tag:** `{Frost:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Arrows from this weapon inflict Slowness II for 5 seconds.
+
+### Pin Down
+**Custom Tag:** `{PinDown:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Arrows from this weapon inflict Vulnerability II for 5 seconds.
+
+_Custom Statuses is required for this enchant to work properly!_
 
 ### Point Blank
 **Custom Tag:** `{PointBlank:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** Arrows fired from this weapon gain +120% bonus damage per level, which is quickly lost as the arrow travels. The arrow loses the full bonus after traveling for 10 blocks.
+**Description:** Arrows fired from this weapon gain +70% bonus damage per level, which is quickly lost as the arrow travels. The arrow loses the full bonus after traveling for half a second.
 
 ### Sharpshot
 **Custom Tag:** `{Sharpshot:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** Arrows fired from this weapon gain +5% bonus damage per level, per game tick they travel (or 100% bonus damage per level per second).
+**Description:** Arrows fired from this weapon gain +50% bonus damage per level, per second they travel.
 
 ### Auto Charge
 **Custom Tag:** `{AutoCharge:1}`
@@ -203,12 +302,66 @@ _Repeating requires "Ammo:0" to be set. Otherwise, the item will not load arrows
 
 **Description:** An enchant unique to Crossbows. When loaded, an additional arrow is stored per level of Repeating. These Arrows can be fired in quick succession after each other, without needing to reload.
 
+### Rend
+**Custom Tag:** `{Rend:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Arrows from this weapon inflict Bleeding for 5 seconds. If the enemy was already Bleeding, instead, it increases the remaining duration by 1 second, and the potency by 1.
+
+_Tempo Theft, Rend, and Conductive are mutually exclusive to each other (they cannot be combined)._
+_Custom Statuses is required for this enchant to work properly!_
+
+### Tempo Theft
+**Custom Tag:** `{TempoTheft:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** Arrows from this weapon steal speed from the target. At Level 1, 8 seconds of Speed I are stolen. At Level 2, 8 seconds of Speed I and Haste I are stolen. At Level 3, 8 seconds of Speed I and Haste II are stolen.
+
+_Tempo Theft, Rend, and Conductive are mutually exclusive to each other (they cannot be combined)._
+
+### Trueshot
+**Custom Tag:** `{Trueshot:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Arrows from this weapon are unaffected by gravity.
+
+### Volatile
+**Custom Tag:** `{Volatile:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** Arrows from this weapon detonate fireworks on their target. The Firework does 5 damage, +2 per every additional level above 1.
+
 ### Current
 **Custom Tag:** `{Current:1}`
 
 **Maximum Supported Level:** 1
 
-**Description:** An enchant unique to Tridents, which requires Loyalty. When thrown, an enemy hit by the trident will be dragged back to the thrower.
+**Description:** An enchant unique to Tridents. When thrown, an enemy hit by the trident will be dragged to the position of the trident (whether it has Loyalty or not). When it returns, your next attack recharges much faster.
+
+### Hydraulic
+**Custom Tag:** `{Hydraulic:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** An enchant unique to Tridents. When thrown, instead of creating a trident projectile, create a large wave of water, which deals 6 damage to enemies in a cone in front of you, and knocks them all back.
+
+### Ricochet
+**Custom Tag:** `{Ricochet:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** An enchant unique to Tridents. When thrown, after hitting an enemy, a jet of water will bounce off the target to a nearby enemy, dealing 7 damage. The jet of water will bounce to up to as many enemies as the level of Ricochet. Enemies must be within melee range of each other to be bounced to.
+
+### Tempest
+**Custom Tag:** `{Tempest:1}`
+
+**Maximum Supported Level:** 5
+
+**Description:** An enchant unique to Tridents. Increases projectile throw damage by 3 per level.
 
 ## Tool Enchantments
 Tool Enchantments are enchantments that apply when using tools or breaking specific blocks.
@@ -226,6 +379,15 @@ Tool Enchantments are enchantments that apply when using tools or breaking speci
 **Maximum Supported Level:** 4
 
 **Description:** An enchant unique to Pickaxes. When breaking a spawner, heal 1 health per level.
+
+### Splintering
+**Custom Tag:** `{Sapper:1}`
+
+**Maximum Supported Level:** 4
+
+**Description:** An enchant designed for Axes. When breaking doors, trapdoors, or barrels, stun all enemies within 6 blocks of you for 3 seconds.
+
+_Custom Statuses is required for this enchant to work properly!_
 
 ## Other Enchantments
 These are other enchantments that do not fit into other categories.
@@ -260,4 +422,4 @@ These are curse enchantments.
 
 **Maximum Supported Level:** 1
 
-**Description:** When this item is held in the mainhand, if the user is also holding another item in the offhand, they are inflicted with Slowness I and Weakness II.
+**Description:** When in the hotbar, this item packages and stores up any item placed in your offhand (rendering it ineffective). The item is packaged and stored in an "Item Knapsack" and placed back in your offhand. The Item Knapsack can be right clicked on the ground to drop the item inside back on the ground.
