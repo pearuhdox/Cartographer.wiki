@@ -381,9 +381,9 @@ Tool Enchantments are enchantments that apply when using tools or breaking speci
 **Description:** An enchant unique to Pickaxes. When breaking a spawner, heal 1 health per level.
 
 ### Splintering
-**Custom Tag:** `{Sapper:1}`
+**Custom Tag:** `{Splintering:1}`
 
-**Maximum Supported Level:** 4
+**Maximum Supported Level:** 1
 
 **Description:** An enchant designed for Axes. When breaking doors, trapdoors, or barrels, stun all enemies within 6 blocks of you for 3 seconds.
 
