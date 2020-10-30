@@ -37,7 +37,7 @@ Cartographer would not have been possible without the help of all these individu
 
 **Matt_97:** Enchantment Ideas for Custom Enchantments. Bug Testing.
 
-**RockNRed:** Enchantment Ideas for Custom Enchantments.
+**RockNRed:** Enchantment Ideas for Custom Enchantments. Ability Ideas for Mob Abilities.
 
 **BeastMasterFTW:** Ability Ideas for Mob Abilities.
 
