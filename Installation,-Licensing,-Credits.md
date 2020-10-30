@@ -25,12 +25,24 @@ You can read the full legal license in the main page of this repository.
 # Credits
 Cartographer would not have been possible without the help of all these individuals (and groups).
 
-**GavstarB** for numerous enchantment ideas and mechanical help.
+**PearUhDox:** as the Pack's creator, director, and implementer.
 
-**Nava** for the original inspiration for this project.
+**Nava:** Original inspiration for Custom Enchantments and Cartographer itself.
 
-**Team Monumenta** for numerous enchantment and mob abilities ideas.
+**GavstarB:** Enchantment Ideas for Custom Enchantments. Technical and command support..
 
-**The CTM Community** for the continued inspiration to work on the project, and numerous ideas.
+**ShadowVisions:** Enchantment Ideas for Custom Enchantments, specifically Eruption.
 
- Thanks so much for the help!
+**Gizmo90704:** Enchantment Ideas for Custom Enchantments. Ability Ideas for Mob Abilities. Bug and stress testing.
+
+**Matt_97:** Enchantment Ideas for Custom Enchantments. Bug Testing.
+
+**RockNRed:** Enchantment Ideas for Custom Enchantments.
+
+**BeastMasterFTW:** Ability Ideas for Mob Abilities.
+
+**FirelordWeaponry:** Ability Ideas for Mob Abilities.
+
+**Combustible:** Ability Ideas for Mob Abilities.
+
+Thanks so much for the help!
