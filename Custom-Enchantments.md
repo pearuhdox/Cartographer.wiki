@@ -302,7 +302,8 @@ _Custom Statuses is required for this enchant to work properly!_
 **Description:** Arrows fired from this weapon gain +50% bonus damage per level, per second they travel.
 
 ### Auto Charge
-**Custom Tag:** `{AutoCharge:1}`
+**Custom Tag:** `{AutoCharge:1,Charged:0b}`
+_Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto reload until the player manually loads and fires a shot._
 
 **Maximum Supported Level:** 1
 
