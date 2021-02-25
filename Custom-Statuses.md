@@ -1,5 +1,12 @@
 **Custom Statuses** is a module provided in Cartographer. It adds new status effects or modifies existing ones, which can be applied to mobs. Custom Enchantments utilizes its features, and without this module, several enchantments in Custom Enchantments will not function.
-# Statuses
+
+# Positive Statuses
+## Cloaked
+While an enemy is cloaked, it receives Invisibility. It creates particles and sounds around it to hint at its location. When a cloaked enemy receives damage, it loses 3 seconds of Cloaked.
+
+To make a mob bleeding, give it a score of "effect_cloaked" above 1 (the number you set it to equals the duration in _seconds_).
+
+# Negative Statuses
 ## Blindness
 Modifies the vanilla Blindness stat to work on mobs.
 
