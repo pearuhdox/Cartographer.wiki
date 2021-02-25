@@ -39,7 +39,7 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 20 Seconds
 
-**Effect:** The enemy charges up power, and after a delay, applies Speed I, Strength I, and Resistance I to the three hostile mobs closest to it.
+**Effect:** The enemy charges up power, and after a delay, applies Speed II, Strength II, and Resistance II to the three hostile mobs closest to it. The Augmenter is inflicted with Immobility (ground based mobs cannot move) while charging.
 
 ### Charge
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["charge","has_active"]}`
@@ -48,19 +48,28 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Effect:** The enemy roars, and after a brief delay, charges in a straight line in the direction its facing. Players standing in the enemy's path are run over, taking 10 damage. The charge path is visible as the enemy prepares the attack.
 
+### Cloaker
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["cloaker","has_active"]}`
+
+**Cooldown:** 15 Seconds
+
+**Effect:** The enemy charges up power, and after a delay, applies 12 seconds of Cloaked to all hostile mobs within 15 blocks.
+
+_This ability will only work properly with Custom Statuses installed!_
+
 ### Disarm
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["disarm","has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy laughs, and after a brief delay, attacks the area directly in front of it. Players caught in this attack take 8 damage, and drop the item they are holding in their main hand on the ground. The dropped item glows until picked up.
+**Effect:** The enemy laughs, and after a brief delay, attacks the area directly in front of it. Players caught in this attack take 7 damage, and drop the item they are holding in their main hand on the ground. The dropped item glows until picked up.
 
 ### Duplicator
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["duplicator","has_active"]}`
 
 **Cooldown:** 20 Seconds
 
-**Effect:** The enemy shouts, and after a brief delay, creates two copies of itself. These copies replicate held items and armor. Copies are spawned with 5 health and vanish after existing for 10 seconds. Currently, only Zombies, Husks, Drowned, Skeletons, Strays, Wither Skeletons, Pillagers, and Vindicators can have Duplicator.
+**Effect:** The enemy shouts, and after a brief delay, creates two copies of itself. These copies replicate held items and armor. Copies are spawned with 5 health and vanish after existing for 10 seconds. Currently, only Zombies, Husks, Drowned, Skeletons, Strays, Wither Skeletons, Pillagers, Vindicators, Piglins, Creepers, Spiders, and Cave Spiders can have Duplicator.
 
 ### Fireball
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["fireball","has_active"]}`
@@ -74,35 +83,35 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of flames all around it. Players within the burst take 10 damage, and the ground they are standing on is set on fire.
+**Effect:** The enemy charges up, and after a delay, releases a burst of flames all around it. Players within the burst take 8 damage, and the ground they are standing on is set on fire.
 
 ### Frost Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["frost_nova","has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of snow all around it. Players within the burst take 10 damage, and are inflicted with 3 seconds of Slowness III.
+**Effect:** The enemy charges up, and after a delay, releases a burst of snow all around it. Players within the burst take 8 damage, and are inflicted with 3 seconds of Slowness III.
 
 ### Healer
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["healer","has_active"]}`
 
 **Cooldown:** 15 Seconds
 
-**Effect:** The enemy charges up, and after a long delay, heals all enemies within 10 blocks 8 health.
+**Effect:** The enemy charges up, and after a long delay, heals all enemies within 10 blocks 8 health. The Healer is inflicted with Immobility (ground based mobs cannot move) while charging.
 
 ### Hookshot
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["hookshot","has_active"]}`
 
 **Cooldown:** 8 Seconds
 
-**Effect:** The enemy laughs, and winds up an attack. After a brief delay, the enemy launches a hook projectile. Players caught by the hook projectile take 6 damage, and are dragged directly in front of the mob. After capturing a player, the mob cannot attack for 1 second. The path the hook is going to travel on can be seen during the windup.
+**Effect:** The enemy laughs, and winds up an attack. After a brief delay, the enemy launches a hook projectile. Players caught by the hook projectile take 2 damage, and are dragged directly in front of the mob. After capturing a player, the mob cannot attack for 1 second. The path the hook is going to travel on can be seen during the windup.
 
 ### Laser
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["laser","has_active"]}`
 
 **Cooldown:** 12 Seconds
 
-**Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser casts an explosion at the end of it, dealing 18 damage and knocking entities back. The laser can be blocked by moving out of line of sight of the enemy, exploding instead at the obstruction. The explosion can break blocks.
+**Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser casts an explosion at the end of it, dealing 18 splash damage and knocking entities back. The laser can be blocked by moving out of line of sight of the enemy, exploding instead at the obstruction. The explosion can break blocks.
 
 ### Magic Missile
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["magic_missile","has_active"]}`
@@ -116,7 +125,7 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy growls and leaps into the air. When it lands, it smashes the ground in front of it, dealing 8 damage to players caught in the blast, and inflicting them with Slowness III for 5 seconds.
+**Effect:** The enemy growls and leaps into the air. When it lands, it smashes the ground in front of it, dealing 10 damage to players caught in the blast, and inflicting them with Slowness III for 5 seconds.
 
 ### Soulfire Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["soulfire_nova","has_active"]}`
@@ -130,7 +139,7 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy pauses and readies an attack. After a brief delay, it slashes a wide arc in front and around it, dealing 8 damage, and inflicing Weakness III for 5 seconds.
+**Effect:** The enemy pauses and readies an attack. After a brief delay, it slashes a wide arc in front and around it, dealing 8 damage, and inflicting Weakness III for 5 seconds.
 
 ### Trapper
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["trapper","has_active"]}`
@@ -146,6 +155,13 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Effect:** The enemy charges up, and after a delay, releases a toxic cloud around it. Players within the burst take 8 damage and are inflicted with Poison I for 15 seconds.
 
+### Wind Nova
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["wind_nova","has_active"]}`
+
+**Cooldown:** 10 Seconds
+
+**Effect:** The enemy charges up, and after a delay, releases a burst of wind around it. Players within the burst take 8 damage and are launched into the air.
+
 ### Webshot
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["webshot","has_active"]}`
 
@@ -153,13 +169,30 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Effect:** The enemy briefly becomes immobile, and after a brief delay, fires a string of web at the player. Players hit by the web are dealt 6 damage, and cobweb is placed at their feet. The web path is visible before it is fired.
 
+### Wither Storm
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["wither_storm","has_active"]}`
+
+**Cooldown:** 20 Seconds
+
+**Effect:** The enemy briefly becomes immobile and blind. After a lengthy charge, it releases a surge of wither skulls, which are rained down around nearby players.
+
 ## Death
 Death abilities are abilities that trigger when the enemy is killed. Enemies with Death abilities do not drop items.
 
 ### Corpse Crawler
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["corpse_crawler"]}`
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["corpse_crawler"]}`
 
-**Effect:** When the enemy dies, they spawn 3 **Corpse Crawlers** where they die. Corpse Crawlers are Baby Zombies with reduced health and speed.
+`summon zombie ~ ~1 ~ {Tags:["corpse_crawler_husk"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["corpse_crawler_drowned"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["corpse_crawler_piglin"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["corpse_crawler_zoglin"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["corpse_crawler_bee"]}`
+
+**Effect:** When the enemy dies, they spawn 3 **Corpse Crawlers** where they die. Corpse Crawlers can be zombies, husks, drowned, piglins, zoglins, or bees. Corpse Crawlers are baby variants (with the exception of bees) with reduced health and speed.
 
 ### Exalted
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["exalted"]}`
@@ -209,6 +242,18 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 
 **Effect:** The enemy periodically breaks blocks adjacent to it. It cannot break indestructible blocks (such as Bedrock).
 
+### Enderport
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["enderport"]}`
+
+**Effect:** The enemy teleports to a random nearby location when a projectile passes near them. When they teleport, they receive 8 seconds of Speed 2 and Strength 2.
+
+### Permacloak
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["permacloak"]}`
+
+**Effect:** The enemy will apply Cloaked to themselves for 5 seconds every 5 seconds.
+
+_This will not work properly without Custom Statuses installed!_
+
 ### Reflect
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["reflect_ranged"]}` `summon zombie ~ ~1 ~ {Tags:["reflect_melee"]}`
 
@@ -222,3 +267,9 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 **Custom Tag:** `summon skeleton ~ ~1 ~ {Tags:["quiver"]}`
 
 **Effect:** A passive unique to skeleton enemies. The skeleton with this ability will swap its offhand with various tipped and normal arrows every 5 seconds.
+
+# Vanilla Additions
+Cartographer: Mob Abilities adds additions to mobs as well that are not abilities, but modifications to Minecraft and mobs.
+
+## Invulnerability Popups
+With Mob Abilities installed, mobs with Resistance 5 will create blocking sounds, and create "Invulnerable" popups when they receive damage.
