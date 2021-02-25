@@ -48,7 +48,7 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Maximum Supported Level:** 3
 
-**Description:** When the holder/wearer kills a mob, they gain 2 seconds of Speed I per every level of Adrenaline they are wearing/holding. (Up to a total of 12 seconds).
+**Description:** When the holder/wearer kills a mob, they gain Speed 1. (Duration received is equal to 5/10/14/17/19/20 seconds, based on total levels of Adrenaline.)
 
 ### Agility
 **Custom Tag:** `{Agility:1}`
@@ -69,7 +69,7 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Maximum Supported Level:** 1
 
-**Description:** The holder/wearer has Invisibility.
+**Description:** When held or worn, the user gains "Stealth" when out of combat or after killing a mob. While stealthed, you have Invisibility, and your next melee attack will do 50% additional damage. Taking or dealing damages removes the user from Stealth.
 
 ### Cleansing
 **Custom Tag:** `{FatigueCleansing:1}`
@@ -91,21 +91,21 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Maximum Supported Level:** 3
 
-**Description:** When the holder/wearer kills a mob, they gain 2 seconds of Haste I per every level of Energetic they are wearing/holding. (Up to a total of 12 seconds).
+**Description:** When the holder/wearer kills a mob, they gain Haste 1. (Duration received is equal to 5/10/14/17/19/20 seconds, based on total levels of Energetic.)
 
 ### Evasion
 **Custom Tags:** `{Evasion:1}`
 
 **Maximum Supported Level:** 5
 
-**Description:** When the holder/wearer takes damage, they have a 5% chance per level to dodge, capping at 50%. Dodging negates all damage that would have been dealt. Attacks cannot be dodged in succession.
+**Description:** When the holder/wearer takes damage, they have a 5% chance per level to dodge, capping at 50%. Dodging negates all damage that would have been dealt. Additionally, when you dodge, enemies within 8 blocks are blinded and knocked back. Attacks cannot be dodged in succession.
 
 ### Frenzy
 **Custom Tags:** `{Frenzy:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** When the holder/wearer kills a mob, they gain 2 seconds of Strength I per every level of Frenzy they are wearing/holding. (Up to a total of 12 seconds).
+**Description:** When the holder/wearer kills a mob, they gain Strength 1. (Duration received is equal to 5/10/14/17/19/20 seconds, based on total levels of Frenzy.)
 
 ### Lifesteal
 **Custom Tags:** `{Lifesteal:1}`
@@ -173,35 +173,42 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 5
 
-**Description:** This weapon deals an additional 2/5/7/10/12 damage to "Illager" enemies. Illager enemies include Evokers, Illusioners, Pillagers, Ravagers, Vindicators, and Vexes.
+**Description:** This weapon deals an additional 2.5 damage per level to "Illager" enemies. Illager enemies include Evokers, Illusioners, Pillagers, Ravagers, Vindicators, Vexes, and Witches.
 
 ### Echo
 **Custom Tag:** `{Echo:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** Striking a mob with this weapon has a 20% chance per level to increase your attack speed briefly by 100%.
+**Description:** The user stores (Level + 1) Echo charges. When the user attacks, they consume an Echo charge to instantly refill the attack meter. Echo charges are refunded on mob kills, and out of combat while holding the weapon.
 
 ### Evocation
 **Custom Tag:** `{Evocation:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** Killing a mob with this weapon has a 25% chance per level to summon a pattern of evoker fangs on or directed at a nearby foe.
+**Description:** Killing a mob creates a row of fangs towards nearby enemies. Each level increases the number of created rows by 1.
+
+### Executioner
+**Custom Tag:** `{Executioner:1}`
+
+**Maximum Supported Level:** 3
+
+**Description:** When a mob is attacked by this weapon, if the attack would leave them below 10% of their health, they are immediately killed instead. Additional levels increase this threshold by 7.5% per level.
 
 ### Frostbite
 **Custom Tag:** `{Frostbite:1}`
 
 **Maximum Supported Level:** 5
 
-**Description:** This weapon inflicts Slowness for 5 seconds when hitting an enemy. The Slowness potency is equal to the level of Frostbite.
+**Description:** This weapon inflicts Slowness for 4 seconds when hitting an enemy. The Slowness potency is equal to the level of Frostbite.
 
 ### Hunter
 **Custom Tag:** `{Hunter:1}`
 
 **Maximum Supported Level:** 5
 
-**Description:** This weapon deals an additional 2/5/7/10/12 damage to "monstrous" enemies. Monstrous enemies include Blazes, Creepers, Endermen, Guardians, Elder Guardians, Hoglins, and Piglins.
+**Description:** This weapon deals an additional 2.5 damage to "monstrous" enemies. Monstrous enemies include Blazes, Creepers, Endermen, Guardians, Elder Guardians, Hoglins, and (Non-Undead) Piglins and Piglin Brutes.
 
 ### Overload
 **Custom Tag:** `{Overload:1}`
@@ -234,6 +241,13 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Supported Level:** 5
 
 **Description:** This weapon has a 3% chance per level to turn a hostile hit enemy into a chicken.
+
+### Vanquisher
+**Custom Tag:** `{Vanquisher:1}`
+
+**Maximum Supported Level:** 5
+
+**Description:** "Elite" enemies attacked by this weapon take 2.5 additional damage per level. (Elite enemies are any mob with the "elite" tag.)
 
 ### Vicious
 **Custom Tag:** `{Vicious:1}`
@@ -293,6 +307,13 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Supported Level:** 1
 
 **Description:** An enchant unique to Crossbows. When the holder kills a mob, the crossbow automatically reloads itself (for free). Auto Charge only activates if the crossbow is held in the offhand, or in the hotbar.
+
+### Deadeye
+**Custom Tag:** `{Deadeye:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** An enchant unique to Crossbows. This crossbow fires instant traveling bolts that auto lock onto enemies instead of arrows. Deadeye bolts do 10 damage.
 
 ### Repeating
 **Custom Tag:** `{Repeating:1,Ammo:0}`
@@ -422,4 +443,4 @@ These are curse enchantments.
 
 **Maximum Supported Level:** 1
 
-**Description:** When in the hotbar, this item packages and stores up any item placed in your offhand (rendering it ineffective). The item is packaged and stored in an "Item Knapsack" and placed back in your offhand. The Item Knapsack can be right clicked on the ground to drop the item inside back on the ground.
+**Description:** When in the mainhand, this item packages and stores up any item placed in your offhand (rendering it ineffective). The item is packaged and stored in an "Item Knapsack" and placed back in your offhand. The Item Knapsack can be right clicked on the ground to drop the item inside back on the ground. When the item is no longer held, the knapsack is automatically un-packaged.
