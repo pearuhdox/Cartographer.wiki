@@ -392,7 +392,7 @@ Tool Enchantments are enchantments that apply when using tools or breaking speci
 
 **Maximum Supported Level:** 5
 
-**Description:** An enchant unique to Pickaxes. When breaking a spawner, deal 2 damage per level to all enemies within 10 blocks.
+**Description:** An enchant unique to Pickaxes. When breaking a spawner, deal 3 damage per level to all enemies within 8 blocks. On hit melee enchantments (like Fire Aspect, Frostbite, etc) are also applied to hit mobs.
 
 ### Sapper
 **Custom Tag:** `{Sapper:1}`
