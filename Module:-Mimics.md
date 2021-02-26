@@ -7,7 +7,7 @@ _Mimics requires Cartographer: Mob Abilities in order to function properly!_
 # Setup
 
 ## Placing a Mimic
-A repair station can be created using a structure block. With the module installed, first give yourself a structure block with the following command.
+A mimic can be created using a structure block. With the module installed, first give yourself a structure block with the following command.
 
 `/give @s structure_block`
 
@@ -15,7 +15,7 @@ Change the structure block's function to "Load" (by default it is "Data" and can
 
 `cartographer_mimics:mimic_facing_north`, `cartographer_mimics:mimic_facing_east`, `cartographer_mimics:mimic_facing_south`, `cartographer_mimics:mimic_facing_west`
 
-Ensure both "Show Bounding Box" and "Include Entities" are on (click on buttons to set them both to "ON"). Then click "LOAD" on the right side of the interface to show the bounding box. The outlined box will be the space the mimic occupies. The location can be changed by modifying the numbers in the "Relative Position" boxes. (X, Y, and Z respectively). Click "LOAD" again to create the repair station within the bounding box. Mimics generate "deactivated" with a red stained glass above the trapped chest.
+Ensure both "Show Bounding Box" and "Include Entities" are on (click on buttons to set them both to "ON"). Then click "LOAD" on the right side of the interface to show the bounding box. The outlined box will be the space the mimic occupies. The location can be changed by modifying the numbers in the "Relative Position" boxes. (X, Y, and Z respectively). Click "LOAD" again to create the mimic within the bounding box. Mimics generate "deactivated" with a red stained glass above the trapped chest.
 
 ## Removing a Mimic
 A mimic can be removed by simply breaking the red stained glass and the chest. When in Peaceful Mode, the mimic will instantly despawn. After the mimic despawns, run /reload to reset the Mimic drop system.
