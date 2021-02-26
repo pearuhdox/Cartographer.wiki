@@ -147,7 +147,7 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Maximum Supported Level:** 1
 
-**Description:** When worn or held, walking into a cobweb instantly destroys it.
+**Description:** When worn or held, walking into a cobweb or berry bush instantly destroys it.
 
 ## Melee Enchantments
 Melee Enchantments are enchantments that apply when attacking mobs with a melee weapon.
