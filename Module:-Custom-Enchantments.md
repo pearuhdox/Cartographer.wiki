@@ -369,7 +369,7 @@ _Tempo Theft, Rend, and Conductive are mutually exclusive to each other (they ca
 
 **Maximum Supported Level:** 1
 
-**Description:** An enchant unique to Tridents. When thrown, instead of creating a trident projectile, create a large wave of water, which deals 6 damage to enemies in a cone in front of you, and knocks them all back.
+**Description:** An enchant unique to Tridents. When thrown, instead of creating a trident projectile, create a large wave of water, which deals 7 damage to enemies in a cone in front of you, and knocks them all back.
 
 ### Ricochet
 **Custom Tag:** `{Ricochet:1}`
