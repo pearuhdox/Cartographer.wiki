@@ -12,7 +12,7 @@ Modifies the vanilla Blindness stat to work on mobs.
 
 While an enemy is afflicted with Blindness, it loses 90% Follow Range, severely reducing the mob's follow distance and sight distance.
 
-Blindness is currently not used by any Custom Enchantments. However, since this is a modification to an existing vanilla debuff, vanilla Blindness will be affected too.
+Since this is a modification to an existing vanilla debuff, vanilla Blindness will be affected too.
 
 To make a mob blind, give it vanilla Blindness.
 
