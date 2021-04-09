@@ -42,7 +42,7 @@ While an enemy is stunned, it cannot move, attack, or cast an active ability. An
 
 This status effect is applied by the **Stunning** and **Splintering** enchantments.
 
-To make a mob stunned, set its "effect_stun" score to a value above 21. (The number you set it to equals the duration in _ticks_).
+To make a mob stunned, set its "effect_stunned" score to a value above 21. (The number you set it to equals the duration in _ticks_).
 
 ## Vulnerability
 While an enemy is vulnerable, it takes additional damage each time it would take damage. Each instance of damage deals extra damage equal to the potency of Vulnerability. (An enemy with Vulnerability 2 for example will take 2 more damage from every source of damage).
