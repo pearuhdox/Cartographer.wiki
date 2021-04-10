@@ -25,17 +25,19 @@ You can read the full legal license in the main page of this repository.
 # Credits
 Cartographer would not have been possible without the help of all these individuals (and groups).
 
-**PearUhDox:** as the Pack's creator, director, and implementer.
+**PearUhDox:** Creator, Director, and Primary Implementer.
+
+**Gibbsly:** Optimization Assistance, Bugfixing. Entity Hit Detection System (EHID) https://github.com/gibbsly/ehid
+
+**Suso:** Optimization Assistance, Bugfixing. Player Data Storage System, Implementation of current Infinity enchantment. https://github.com/5uso/Player-Data-Storage
 
 **RockNRed:** Inspiration, ideas, and implementation assistance across Cartographer.
-
-**Suso:** Optimization Assistance and Bugfixing. Player Data Array Modification System for Multiplayer Support.
 
 **Nava:** Original inspiration for Custom Enchantments and Cartographer.
 
 **Asometric:** Optimization Assistance and Bugfixing.
 
-**GalacticAC:** Custom Player Damage Method Implementation.
+**GalacticAC:** Original invention of the custom player damage implementation.
 
 **Gizmo90704:** Inspiration and ideas for Custom Enchantments and Mob Abilities. Beta testing, stress testing, bugfixing support.
 
@@ -43,12 +45,10 @@ Cartographer would not have been possible without the help of all these individu
 
 **Matt_97:** Beta testing and bugfixing assistance.
 
-**ShadowVisions:** Inspiration and ideas for Custom Enchantments.
-
 **BeastMasterFTW:** Inspiration and ideas for Mob Abilities.
 
 **FirelordWeaponry:** Inspiration and ideas for Mob Abilities.
 
-**Combustible:** Inspiration and ideas for Mob Abilities.
+**Vazkii:** Inspiration via the Lexica Botania for Cartographer's manual item.
 
 Thanks so much for the help!
