@@ -23,7 +23,7 @@ Cartographer automatically has a system in place to view credits upon reloading 
 You can read the full legal license in the main page of this repository.
 
 # Credits
-Cartographer would not have been possible without the help of all these individuals (and groups).
+Cartographer would not have been possible without the help of all these individuals.
 
 **PearUhDox:** Creator, Director, and Primary Implementer.
 
