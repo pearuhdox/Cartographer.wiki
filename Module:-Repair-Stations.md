@@ -13,6 +13,8 @@ Change the structure block's function to "Load" (by default it is "Data" and can
 
 Ensure both "Show Bounding Box" and "Include Entities" are on (click on buttons to set them both to "ON). Then click "LOAD" on the right side of the interface to show the bounding box. The outlined box will be the space the repair station occupies. The location can be changed by modifying the numbers in the "Relative Position" boxes. (X, Y, and Z respectively). Click "LOAD" again to create the repair station within the bounding box. If it has generated properly, there will be an anvil icon on the lime glass block in the center of the station.
 
+**At this time, you cannot rotate Repair Stations. You must leave the rotation as "0" when Loading the Structure.**
+
 # Removing a Repair Station
 A repair station can be destroyed and deactivated by destroying the anvil icon in creative mode with an attack. This can only be done in Creative Mode. You will likely have to also remove the visible item frame on top of the lime glass. With both of these destroyed, the repair station will no longer exist.
 
