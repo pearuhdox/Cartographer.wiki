@@ -131,6 +131,13 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Description:** When the holder/wearer kills a mob, they restore 1 health per level of Lifesteal they are wearing/holding. (Up to a total of 6 health).
 
+### Rally
+**Custom Tags:** `{Rally:1}`
+
+**Maximum Supported Level:** 10
+
+**Description:** When attacked, a percentage of the damage the holder/wearer took can be restored by attacks they make in the next 2.5 seconds. During those 2.5 seconds, you deal 25% more melee damage and attack 25% faster. Initially, 15% of the damage you took can be restored, with each additional level up to 4 increasing the percentage by 10%, and each additional level after that increasing the percentage by 5%. (Max of 75%)
+
 ### Regeneration
 **Custom Tags:** `{Regeneration:1}`
 
@@ -283,9 +290,8 @@ Ranged Enchantments are enchantments that apply to projectiles from ranged weapo
 
 **Maximum Supported Level:** 1
 
-**Description:** Arrows from this weapon inflict Shocked for 5 seconds.
+**Description:** Arrows from this weapon inflict Shocked (from Custom Statuses) for 5 seconds.
 
-_Tempo Theft, Rend, and Conductive are mutually exclusive to each other (they cannot be combined)._
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Frost
@@ -294,6 +300,15 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Supported Level:** 1
 
 **Description:** Arrows from this weapon inflict Slowness II for 5 seconds.
+
+### Flash
+**Custom Tag:** `{Flash:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Arrows from this weapon have a chance to inflict Stunned (from Custom Statuses). The chance to inflict Stunned is up to 70%, and the Stun duration is up to 1 second, dependent on how charged the projectile was.
+
+_Custom Statuses is required for this enchant to work properly!_
 
 ### Pin Down
 **Custom Tag:** `{PinDown:1}`
@@ -310,6 +325,15 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Supported Level:** 3
 
 **Description:** Arrows fired from this weapon gain +70% bonus damage per level, which is quickly lost as the arrow travels. The arrow loses the full bonus after traveling for half a second.
+
+### Putrefy
+**Custom Tag:** `{Putrefy:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Arrows from this weapon inflict Infection (from Custom Statuses) for 5 seconds.
+
+_Custom Statuses is required for this enchant to work properly!_
 
 ### Sharpshot
 **Custom Tag:** `{Sharpshot:1}`
@@ -346,9 +370,8 @@ _Repeating requires "Ammo:0" to be set. Otherwise, the item will not load arrows
 
 **Maximum Supported Level:** 1
 
-**Description:** Arrows from this weapon inflict Bleeding for 5 seconds. If the enemy was already Bleeding, instead, it increases the remaining duration by 1 second, and the potency by 1.
+**Description:** Arrows from this weapon inflict Bleeding (from Custom Statuses) for 5 seconds. If the enemy was already Bleeding, instead, it increases the remaining duration by 1 second, and the potency by 1.
 
-_Tempo Theft, Rend, and Conductive are mutually exclusive to each other (they cannot be combined)._
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Tempo Theft
@@ -358,7 +381,6 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Description:** Arrows from this weapon steal speed from the target. At Level 1, 8 seconds of Speed I are stolen. At Level 2, 8 seconds of Speed I and Haste I are stolen. At Level 3, 8 seconds of Speed I and Haste II are stolen.
 
-_Tempo Theft, Rend, and Conductive are mutually exclusive to each other (they cannot be combined)._
 
 ### Trueshot
 **Custom Tag:** `{Trueshot:1}`
@@ -442,12 +464,26 @@ _Normal Infinity does not have this effect on consumables. This special version 
 ## Curse Enchantments
 These are curse enchantments.
 
+### Curse of Encumbering
+**Custom Tag:** `{CurseEncumbering:1}`
+
+**Maximum Supported Level:** 1
+
+**Description:** Unique to bows and crossbows. Arrows fired from the weapon have half the velocity (their damage is unaffected).
+
 ### Curse of Malevolence
 **Custom Tag:** `{CurseMalevolence:1}`
 
 **Maximum Supported Level:** 1
 
 **Description:** When more than one item with **Curse of Malevolence** is held in the hotbar, offhand, or armor slots, the user is inflicted with Blindness.
+
+### Curse of Regret
+**Custom Tag:** `{CurseRegret:1}`
+
+**Maximum Supported Level:** 5
+
+**Description:** Consuming the durability of this item deals 2 damage to the user per level. This damage is negated by all sources of damage resistance.
 
 ### Curse of Shattering
 **Custom Tag:** `{CurseShattering:1}`
@@ -461,4 +497,4 @@ These are curse enchantments.
 
 **Maximum Supported Level:** 1
 
-**Description:** When in the mainhand, this item packages and stores up any item placed in your offhand (rendering it ineffective). The item is packaged and stored in an "Item Knapsack" and placed back in your offhand. The Item Knapsack can be right clicked on the ground to drop the item inside back on the ground. When the item is no longer held, the knapsack is automatically un-packaged.
+**Description:** When in the main hand, this item packages and stores up any item placed in your offhand (rendering it ineffective). The item is packaged and stored in an "Item Knapsack" and placed back in your offhand. The Item Knapsack can be right clicked on the ground to drop the item inside back on the ground. When the item is no longer held, the knapsack is automatically un-packaged.
