@@ -121,3 +121,13 @@ Contains all projectile entities. This includes Arrows, Fireballs, Eggs, Ender P
 
 ### Undead
 Contains Zombies, Husks, Drowned, Zombie Villagers, Zombified Piglins, Skeletons, Strays, Wither Skeletons, Phantoms, Withers, and Zoglins.
+
+## Helper Functions
+Cartographer contains helper functions for effects that are called frequently. These can be used outside of Cartographer in systems in other datapacks.
+All Cartographer helper functions follow this format:
+`/function cartographer_core:helper/<function>`
+
+### Damage Functions
+`deal_damage/by_score` - Deals damage to the calling entity (not a player) based on the calling entity's "damage_queue" score. Damage dealt by this function bypasses all damage reduction, but will not damage entities with Resistance 5. Damage dealt from this function will remove Absorption first.
+`deal_damage/invulnerable/tick` - Creates the effects of taking damage on the calling entity (not a player) [The red flash and brief invulnerability.]
+`hurt_player/by_score` - Deals damage to the player, based on the calling player's "damage_queue" score. Damage dealt by this function does not bypass damage resistance of any form.
