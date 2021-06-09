@@ -32,8 +32,25 @@ If a number or tag is placed on an item that is not supported, enchantments will
 _A more user-friendly system to add custom enchantments to items is currently in active development for future versions of Cartographer. It is planned for version 1.2._
 
 # Vanilla Modifications
-Cartographer makes some modifications to existing enchantments:
-- Flame will now work on Crossbows it is applied to. _(This is currently the only vanilla tweak made by Custom Enchantments)_
+Cartographer makes some modifications to existing enchantments and adds alternative versions of existing vanilla enchantments.
+
+## Vanilla Enchantment Modifications
+*Flame*, *Power*, and *Punch* will now work on Crossbows it is applied to.
+
+## Vanilla Replacement Enchantments (2.0 Enchantments)
+### Loyalty
+**Custom Tag:** `{Loyalty:1}`
+
+**Maximum Supported Level:** 10
+
+**Description:** This trident returns to the user when thrown. The trident returns faster if it hits an entity, and based on the level of Loyalty. When thrown, a placeholder item is placed in the item where the trident was, which is replaced when the trident returns.
+
+### Thorns
+**Custom Tag:** `{Thorns:1}`
+
+**Maximum Supported Level:** 20
+
+**Description:** When the holder/wearer takes damage, they will deal damage back to the attacker equal to the level of Thorns on all equipped items. Additionally, melee effect enchantments (such as Fire Aspect) that are on the Thorns items are also applied.
 
 # Enchantment Descriptions
 This is a list of all custom enchantments currently included in **Cartographer - Custom Enchantments**. Each description will provide its custom tag, maximum supported level, and a description of what the enchantment does.
