@@ -94,3 +94,30 @@ In order to make any custom mob loot table work with cartographer effects, the f
       ]
     }
 ```
+
+## Custom Entity Tags
+Cartographer has a number of entity tags which are used for numerous mechanics. These tags can be referenced with the form "#cartographer_core:<name_of_tag_all_lowercase>"
+
+### Arrow
+Contains Arrows and Spectral Arrows
+
+### Arthropod
+Contains Spiders, Cave Spiders, Endermites, Silverfish, and Bees
+
+### Explosive
+Contains enemies or entities that create explosions. (Creepers, Fireballs, TNT, TNT Minecart, and Ender Crystals)
+
+### Hostile
+Contains all hostile and neutral mobs (defined by Mojang).
+
+### Humanoid
+Contains Evokers, Pillagers, Ravagers, Vindicators, Vexes, Witches, Illusioners, and Iron Golems (Villager and Illager related Hostile and Neutral mobs)
+
+### Monstrous
+Contains the hostile/neutral enemies not included in Arthropod, Humanoid, or Undead Categories. This includes Blazes, Creepers, Endermen, Ender Dragons, Guardians, Elder Guardians, Shulkers, Piglins, Piglin Brutes, Zombified Piglins, Slime, Magma Cube, Hoglin, Zoglin, Wolf, Rabbits (for Killer Bunnies)
+
+### Projectile
+Contains all projectile entities. This includes Arrows, Fireballs, Eggs, Ender Pearls, Experience Bottles, Fireballs, Firework Rockets, Llama Spit, Potions, Shulker Bullets, Small Fireballs, Snowballs, Spectral Arrows, Tridents, Wither Skulls.
+
+### Undead
+Contains Zombies, Husks, Drowned, Zombie Villagers, Zombified Piglins, Skeletons, Strays, Wither Skeletons, Phantoms, Withers, and Zoglins.
