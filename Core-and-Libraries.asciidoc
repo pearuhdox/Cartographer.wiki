@@ -1,0 +1,96 @@
+Cartographer depends on a set of libraries known as "Core" as well as a couple other external libraries. These libraries are provided for you in the download, so there is no need to worry about needing to download external datapacks. This page details some important information about Core, and some of the utility it offers, as well as links to the respective libraries (so you can check out how they work and use them yourself). All Libraries in Cartographer are provided exactly as they are from the original provider, with the permission of the original provider. (So copies provided from their github pages will work.)
+
+# Installation
+Installing Cartographer is designed to be fairly simple and easy. To do so:
+1. Navigate to the main page of this github (Code in the upper left corner of the site) and download the latest release (found in Releases, on the right side of the main page)
+2. Download the source code from the latest release, unzip the source, and drag and drop all Datapacks into your datapacks folder of your minecraft world (located in .minecraft/saves)
+3. Open your world and the packs should auto install. If your world is already open, type `/reload` in the chat to reload your world and install the packs.
+4. If installed correctly, you should receive a chat message upon reloading/startup.
+
+5. Alternatively, instead of navigating to Releases, you can download the beta branch by changing your branch from "master" to "beta-branch-2021" (in the upper left corner of the main page, the button that is by default labeled "master"). Once you change your branch, you can use the download from the main page to get the Datapacks and install them in the same way you install the normal release. **Beta versions are not guaranteed to be stable, and may have bugs, optimization issues, or other issues. They also do not have constantly updated changelogs.**
+
+It is important to note that no module in Cartographer will work properly without Core or the below Libraries. Make sure you include them in your world even though they do not add features!
+
+# Libraries
+## Entity Id and Hit Detection by Gibbs (gibbsly)
+Entity Id and Hit Detection is a datapack which detects when players or mobs attack each other. It tracks the attackers and attackees and allows Cartographer to run effects from the positions of the player and the entity.
+
+Link and Documentation: https://github.com/gibbsly/ehid
+
+## Player Data Storage by Suso (5uso)
+Player Data Storage by Suso is a datapack which creates a modular array of custom data that is tied to individual players. This allows each individual player to have unique stored custom data (which Cartographer uses to track custom data or manipulate the player's inventory).
+
+Link and Documentation: https://github.com/5uso/Player-Data-Storage
+
+# Core Functionality
+
+## Loot Table Overwrites
+Cartographer replaces every vanilla minecraft mob loot table with an alternative default to do entity death detection. This means that any custom mob loot tables you wish to add will also need to have the added format changes, else some effects from Cartographer will not work properly.
+
+The following is the Bat's loot table in Core.
+
+```
+{
+  "type": "minecraft:entity",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "cartographer_mob_abilities:death_test/test"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "cartographer_mob_abilities:death_test/token_return"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "cartographer_custom_statuses:death_test/test"
+        }
+      ]
+    }
+  ]
+}
+```
+
+In order to make any custom mob loot table work with cartographer effects, the following code will need to be added to the "pools" section of the loot table.
+```
+{
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "cartographer_mob_abilities:death_test/test"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "cartographer_mob_abilities:death_test/token_return"
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "name": "cartographer_custom_statuses:death_test/test"
+        }
+      ]
+    }
+```
