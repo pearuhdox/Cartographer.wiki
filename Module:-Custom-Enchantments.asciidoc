@@ -50,7 +50,7 @@ Cartographer makes some modifications to existing enchantments and adds alternat
 
 **Maximum Supported Level:** 20
 
-**Description:** When the holder/wearer takes damage, they will deal damage back to the attacker equal to the level of Thorns on all equipped items. Additionally, melee effect enchantments (such as Fire Aspect) that are on the Thorns items are also applied.
+**Description:** When the holder/wearer takes damage, they will deal damage back to the attacker equal to the level of Thorns on all equipped items. Additionally, melee effect enchantments (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) that are on the Thorns items are also applied.
 
 # Enchantment Descriptions
 This is a list of all custom enchantments currently included in **Cartographer - Custom Enchantments**. Each description will provide its custom tag, maximum supported level, and a description of what the enchantment does.
@@ -63,9 +63,9 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 ### Adrenaline
 **Custom Tag:** `{Adrenaline:1}`
 
-**Maximum Supported Level:** 3
+**Maximum Supported Level:** 6
 
-**Description:** When the holder/wearer kills a mob, they gain Speed 1. (Duration received is equal to 5/10/14/17/19/20 seconds, based on total levels of Adrenaline.)
+**Description:** When the holder/wearer kills a mob, they gain a temporary speed improvement. The speed improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
 
 ### Agility
 **Custom Tag:** `{Agility:1}`
@@ -79,7 +79,7 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Maximum Supported Level:** 1
 
-**Description:** The holder/wearer has Conduit Power.
+**Description:** The holder or wearer enters water with 8 seconds of Dolphin's Grace. When not sprint swimming in water, they receive 8 seconds of Conduit Power. Sprint swimming refreshes the Dolphin's Grace.
 
 ### Concealed
 **Custom Tag:** `{Concealed:1}`
@@ -101,35 +101,35 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Maximum Supported Level:** 1
 
-**Description:** The holder/wearer cannot be inflicted with debuffs. There are 5 variants of Cleansing. Each protects against one debuff (Mining Fatigue, Slowness, Weakness, Poison, or Wither Cleansing).
+**Description:** While held or worn, the user is immune to the specified debuff. When they would receive this debuff, they instead receive 10 seconds of Hunger II. While hungered, the user cannot cleanse the specified debuff.
 
 ### Energetic
 **Custom Tags:** `{Energetic:1}`
 
-**Maximum Supported Level:** 3
+**Maximum Supported Level:** 6
 
-**Description:** When the holder/wearer kills a mob, they gain Haste 1. (Duration received is equal to 5/10/14/17/19/20 seconds, based on total levels of Energetic.)
+**Description:** When the holder/wearer kills a mob, they gain a temporary mining speed improvement. The mining speed improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
 
 ### Evasion
 **Custom Tags:** `{Evasion:1}`
 
-**Maximum Supported Level:** 5
+**Maximum Supported Level:** 20
 
-**Description:** When the holder/wearer takes damage, they have a 5% chance per level to dodge, capping at 50%. Dodging negates all damage that would have been dealt. Additionally, when you dodge, enemies within 8 blocks are blinded and knocked back. Attacks cannot be dodged in succession.
+**Description:** When the holder/wearer takes damage, they have a 4% chance per level to dodge, capping at 80%. Dodging negates all damage that would have been dealt. Additionally, when you dodge, enemies within 8 blocks are blinded and knocked back.
 
 ### Frenzy
 **Custom Tags:** `{Frenzy:1}`
 
-**Maximum Supported Level:** 3
+**Maximum Supported Level:** 6
 
-**Description:** When the holder/wearer kills a mob, they gain Strength 1. (Duration received is equal to 5/10/14/17/19/20 seconds, based on total levels of Frenzy.)
+**Description:** When the holder/wearer kills a mob, they gain a temporary attack damage improvement. The attack damage improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
 
 ### Lifesteal
 **Custom Tags:** `{Lifesteal:1}`
 
-**Maximum Supported Level:** 3
+**Maximum Supported Level:** 10
 
-**Description:** When the holder/wearer kills a mob, they restore 1 health per level of Lifesteal they are wearing/holding. (Up to a total of 6 health).
+**Description:** When the holder or wearer kills a mob, they restore 1 health per level immediately. Levels above 5 restore 1 health per level over 1.25 seconds instead of instantly.
 
 ### Rally
 **Custom Tags:** `{Rally:1}`
@@ -141,37 +141,37 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 ### Regeneration
 **Custom Tags:** `{Regeneration:1}`
 
-**Maximum Supported Level:** 3
+**Maximum Supported Level:** 10
 
-**Description:** The holder/wearer passively regenerates health. The rate is faster the more levels the user wears/holds. (Health is regenerated at 1 health per 3 seconds at level 1. Health is regenerated 0.4 seconds faster per additional level, capping at 1 health per second.)
+**Description:** The holder or wearer passively regenerates health, independent of their hunger. Health is initially regenerated at 1 Health per 4 seconds, with each additional level reducing the time to heal by 0.33 seconds.
 
 ### Satiation
 **Custom Tags:** `{Satiation:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** When the holder/wearer kills a mob, they gain 1 hunger and saturation per every level of Satiation they are wearing. (Up to a total of 6).
+**Description:** When the holder/wearer consumes a food item (or drinkable potion) they will receive 15 seconds of Absorption and 5 seconds of Resistance I. The user receives Absorption with potency equal to the level of Satiation.
 
 ### Second Wind
 **Custom Tags:** `{SecondWind:1}`
 
 **Maximum Supported Level:** 1
 
-**Description:** With Evasion, If you would take a fatal hit from a mob, Evasion automatically triggers. You are then granted a "Volatile Shield" of 8 health for 8 seconds. If you lose that shielding, it detonates, hurting you. If you kill a mob, the shielding is defused, and you heal equal to the shielding's total. Repeated triggers of Second Wind in succession make the shielding less effective, and more dangerous.
+**Description:** While you have no Absorption Health, you will be protected from a lethal attack, cleansing all potion effects. When you are, your fatal hit protection is removed, and you receive a "Fatal Shield", which lasts for at most 10 seconds. While you have this Fatal Shield, killing a mob will restore health equal to the remaining value of the shield and restore your fatal hit protection (cleansing the shield). If the Fatal Shield runs out, either by being damaged or running out of time, the player is instead dealt a heavy instance of damage, 20% of which is "true damage". Successive triggers of Second Wind reduce the starting shield value by 4 (minimum of 4), reduce the starting duration by 3 seconds (minimum of 4), and increase the damage dealt by 15.
 
 ### Soulbound
 **Custom Tags:** `{Soulbound:1}`
 
 **Maximum Supported Level:** 1
 
-**Description:** When dropped on death (and not destroyed), this item is immediately returned to your inventory when you respawn.
+**Description:** When dropped on death, this item is immediately returned to your inventory when you respawn. The item cannot be destroyed by anything that would destroy an item.
 
 ### Spurs
 **Custom Tags:** `{Spurs:1}`
 
 **Maximum Supported Level:** 1
 
-**Description:** When worn or held, walking into a cobweb or berry bush instantly destroys it.
+**Description:** When worn or held, walking destroys nearby webs, berry bushes, and tall foilage.
 
 ## Melee Enchantments
 Melee Enchantments are enchantments that apply when attacking mobs with a melee weapon.
@@ -181,7 +181,7 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 
 **Maximum Supported Level:** 3
 
-**Description:** This weapon inflicts Vulnerability for 3 seconds when hitting an enemy. The Vulnerability potency is equal to the level of Committed.
+**Description:** This weapon inflicts Exposed (from Custom Statuses) for 4 seconds when hitting an enemy. The Exposed potency is equal to the level of Committed.
 
 _Custom Statuses is required for this enchant to work properly!_
 
@@ -190,7 +190,9 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 3
 
-**Description:** This weapon inflicts Wither for 5 seconds when hitting an enemy. The Wither potency is equal to the level of Decay.
+**Description:** This weapon inflicts Infection (from Custom Statuses) for 3/5/7 seconds based on level.
+
+_Custom Statuses is required for this enchant to work properly!_
 
 ### Duelist
 **Custom Tag:** `{Duelist:1}`
@@ -211,14 +213,14 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 3
 
-**Description:** Killing a mob creates a row of fangs towards nearby enemies. Each level increases the number of created rows by 1.
+**Description:** 'Special' attacks (sprint attacks, critical hits, or sneaking attacks) create Evoker Fangs directed away from you. The pattern of fangs made is dependent on the type of special attack used. Special attacks briefly reduce attack speed by 70% (-20% penalty per additional level of Evocation). Evoker fangs will inflict non-damage effects (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) of other enchantments on the Evocation weapon. Fangs from Evocation are destroyed if a player walks over them (they cannot damage players).
 
 ### Executioner
 **Custom Tag:** `{Executioner:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** When a mob is attacked by this weapon, if the attack would leave them below 10% of their health, they are immediately killed instead. Additional levels increase this threshold by 7.5% per level.
+**Description:** When a mob is attacked by this weapon, if the attack would leave them below 10% of their health, they are immediately killed instead. Additional levels increase this threshold by 10% per level.
 
 ### Frostbite
 **Custom Tag:** `{Frostbite:1}`
@@ -239,7 +241,7 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 3
 
-**Description:** This weapon inflicts Shocked for 1 + 2*(level) seconds when hitting an enemy.
+**Description:** This weapon inflicts Shocked (from Custom Statuses) for 3/5/7 seconds when hitting an enemy.
 
 _Custom Statuses is required for this enchant to work properly!_
 
@@ -257,14 +259,14 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 3
 
-**Description:** Sprint attacks with this weapon are surge attacks. Surge attacks do 2*(level) damage to enemies up to 4 blocks behind the attacked target.
+**Description:** This weapon creates piercing attacks that hit up to 4 blocks in a straight line from the attacker. Piercing attacks deal 50/55/75% damage (equivalent to Sweeping Edge) to enemies hit by them. Sprinting increases the range of piercing attacks to 7 blocks, and melee effect enchantments (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) are applied to the targets.
 
 ### Transfiguration
 **Custom Tag:** `{Transfiguration:1}`
 
 **Maximum Supported Level:** 5
 
-**Description:** This weapon has a 3% chance per level to turn a hostile hit enemy into a chicken.
+**Description:** This weapon has a 5% chance per level to turn a hostile hit enemy into a Poultrygheist. Poultrygheists are special chickens that can only drop "Suspicious Meat". When it triggers, it is placed on an internal 15 second cooldown. Transfiguration does not affect enemies with the "elite" or "boss" tag.
 
 ### Vanquisher
 **Custom Tag:** `{Vanquisher:1}`
@@ -278,7 +280,7 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 3
 
-**Description:** This weapon inflicts Bleeding for 1 + 2*(level) seconds when hitting an enemy. When you strike an enemy that is already Bleeding, instead, add 1 second to the remaining duration, and increase the potency by 1.
+**Description:** This weapon inflicts Bleeding for 3/5/7 seconds when hitting an enemy. When you strike an enemy that is already Bleeding, instead, add 1 second to the remaining duration, and increase the potency by 1.
 
 _Custom Statuses is required for this enchant to work properly!_
 
@@ -315,7 +317,7 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 1
 
-**Description:** Arrows from this weapon inflict Vulnerability II for 5 seconds.
+**Description:** Arrows from this weapon inflict Exposed II (from Custom Statuses) for 5 seconds.
 
 _Custom Statuses is required for this enchant to work properly!_
 
@@ -355,7 +357,7 @@ _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto 
 
 **Maximum Supported Level:** 1
 
-**Description:** An enchant unique to Crossbows. This crossbow fires instant traveling bolts that auto lock onto enemies instead of arrows. Deadeye bolts do 10 damage.
+**Description:** An enchant unique to Crossbows. This crossbow fires instant traveling bolts that auto lock onto enemies instead of arrows. Deadeye bolts do 10 damage. When combined with Trueshot, the range is increased. When combined with Curse of Encumbering, the range is decreased. When combined with Multishot, it instead creates a spread of non-autolocked projectiles that spray in a fan from the attacker in the direction they are looking. The projectiles have reduced default range and damage.
 
 ### Repeating
 **Custom Tag:** `{Repeating:1,Ammo:0}`
@@ -363,7 +365,7 @@ _Repeating requires "Ammo:0" to be set. Otherwise, the item will not load arrows
 
 **Maximum Supported Level:** 7
 
-**Description:** An enchant unique to Crossbows. When loaded, an additional arrow is stored per level of Repeating. These Arrows can be fired in quick succession after each other, without needing to reload.
+**Description:** An enchant unique to Crossbows. When loaded, an additional arrow is stored per level of Repeating. These Arrows can be fired in quick succession after each other, without needing to reload. When combined with Auto Charge, Auto Charge will restore 1 ammunition to the reserve.
 
 ### Rend
 **Custom Tag:** `{Rend:1}`
@@ -379,22 +381,21 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 3
 
-**Description:** Arrows from this weapon steal speed from the target. At Level 1, 8 seconds of Speed I are stolen. At Level 2, 8 seconds of Speed I and Haste I are stolen. At Level 3, 8 seconds of Speed I and Haste II are stolen.
-
+**Description:** Arrows from this weapon steal speed from the target. 15% of the target's movement speed per level is stolen from the attacked mob and given to the attacker for 10 seconds.
 
 ### Trueshot
 **Custom Tag:** `{Trueshot:1}`
 
 **Maximum Supported Level:** 1
 
-**Description:** Arrows from this weapon are unaffected by gravity.
+**Description:** Arrows from this weapon are unaffected by gravity and move twice as fast. (Their damage is unaffected)
 
 ### Volatile
 **Custom Tag:** `{Volatile:1}`
 
-**Maximum Supported Level:** 3
+**Maximum Supported Level:** 1
 
-**Description:** Arrows from this weapon detonate fireworks on their target. The Firework does 5 damage, +2 per every additional level above 1.
+**Description:** Arrows from this weapon detonate fireworks when they hit enemies, dealing equivalent damage to the arrow. Ranged effect enchantments (Conductive, Flash, Frost, Pin Down, Putrefy, Rend) are also applied to the firework explosion.
 
 ### Current
 **Custom Tag:** `{Current:1}`
@@ -408,14 +409,14 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Supported Level:** 1
 
-**Description:** An enchant unique to Tridents. When thrown, instead of creating a trident projectile, create a large wave of water, which deals 7 damage to enemies in a cone in front of you, and knocks them all back.
+**Description:** An enchant unique to Tridents. When thrown, instead of creating a trident projectile, create a large wave of water, which deals 7 damage to enemies in a cone in front of you, and knocks them all back. When combined with Tempest, Tempest will increase the damage of Hydraulic shoves.
 
 ### Ricochet
 **Custom Tag:** `{Ricochet:1}`
 
 **Maximum Supported Level:** 3
 
-**Description:** An enchant unique to Tridents. When thrown, after hitting an enemy, a jet of water will bounce off the target to a nearby enemy, dealing 7 damage. The jet of water will bounce to up to as many enemies as the level of Ricochet. Enemies must be within melee range of each other to be bounced to.
+**Description:** An enchant unique to Tridents. When thrown, after hitting an enemy, a jet of water will bounce off the target to a nearby enemy, dealing 7 damage. The jet of water will bounce to up to as many enemies as the level of Ricochet. Enemies must be within melee range of each other to be bounced to. When combined with Tempest, Tempest will increase the damage of Ricochet bounces.
 
 ### Tempest
 **Custom Tag:** `{Tempest:1}`
@@ -432,21 +433,21 @@ Tool Enchantments are enchantments that apply when using tools or breaking speci
 
 **Maximum Supported Level:** 5
 
-**Description:** An enchant unique to Pickaxes. When breaking a spawner, deal 3 damage per level to all enemies within 8 blocks. On hit melee enchantments (like Fire Aspect, Frostbite, etc) are also applied to hit mobs.
+**Description:** An enchant unique to Pickaxes. When breaking a spawner, deal 3 damage per level to all enemies within 8 blocks. Additionally, melee effect enchantments (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) that are on the Eruption item are also applied.
 
 ### Sapper
 **Custom Tag:** `{Sapper:1}`
 
-**Maximum Supported Level:** 4
+**Maximum Supported Level:** 10
 
-**Description:** An enchant unique to Pickaxes. When breaking a spawner, heal 1 health per level.
+**Description:** An enchant for Pickaxes. When this pickaxe breaks a spawner, the user is healed 1 health per level instantly. Levels above 5 restore 1 health per level over 1.25 seconds instead of instantly. Additionally, the effects of Adrenaline, Energetic, and Frenzy will occur (if they are also on the tool).
 
 ### Splintering
 **Custom Tag:** `{Splintering:1}`
 
 **Maximum Supported Level:** 1
 
-**Description:** An enchant designed for Axes. When breaking doors, trapdoors, or barrels, stun all enemies within 6 blocks of you for 3 seconds.
+**Description:** An enchant for Axes. When this tool breaks down a door, fence gate, or trapdoor, mobs within 6 blocks are stunned for 2 seconds, taking 3 damage.
 
 _Custom Statuses is required for this enchant to work properly!_
 
@@ -458,7 +459,8 @@ These are other enchantments that do not fit into other categories.
 
 **Maximum Supported Level:** 1
 
-**Description:** A special version of Infinity for consumables. This Infinity on any consumable item (food, potions, enderpearls) prevents it from being used up when used.
+**Description:** A special version of Infinity for consumables. This Infinity on any consumable item (food, potions, ender pearls) prevents it from being used up when used.
+
 _Normal Infinity does not have this effect on consumables. This special version must be applied. This custom version of Infinity does not work on bows._
 
 ## Curse Enchantments
@@ -490,11 +492,11 @@ These are curse enchantments.
 
 **Maximum Supported Level:** 1
 
-**Description:** When the user dies, and drops this item, the item's durability is reduced to 1.
+**Description:** When the user dies and drops this item, it loses 50% of its remaining durability.
 
 ### Two Handed
 **Custom Tag:** `{CurseTwoHanded:1}`
 
 **Maximum Supported Level:** 1
 
-**Description:** When in the main hand, this item packages and stores up any item placed in your offhand (rendering it ineffective). The item is packaged and stored in an "Item Knapsack" and placed back in your offhand. The Item Knapsack can be right clicked on the ground to drop the item inside back on the ground. When the item is no longer held, the knapsack is automatically un-packaged.
+**Description:** When held, any item in the offhand will be compressed into an unusable state. When no longer being held, compressed items will be uncompressed to their normal version after 1 second. Compressed Items have a 10% movement speed penalty and 10% knockback resistance buff.
