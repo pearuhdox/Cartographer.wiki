@@ -36,7 +36,7 @@ Mimics are undead enemies that disguise themselves as chests. When provoked by b
 
 **Armor:** 0 (default)
 
-**Resistances:** 64% Damage Resistance to Projectiles
+**Resistances:** 48% Damage Resistance to Projectiles
 
 **Attack Strength (Melee):** 10 (default)
 
@@ -47,7 +47,7 @@ Mimics are undead enemies that disguise themselves as chests. When provoked by b
 **Abilities:** Hookshot
 
 ## Drops
-Mimics will drop whatever was in the chest disguise they initially have upon death. Additionally, they have a 10% chance of dropping a Mimic Head.
+Mimics will drop whatever was in the chest disguise they initially have upon death. Additionally, they have a 10% chance of dropping a Mimic Head. The initial contents of the chest are dropped in a "Mimic Carcass" (a non-trapped chest).
 
 ## Behavior
 Mimics will remain passive in their chest disguise until disturbed. If a player disturbs the Mimic by opening the chest disguise, it will emerge, and angrily snap at the player. This attack deals 6 magic damage and inflicts a severe hunger and slowing effect for a very short duration. If the Mimic is disturbed by the disguise being broken, or by being shot at with an arrow, it will instead awaken stunned for 2 seconds, with 1/6 of it's health already drained.
@@ -56,7 +56,7 @@ Mimics can be opened without disturbing them by having the Invisibility effect, 
 
 While a Mimic is hostile, nearby players will be able to see its health with a boss bar.
 
-When a Mimic drops beneath 50% health, it will become "enraged". Enraged Mimics lose the Hookshot ability and gain the Charge ability and Breaker passive instead. Additionally, the Mimic will gain a 20% damage boost and temporarily move at 20% increased speed for 5 seconds. After enraging, mimics will begin to passively heal 6 health every 5 seconds.
+When a Mimic drops beneath 50% health, it will become "enraged". Enraged Mimics lose the Hookshot ability and gain the Charge ability and Breaker passive instead. Additionally, the Mimic will gain permanent 20% Attack Damage, permanent 20% Knockback Resistance, and 5 seconds of Speed I. While enraged, mimics will passively heal 4 health every 5 seconds.
 
 ## Scaling
 Mimics will scale their armor, attack damage, and knockback resistance based on the player's armor value. Mimics can gain up to 100% damage, 80% damage resistance (from armor, 0 toughness), and 50% knockback resistance depending on the power level of the nearest player to the Mimic when it is disturbed.
