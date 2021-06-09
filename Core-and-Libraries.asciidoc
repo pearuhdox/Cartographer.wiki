@@ -125,6 +125,7 @@ Contains Zombies, Husks, Drowned, Zombie Villagers, Zombified Piglins, Skeletons
 ## Helper Functions
 Cartographer contains helper functions for effects that are called frequently. These can be used outside of Cartographer in systems in other datapacks.
 All Cartographer helper functions follow this format:
+
 `/function cartographer_core:helper/<function>`
 
 ### Damage Functions
@@ -133,3 +134,12 @@ All Cartographer helper functions follow this format:
 `deal_damage/invulnerable/tick` - Creates the effects of taking damage on the calling entity (not a player) [The red flash and brief invulnerability.]
 
 `hurt_player/by_score` - Deals damage to the player, based on the calling player's "damage_queue" score. Damage dealt by this function does not bypass damage resistance of any form.
+
+### Healing Functions
+`heal_entity/by_score` - Heals the calling entity (not a player) based on the calling entity's "heal_queue" score.
+
+`heal_player/by_score` - heals the calling *player* based on their "heal_queue" score.
+
+### Knockback Functions
+`push` - Knocks the calling entity (not a player) back a short distance (roughly equivalent to Knockback 1). The knockback is in the opposite direction the entity is facing.
+`push_2`, `push_3`, `push_4`, `push_5`, `push_half`, `push_third` - All these sub functions knock the calling entity back at a different proportion to the base `push` function. (So Push 2 is approximately equivalent to Knockback 2, and Push Half is approximately half of knockback 1)
