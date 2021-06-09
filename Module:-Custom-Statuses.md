@@ -1,10 +1,16 @@
 **Custom Statuses** is a module provided in Cartographer. It adds new status effects or modifies existing ones, which can be applied to mobs. Custom Enchantments utilizes its features, and without this module, several enchantments in Custom Enchantments will not function.
 
 # Positive Statuses
-## Cloaked
-While an enemy is cloaked, it receives Invisibility. It creates particles and sounds around it to hint at its location. When a cloaked enemy receives damage, it loses 3 seconds of Cloaked.
+## Cleansing
+Cleansing will remove negative effects from players who obtain it.
 
-To make a mob bleeding, give it a score of "effect_cloaked" above 1 (the number you set it to equals the duration in _seconds_).
+To give a player cleansing, give them any duration of Nausea 101 `(Amplifier:100b)` or `/effect give @s nausea 1 100`
+
+
+## Cloaked
+While an enemy is Cloaked, it receives Invisibility. It creates particles and sounds around it to hint at its location. When a cloaked enemy receives damage, it loses 3 seconds of Cloaked.
+
+To give an entity (not player) Cloaked, give them Nausea 18 for the duration you want them to be cloaked for (in seconds) `/effect give @e nausea 1 18`
 
 # Negative Statuses
 ## Blindness
@@ -17,36 +23,33 @@ Since this is a modification to an existing vanilla debuff, vanilla Blindness wi
 To make a mob blind, give it vanilla Blindness.
 
 ## Bleeding
-While an enemy is bleeding, it takes damage every second, equal to the potency of Bleeding. Unlike other status effects, all sources of Bleeding increase the potency of the effect rather than refresh the duration.
+While an enemy is Bleeding, it takes damage every second, equal to the potency of Bleeding. Unlike other status effects, all sources of Bleeding increase the potency of the effect rather than refresh the duration.
 
-This status effect is applied by the **Vicious** and **Rend** enchantments.
+To give an entity (not player) Bleeding, give them Nausea 13/14/15/16/17 (for Bleeding 1/2/3/4/5) for the duration you want them to be bleeding for (in seconds) `/effect give @e nausea 1 13`. Giving an entity Bleeding when it already has bleeding will add that many of stacks of Bleeding instead (and add 1 second)
 
-To make a mob bleeding, give it a score of "effect_bleed" between 1 and 50. The "one's place" numeral affects the duration, whereas the "ten's place" numeral affects the potency. (So "5" is 5 seconds of Bleeding I, and "23" is 3 seconds of Bleeding III. Bleeding cannot last for over 10 seconds.)
+## Exposed
+While an enemy is Exposed, it takes additional damage each time it would take damage. Each instance of damage deals extra damage equal to the potency of Exposed. (E.g. an enemy with Exposed 2 will take 2 more damage from every source of damage).
+
+To make a mob Exposed, give it the "Bad Omen" debuff at a level and duration you wish. (Only up to Level 10 of Bad Omen is supported, or Exposed 10.)
+
+## Infection
+While an enemy is Infected, it takes 2 damage every second. Infected enemies are weakened and slowed depending on how much health they are missing. When an Infected enemy dies, it will spread Infection to the closest 2 (not currently Infected) enemies within 6 blocks. (The duration of the spread will be shared from the remaining time of Infection on the original mob.) If there are no enemies to spread it to, it deals 6 damage in a small AoE (3 block radius) instead.
+
+To give an entity (not player) Infection, give them Nausea 12 for the duration you want them to be infected for (in seconds) `/effect give @e nausea 1 12`.
 
 ## Rage
-When an enemy is enraged, it becomes Blind for 1 second. After that second, it is angered at the nearest mob to it, and will attack that mob.
-
-Rage is currently not used by any Custom Enchants.
+When an enemy is Enraged, it becomes Blind for 1 second. After that second, it is angered at the nearest mob to it, and will attack that mob.
 
 To make a mob enraged, set its "effect_rage" score to 21.
 
 ## Shocked
-While an enemy is shocked, it takes 2 damage every second. When it takes damage from Shocked, it also deals 1 damage to all mobs within 3 blocks.
+While an enemy is Shocked, it takes 2 damage every second. When it takes damage from Shocked, it also deals 1 damage to all mobs within 3 blocks. Each damage tick has a 20% chance to knock back enemies, and a 20% chance to inflict a "mini stun" (0.5 seconds of Stunned)
 
-This status effect is applied by the **Overload** and **Conductive** enchantments.
-
-To make a mob shocked, set its "effect_shocked" score to a number above 1 (the number you set it to equals the duration in _seconds_).
+To give an entity (not player) Shocked, give them Nausea 11 for the duration you want them to be shocked for (in seconds) `/effect give @e nausea 1 11`.
 
 ## Stunned
-While an enemy is stunned, it cannot move, attack, or cast an active ability. Any active ability this mob was casting is cancelled and put on a short cooldown.
+While an enemy is Stunned, it cannot move, attack, or cast an active ability. Any active ability this mob was casting is cancelled and put on a short cooldown.
 
-This status effect is applied by the **Stunning** and **Splintering** enchantments.
+Additionally, all knockback the stunned target receives is inflicted at the end of the stun effect.
 
-To make a mob stunned, set its "effect_stunned" score to a value above 21. (The number you set it to equals the duration in _ticks_).
-
-## Vulnerability
-While an enemy is vulnerable, it takes additional damage each time it would take damage. Each instance of damage deals extra damage equal to the potency of Vulnerability. (An enemy with Vulnerability 2 for example will take 2 more damage from every source of damage).
-
-This status effect is applied by the **Committed** and **Pin Down** enchantments.
-
-To make a mob vulnerable, give it the "Bad Omen" debuff at a level and duration you wish. (Only up to Level 5 of Bad Omen is supported.)
+To give an entity (not player) Stunned, give them Nausea 10 for the duration you want them to be stunned for (in seconds) `/effect give @e nausea 1 10`.
