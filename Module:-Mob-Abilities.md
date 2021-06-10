@@ -32,28 +32,28 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy laughs, and after a brief delay, teleports directly behind the nearest player. After teleporting, the enemy cannot move or attack for 1 second.
+**Effect:** The enemy laughs, and after a brief delay, teleports directly behind the nearest player. After teleporting, the enemy cannot move or attack for 0.75 seconds, and moves at reduced speed and deals reduced damage for 0.75 additional seconds after.
 
 ### Augmenter
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["augmenter","has_active"]}`
 
 **Cooldown:** 20 Seconds
 
-**Effect:** The enemy charges up power, and after a delay, applies Speed II, Strength II, and Resistance II to the three hostile mobs closest to it. The Augmenter is inflicted with Immobility (ground based mobs cannot move) while charging.
+**Effect:** The enemy charges up power, and after a delay, applies Speed II, Strength II, and Resistance II to the three hostile mobs closest to it. The Augmenter's speed and damage are reduced while charging.
 
 ### Charge
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["charge","has_active"]}`
 
 **Cooldown:** 8 Seconds
 
-**Effect:** The enemy roars, and after a brief delay, charges in a straight line in the direction its facing. Players standing in the enemy's path are run over, taking 10 damage. The charge path is visible as the enemy prepares the attack.
+**Effect:** The enemy roars, and after a brief delay, charges in a straight line in the direction its facing. Players standing in the enemy's path are run over, taking 10 damage. The charge path is visible as the enemy prepares the attack. Charge will break blocks while the enemy moves.
 
 ### Cloaker
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["cloaker","has_active"]}`
 
 **Cooldown:** 15 Seconds
 
-**Effect:** The enemy charges up power, and after a delay, applies 12 seconds of Cloaked to all hostile mobs within 15 blocks.
+**Effect:** The enemy charges up power, and after a delay, applies 12 seconds of Cloaked to all hostile mobs within 15 blocks. The Cloaker's speed and damage are reduced while charging.
 
 _This ability will only work properly with Custom Statuses installed!_
 
@@ -62,14 +62,19 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy laughs, and after a brief delay, attacks the area directly in front of it. Players caught in this attack take 7 damage, and drop the item they are holding in their main hand on the ground. The dropped item glows until picked up.
+**Effect:** The mob laughs and after a brief delay, attacks the area in front of it. When it does, if it hits an enemy, it deals 4 damage and blinds them for 1 second. The mob will copy the weapon the player is currently holding, lose Disarm, and trade for a different mob ability based on the item copied.
 
 ### Duplicator
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["duplicator","has_active"]}`
 
 **Cooldown:** 20 Seconds
 
-**Effect:** The enemy shouts, and after a brief delay, creates two copies of itself. These copies replicate held items and armor. Copies are spawned with 5 health and vanish after existing for 10 seconds. Currently, only Zombies, Husks, Drowned, Skeletons, Strays, Wither Skeletons, Pillagers, Vindicators, Piglins, Creepers, Spiders, and Cave Spiders can have Duplicator.
+**Effect:** The enemy shouts, and after a brief delay, creates an exact copy of itself. These copies replicate held items and armor. Copies are spawned with 50% the remaining health of the mob and vanish after existing for 18 seconds. When duplicates are killed (not vanished), they deal 4 damage to all entities (including players) within 2 blocks.
+
+**Additional Parameters:**
+`mitosis` tag allows duplicates to duplicate themselves, and prevents them from despawning.
+
+`triple`, `quadruple`, and `quintuple` create 2, 3, or 4 copies, instead of 1.
 
 ### Fireball
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["fireball","has_active"]}`
@@ -83,28 +88,28 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of flames all around it. Players within the burst take 8 damage, and the ground they are standing on is set on fire.
+**Effect:** The enemy charges up, and after a delay, releases a burst of flames all around it. Players within the burst take 8 damage, and the ground they are standing on is set on fire. While charging, the enemy's speed and damage are reduced.
 
 ### Frost Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["frost_nova","has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of snow all around it. Players within the burst take 8 damage, and are inflicted with 3 seconds of Slowness III.
+**Effect:** The enemy charges up, and after a delay, releases a burst of snow all around it. Players within the burst take 8 damage, and are inflicted with 3 seconds of Slowness III. While charging, the enemy's speed and damage are reduced.
 
 ### Healer
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["healer","has_active"]}`
 
 **Cooldown:** 15 Seconds
 
-**Effect:** The enemy charges up, and after a long delay, heals all enemies within 10 blocks 8 health. The Healer is inflicted with Immobility (ground based mobs cannot move) while charging.
+**Effect:** The enemy charges up, and after a long delay, heals all enemies within 10 blocks 8 health. While charging, the enemy's speed and damage are reduced.
 
 ### Hookshot
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["hookshot","has_active"]}`
 
 **Cooldown:** 8 Seconds
 
-**Effect:** The enemy laughs, and winds up an attack. After a brief delay, the enemy launches a hook projectile. Players caught by the hook projectile take 2 damage, and are dragged directly in front of the mob. After capturing a player, the mob cannot attack for 1 second. The path the hook is going to travel on can be seen during the windup.
+**Effect:** The enemy laughs, and winds up an attack. After a brief delay, the enemy launches a hook projectile. Players caught by the hook projectile take 4 damage, and are dragged directly in front of the mob. After capturing a player, the mob cannot attack for 1 second. The path the hook is going to travel on can be seen during the windup.
 
 ### Laser
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["laser","has_active"]}`
@@ -118,28 +123,38 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy becomes immobile, and charges up. After a delay, the enemy creates a Magic Missile projectile, which chases after players. The missile moves faster the further it is from its target, and homes after the target with perfect accuracy. When it collides with a block or player, it explodes, dealing 8 damage.
+**Effect:** The enemy becomes immobile, and charges up. After a delay, the enemy creates a Magic Missile projectile, which chases after players. The missile chases after the target. When it collides with a block or player, it explodes, dealing 8 damage to nearby entities. After exploding, it leaves a cloud of temporary miasma, which inflicts 8 seconds of Wither II.
 
 ### Smash
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["smash","has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy growls and leaps into the air. When it lands, it smashes the ground in front of it, dealing 10 damage to players caught in the blast, and inflicting them with Slowness III for 5 seconds.
+**Effect:** The enemy growls and leaps forwards into the air. When it lands, it smashes the ground around it, dealing 8 damage to players caught in the blast.
+
+**Additional Parameters:**
+`recast` and `rerecast` can be added to the mob to make it attack with successive smashes (1 or 2 additional).
 
 ### Soulfire Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["soulfire_nova","has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of soul flames all around it. Players within the burst take 8 damage, and if a player is hit, the casting mob heals 8 health.
+**Effect:** The enemy charges up, and after a delay, releases a burst of soul flames all around it. Players within the burst take 8 damage, and if a player is hit, the casting mob heals 8 health. While charging, the enemy's speed and damage are reduced.
 
 ### Sweep
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["sweep","has_active"]}`
 
-**Cooldown:** 10 Seconds
+**Cooldown:** 6 Seconds
 
-**Effect:** The enemy pauses and readies an attack. After a brief delay, it slashes a wide arc in front and around it, dealing 8 damage, and inflicting Weakness III for 5 seconds.
+**Effect:** The enemy pauses and readies an attack. After a very brief delay, it slashes a cone in front and around it, dealing 6 damage, and moving forwards with the attack.
+
+**Additional Parameters:**
+`recast` and `rerecast` tags can be added to the mob to make it attack with successive sweeps (1 or 2 additional).
+
+`mobile` tag can be added to make the mob move additional distance with the attack.
+
+`unstoppable` tag makes the mob sweep in the same direction on each recast, instead of immediately aiming the next sweep at the player.
 
 ### Trapper
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["trapper","has_active"]}`
@@ -153,14 +168,14 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a toxic cloud around it. Players within the burst take 8 damage and are inflicted with Poison I for 15 seconds.
+**Effect:** The enemy charges up, and after a delay, releases a toxic cloud around it. Players within the burst take 8 damage and are inflicted with Poison I for 15 seconds. While charging, the enemy's speed and damage are reduced.
 
 ### Wind Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["wind_nova","has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of wind around it. Players within the burst take 8 damage and are launched into the air.
+**Effect:** The enemy charges up, and after a delay, releases a burst of wind around it. Players within the burst take 8 damage and are launched into the air. While charging, the enemy's speed and damage are reduced.
 
 ### Webshot
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["webshot","has_active"]}`
@@ -192,47 +207,49 @@ Death abilities are abilities that trigger when the enemy is killed. Enemies wit
 
 `summon zombie ~ ~1 ~ {Tags:["corpse_crawler_bee"]}`
 
-**Effect:** When the enemy dies, they spawn 3 **Corpse Crawlers** where they die. Corpse Crawlers can be zombies, husks, drowned, piglins, zoglins, or bees. Corpse Crawlers are baby variants (with the exception of bees) with reduced health and speed.
+`summon zombie ~ ~1 ~ {Tags:["corpse_crawler_spider"]}`
+
+**Effect:** When the enemy dies, they drop 2-4 eggs where they die. After a short time, these eggs hatch into Corpse Crawlers. The eggs can be destroyed by attacks. Corpse Crawlers can be zombies, husks, drowned, piglins, zoglins, cave spiders, or bees. Corpse Crawlers are baby variants (with the exception of bees and cave spiders) with reduced health and speed.
 
 ### Exalted
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["exalted"]}`
 
-**Effect:** When the enemy dies, they spawn in an Exalted where they die. Exalted are undead enemies with high attack damage, slow movement speed, and the "Charge" active ability.
+**Effect:** When the mob dies, it drops a soul near its position and leaves its weapon at it's death pile. The mob's soul will be placed within 12 blocks of the dropped weapon. It will move towards the nearest weapon to "reclaim" it. If the soul manages to reclaim the weapon (stands on the weapon for 4 seconds) the entity will be respawned in its default spawn state.
 
 ### Parting Gift
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["parting_gift"]}`
 
-**Effect:** When the enemy dies, they drop a block of ignited TNT where they die. The TNT has a fuse of 4 seconds.
+**Effect:** When the enemy dies, they drop a block of ignited TNT where they die. The TNT has a fuse of 5 seconds.
 
 ### Pyromania
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["pyromania"]}`
 
-**Effect:** When the enemy dies, they drop a lava source block where they die.
+**Effect:** When the enemy dies, they create a lava shulker where they die. After a couple seconds, the lava shulker will create lava and fire around it, despawning. The lava shulker can be destroyed by placing a block on it.
 
 ### Spectral
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["spectral"]}`
 
-**Effect:** When the enemy dies, they spawn in a Spectre where they die. Spectres are high damage enemies, faster movement speed, and the "Ambush" ability.
+**Effect:** When the enemy dies, they spawn in a Spectre where they die. Spectres are powerful undead and humanoid entities with high stats and custom abilities.
 
 ### Brutal Blood
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["brutal_blood"]}`
 
-**Effect:** When the enemy dies, all enemies within 16 blocks gain +1 Melee Attack Damage, and are healed 4 health. This buff can stack, but caps at +5 Attack Damage.
+**Effect:** When the enemy dies, all enemies within 16 blocks gain +10% Melee Attack Damage, and are healed for 4 health. This buff can stack up to +100% Attack Damage.
 
 ### Relentless Blood
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["relentless_blood"]}`
 
-**Effect:** When the enemy dies, all enemies within 16 blocks gain +10% Movement Sppeed, and are healed 4 health. This buff can stack, but caps at +50% Movement Speed.
+**Effect:** When the enemy dies, nearby mobs gain +5% Speed and are healed for 4 health. This buff can stack up to +50% Speed.
 
 ### Devious Blood
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["devious_blood"]}`
 
-**Effect:** When the enemy dies, all enemies within 16 blocks have their cooldown reset, and are healed 4 health. If an enemy would have their cooldown reset, but they do not have an active ability, they instead receive 10 seconds of Speed I.
+**Effect:** When the enemy dies, all enemies within 16 blocks gain +30% Cooldown Reduction, and are healed for 4 health. This buff can stack up to +300% Cooldown Reduction. If an enemy has no active ability, it gains a Relentless stack (movement speed) instead.
 
 ### Sacrificial Blood
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["sacrificial_blood"]}`
 
-**Effect:** When the enemy dies, all enemies within 16 blocks gain a 4 health Absorption shield, and are healed 4 health. Absorption Shields cannot be stacked.
+**Effect:** When the enemy dies, nearby mobs gain 1 Absorption Shielding and are healed for 4 health. Each time an entity receives an Absorption Shielding from Sacrificial Blood, the Shielding they receive is +1 additional Absorption Shielding.
 
 ## Passive
 Passive abilities are abilities that trigger and affect the enemy at all times.
@@ -257,11 +274,7 @@ _This will not work properly without Custom Statuses installed!_
 ### Reflect
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["reflect_ranged"]}` `summon zombie ~ ~1 ~ {Tags:["reflect_melee"]}`
 
-**Effect:** The enemy enters a defensive stance based on how close players are. While in this defensive stance, enemies take 80% less damage, move much slower, and repel attacks back at the attacker, dealing 5 damage to the attacker. While in this stance, the enemy holds a unique shield to signify the stance.
-
-**Reflect Ranged** makes the enemy enter this defensive stance if there are no players within 6 blocks of the enemy.
-
-**Reflect Melee** makes the enemy enter this defensive stance if there is any player within 6 blocks of the enemy.
+**Effect:** The enemy either counters ranged or melee attacks. The damage from that attack type is reduced by 50%, and when an attack of that type is received, the enemy is stunned for 0.5 seconds, and has their movement speed and damage reduced for 2 seconds. The attacker takes 50% of the total un-mitigated damage they inflicted on the enemy.
 
 ### Quiver
 **Custom Tag:** `summon skeleton ~ ~1 ~ {Tags:["quiver"]}`
