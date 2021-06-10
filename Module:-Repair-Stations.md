@@ -27,9 +27,13 @@ Otherwise, the item can be returned to the player by attacking the prompt on the
 
 If the nearest player to the station lacks the materials to repair the item, it will highlight the item as "Too Expensive" while displaying the total needed cost. If the item cannot be repaired due to an excessive cost, it will display "Too Expensive" and no cost for whichever quantity is too expensive.
 
-Items with no specified repair or lapis cost will have a default cost of 12 Levels, 4 Lapis Lazuli, and 4 of the Material it is made of. When an item is repaired, its Level and Lapis costs will double. Its Material cost will always be 4.
+Items with no specified repair or lapis cost will have a default cost of 12 Levels, 4 Lapis Lazuli, and 4 of the Material it is made of (see below for exceptions). When an item is repaired, its Level and Lapis costs will double. Material Cost will not increase.
 
-Items with a Level Cost above 50 or a Lapis Cost above 20 cannot be repaired, and will always be marked as too expensive.
+_Material Cost will always be 4, with the exception of Netherite, where the repair cost is 3 Netherite Ingots._
+
+Items with a Level Cost above 50 or a Lapis Cost above 25 cannot be repaired, and will always be marked as too expensive.
+
+These max values can be changed by changing the XPcost and LapisCost scores of $repair_max. (You will need to change these in the load function of the datapack, `cartographer_repair_stations:load/setup`.)
 
 The following Materials are used to repair items in the repair station:
 
