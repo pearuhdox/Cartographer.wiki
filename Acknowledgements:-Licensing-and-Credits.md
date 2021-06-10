@@ -1,12 +1,3 @@
-# Installation
-Each module in Cartographer is designed to include specific mechanics, so mapmakers can pick and choose which mechanics they would like to use in their projects. However, all modules rely on **Cartographer Core**, which is a set of helper functions, and setup functions that enable the other datapacks.
-
-To install Cartographer into a world, simply download all Cartographer files, and place them into the **datapack** folder of the world you wish to install them in. You can install and uninstall different modules simply by removing them from the datapack folder of your world.
-
-You do not need to download the **README** or **LICENSE** files.
-
-As mentioned above, **Cartographer - Core** must be in the datapack folder regardless, as otherwise other modules will not function as intended.
-
 # Licensing
 
 Cartographer is protected by the GNU General Public Use License. What does that mean? Well, in short:
