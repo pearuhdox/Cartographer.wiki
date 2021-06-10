@@ -62,3 +62,6 @@ The following Materials are used to repair items in the repair station:
 **Carrots:** Carrot on a Stick
 
 **Warped Fungus:** Warped Fungus on a Stick
+
+# Limitless Tesseract
+Repair Stations have an additional functionality called the "Limitless Tesseract". Once a player approaches a Repair Station, all future items they would break (by exhausting durability) are stored in the Limitless Tesseract, and can be re-obtained (at empty durability) for a small Material Cost. The Limitless Tesseract can be right clicked on to open, and shows the closest player's inventory of lost items.
