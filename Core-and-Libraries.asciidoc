@@ -4,9 +4,13 @@ All packs outside of Core are designed to be modular, so mappers have the flexib
 
 # Installation
 Installing Cartographer is designed to be fairly simple and easy. To do so:
+
 1. Navigate to the main page of this github (Code in the upper left corner of the site) and download the latest release (found in Releases, on the right side of the main page)
+
 2. Download the source code from the latest release, unzip the source, and drag and drop all Datapacks you want into your datapacks folder of your minecraft world (located in .minecraft/saves). In addition, install Core and all Libraries included in the download in your datapacks folder.
+
 3. Open your world and the packs should auto install. If your world is already open, type `/reload` in the chat to reload your world and install the packs.
+
 4. If installed correctly, you should receive a chat message upon reloading/startup.
 
 5. Alternatively, instead of navigating to Releases, you can download the beta branch by changing your branch from "master" to "beta-branch-2021" (in the upper left corner of the main page, the button that is by default labeled "master"). Once you change your branch, you can use the download from the main page to get the Datapacks and install them in the same way you install the normal release. **Beta versions are not guaranteed to be stable, and may have bugs, optimization issues, or other issues. They also do not have constantly updated changelogs.**
