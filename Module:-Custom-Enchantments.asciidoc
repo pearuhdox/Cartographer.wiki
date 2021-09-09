@@ -9,23 +9,29 @@ Currently, Custom Enchantments have notable limitations with vanilla Minecraft s
 # Advancement Handbook
 Custom Enchantments features its own Advancement handbook page, known as "Arcane Notes". This serves as an in-game guide for players to learn what each enchantment does. Advancements in this tab unlock when a player picks up an item with any (supported) level of a custom enchantment on it.
 
+Arcane Notes provides brief descriptions of an enchant, without going into high details or specifics. When a new one is found, it also provides a chat prompt (this can be disabled) which can be hovered over to read the enchant effect.
+
+Finally, finding the advancement/enchant reveals its entry in the Lexica Cartographia in game wiki system, which will contain a verbose description with all numerical detail.
+
 # Applying Enchantments to Items
 Each enchantment is tracked via a custom NBT tag placed on an item.
 To add a custom enchantment to an item, simply give yourself a copy of the item with the correct tag and the proper level.
 
 For example:
-`/give @p diamond_sword{Frostbite:1} 1`
+`/give @p diamond_sword{CustomEnchantments:[{id:"frostbite",lvl:1b}]} 1`
 will give you one Diamond Sword with the enchantment "Frostbite I" (Frostbite level 1)
 
 This will not apply text information to the item, allowing a mapmaker to customize how they show off enchantments.
 
 However:
-`/give @p diamond_sword{display:{Lore:['{"text":"Frostbite I","color":"gray","italic":false}']},Frostbite:1} 1`
+`/give @p diamond_sword{display:{Lore:['{"text":"Frostbite I","color":"gray","italic":false}']},CustomEnchantments:[{id:"frostbite",lvl:1b}]} 1`
 will give you one Diamond Sword, with Frostbite I, and the corresponding proper item text.
 
-`/give @p diamond_sword{display:{Lore:['{"text":"Frostbite I","color":"gray","italic":false}','{"text":"Duelist I","color":"gray","italic":false}']},Frostbite:1,Duelist:1} 1` is a Diamond Sword with Frostbite I, Duelist I (with lore text for both custom enchantments).
+`/give @p diamond_sword{display:{Lore:['{"text":"Frostbite I","color":"gray","italic":false}','{"text":"Duelist I","color":"gray","italic":false}']},CustomEnchantments:[{id:"frostbite",lvl:1b},{id:"duelist",lvl:1b}]} 1` is a Diamond Sword with Frostbite I, Duelist I (with lore text for both custom enchantments).
 
 You can also add these custom enchantments using [MCStacker](https://mcstacker.net/), by writing the custom nbt tag in the "Custom Tags" section when creating an item. Then add the lore text in the lore section. (Minecraft's default text settings for enchants are "Italics False" and "Gray" color.
+
+Be noted that when you use MCStacker's import function, there is a bug that will replace double quotes in the enchantment format with single quotes. This will cause the nbt to be formatted improperly and thus the custom effects will not work.
 
 If a number or tag is placed on an item that is not supported, enchantments will not work properly (or at all).
 
@@ -39,14 +45,14 @@ Cartographer makes some modifications to existing enchantments and adds alternat
 
 ## Vanilla Replacement Enchantments (2.0 Enchantments)
 ### Loyalty
-**Custom Tag:** `{Loyalty:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"loyalty",lvl:1b}]}`
 
 **Maximum Supported Level:** 10
 
 **Description:** This trident returns to the user when thrown. The trident returns faster if it hits an entity, and based on the level of Loyalty. When thrown, a placeholder item is placed in the item where the trident was, which is replaced when the trident returns.
 
 ### Thorns
-**Custom Tag:** `{Thorns:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"thorns",lvl:1b}]}`
 
 **Maximum Supported Level:** 20
 
@@ -61,113 +67,113 @@ The maximum supported level is the maximum level that can be placed on an item t
 Passive Enchantments are enchantments that work while held (in either hand) or worn.
 
 ### Adrenaline
-**Custom Tag:** `{Adrenaline:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"adrenaline",lvl:1b}]}`
 
 **Maximum Supported Level:** 6
 
 **Description:** When the holder/wearer kills a mob, they gain a temporary speed improvement. The speed improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
 
 ### Agility
-**Custom Tag:** `{Agility:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"agility",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
 **Description:** The holder/wearer can jump an additional 1 block higher per level. (Up to a total of 5 more blocks).
 
 ### Aquadynamic
-**Custom Tag:** `{Aquadynamic:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"aquadynamic",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** The holder or wearer enters water with 8 seconds of Dolphin's Grace. When not sprint swimming in water, they receive 8 seconds of Conduit Power. Sprint swimming refreshes the Dolphin's Grace.
 
 ### Concealed
-**Custom Tag:** `{Concealed:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"concealed",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** When held or worn, the user gains "Stealth" when out of combat or after killing a mob. While stealthed, you have Invisibility, and your next melee attack will do 50% additional damage. Taking or dealing damages removes the user from Stealth.
 
 ### Cleansing
-**Custom Tag:** `{FatigueCleansing:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"fatigue_cleansing",lvl:1b}]}`
 
-**Custom Tag:** `{SlownessCleansing:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"slowness_cleansing",lvl:1b}]}`
 
-**Custom Tag:** `{WeaknessCleansing:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"weakness_cleansing",lvl:1b}]}`
 
-**Custom Tag:** `{PoisonCleansing:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"poison_cleansing",lvl:1b}]}`
 
-**Custom Tag:** `{WitherCleansing:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"wither_cleansing",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** While held or worn, the user is immune to the specified debuff. When they would receive this debuff, they instead receive 10 seconds of Hunger II. While hungered, the user cannot cleanse the specified debuff.
 
 ### Energetic
-**Custom Tags:** `{Energetic:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"energetic",lvl:1b}]}`
 
 **Maximum Supported Level:** 6
 
 **Description:** When the holder/wearer kills a mob, they gain a temporary mining speed improvement. The mining speed improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
 
 ### Evasion
-**Custom Tags:** `{Evasion:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"evasion",lvl:1b}]}`
 
 **Maximum Supported Level:** 20
 
 **Description:** When the holder/wearer takes damage, they have a 4% chance per level to dodge, capping at 80%. Dodging negates all damage that would have been dealt. Additionally, when you dodge, enemies within 8 blocks are blinded and knocked back.
 
 ### Frenzy
-**Custom Tags:** `{Frenzy:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"frenzy",lvl:1b}]}`
 
 **Maximum Supported Level:** 6
 
 **Description:** When the holder/wearer kills a mob, they gain a temporary attack damage improvement. The attack damage improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
 
 ### Lifesteal
-**Custom Tags:** `{Lifesteal:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"lifesteal",lvl:1b}]}`
 
 **Maximum Supported Level:** 10
 
 **Description:** When the holder or wearer kills a mob, they restore 1 health per level immediately. Levels above 5 restore 1 health per level over 1.25 seconds instead of instantly.
 
 ### Rally
-**Custom Tags:** `{Rally:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"rally",lvl:1b}]}`
 
 **Maximum Supported Level:** 10
 
 **Description:** When attacked, a percentage of the damage the holder/wearer took can be restored by attacks they make in the next 2.5 seconds. During those 2.5 seconds, you deal 25% more melee damage and attack 25% faster. Initially, 15% of the damage you took can be restored, with each additional level up to 4 increasing the percentage by 10%, and each additional level after that increasing the percentage by 5%. (Max of 75%)
 
 ### Regeneration
-**Custom Tags:** `{Regeneration:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"regeneration",lvl:1b}]}`
 
 **Maximum Supported Level:** 10
 
 **Description:** The holder or wearer passively regenerates health, independent of their hunger. Health is initially regenerated at 1 Health per 4 seconds, with each additional level reducing the time to heal by 0.33 seconds.
 
 ### Satiation
-**Custom Tags:** `{Satiation:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"satiation",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** When the holder/wearer consumes a food item (or drinkable potion) they will receive 15 seconds of Absorption and 5 seconds of Resistance I. The user receives Absorption with potency equal to the level of Satiation.
 
 ### Second Wind
-**Custom Tags:** `{SecondWind:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"second_wind",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** While you have no Absorption Health, you will be protected from a lethal attack, cleansing all potion effects. When you are, your fatal hit protection is removed, and you receive a "Fatal Shield", which lasts for at most 10 seconds. While you have this Fatal Shield, killing a mob will restore health equal to the remaining value of the shield and restore your fatal hit protection (cleansing the shield). If the Fatal Shield runs out, either by being damaged or running out of time, the player is instead dealt a heavy instance of damage, 20% of which is "true damage". Successive triggers of Second Wind reduce the starting shield value by 4 (minimum of 4), reduce the starting duration by 3 seconds (minimum of 4), and increase the damage dealt by 15.
 
 ### Soulbound
-**Custom Tags:** `{Soulbound:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"soulbound",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** When dropped on death, this item is immediately returned to your inventory when you respawn. The item cannot be destroyed by anything that would destroy an item.
 
 ### Spurs
-**Custom Tags:** `{Spurs:1}`
+**Custom Tags:** `{CustomEnchantments:[{id:"spurs",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
@@ -176,17 +182,17 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 ## Melee Enchantments
 Melee Enchantments are enchantments that apply when attacking mobs with a melee weapon.
 
-### Committed
-**Custom Tag:** `{Committed:1}`
+### Exposing
+**Custom Tag:** `{CustomEnchantments:[{id:"exposing",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
-**Description:** This weapon inflicts Exposed (from Custom Statuses) for 4 seconds when hitting an enemy. The Exposed potency is equal to the level of Committed.
+**Description:** This weapon inflicts Exposed (from Custom Statuses) for 4 seconds when hitting an enemy. The Exposed potency is equal to the level of Exposing.
 
 _Custom Statuses is required for this enchant to work properly!_
 
-### Decay
-**Custom Tag:** `{Decay:1}`
+### Infection
+**Custom Tag:** `{CustomEnchantments:[{id:"infection",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
@@ -195,49 +201,49 @@ _Custom Statuses is required for this enchant to work properly!_
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Duelist
-**Custom Tag:** `{Duelist:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"duelist",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
 **Description:** This weapon deals an additional 2.5 damage per level to "Illager" enemies. Illager enemies include Evokers, Illusioners, Pillagers, Ravagers, Vindicators, Vexes, and Witches.
 
 ### Echo
-**Custom Tag:** `{Echo:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"echo",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** The user stores (Level + 1) Echo charges. When the user attacks, they consume an Echo charge to instantly refill the attack meter. Echo charges are refunded on mob kills, and out of combat while holding the weapon.
 
 ### Evocation
-**Custom Tag:** `{Evocation:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"evocation",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** 'Special' attacks (sprint attacks, critical hits, or sneaking attacks) create Evoker Fangs directed away from you. The pattern of fangs made is dependent on the type of special attack used. Special attacks briefly reduce attack speed by 70% (-20% penalty per additional level of Evocation). Evoker fangs will inflict non-damage effects (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) of other enchantments on the Evocation weapon. Fangs from Evocation are destroyed if a player walks over them (they cannot damage players).
 
 ### Executioner
-**Custom Tag:** `{Executioner:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"executioner",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** When a mob is attacked by this weapon, if the attack would leave them below 10% of their health, they are immediately killed instead. Additional levels increase this threshold by 10% per level.
 
 ### Frostbite
-**Custom Tag:** `{Frostbite:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"frostbite",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
 **Description:** This weapon inflicts Slowness for 4 seconds when hitting an enemy. The Slowness potency is equal to the level of Frostbite.
 
 ### Hunter
-**Custom Tag:** `{Hunter:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"hunter",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
 **Description:** This weapon deals an additional 2.5 damage to "monstrous" enemies. Monstrous enemies include Blazes, Creepers, Endermen, Guardians, Elder Guardians, Hoglins, and (Non-Undead) Piglins and Piglin Brutes.
 
-### Overload
-**Custom Tag:** `{Overload:1}`
+### Electrocute
+**Custom Tag:** `{CustomEnchantments:[{id:"electrocute",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
@@ -246,7 +252,7 @@ _Custom Statuses is required for this enchant to work properly!_
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Stunning
-**Custom Tag:** `{Stunning:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"stunning",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
@@ -255,28 +261,28 @@ _Custom Statuses is required for this enchant to work properly!_
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Surging Strike
-**Custom Tag:** `{SurgingStrike:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"surging_strike",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** This weapon creates piercing attacks that hit up to 4 blocks in a straight line from the attacker. Piercing attacks deal 50/55/75% damage (equivalent to Sweeping Edge) to enemies hit by them. Sprinting increases the range of piercing attacks to 7 blocks, and melee effect enchantments (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) are applied to the targets.
 
 ### Transfiguration
-**Custom Tag:** `{Transfiguration:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"transfiguration",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
 **Description:** This weapon has a 5% chance per level to turn a hostile hit enemy into a Poultrygheist. Poultrygheists are special chickens that can only drop "Suspicious Meat". When it triggers, it is placed on an internal 15 second cooldown. Transfiguration does not affect enemies with the "elite" or "boss" tag.
 
-### Vanquisher
-**Custom Tag:** `{Vanquisher:1}`
+### Unchanting
+**Custom Tag:** `{CustomEnchantments:[{id:"unchanting",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
 **Description:** "Elite" enemies attacked by this weapon take 2.5 additional damage per level. (Elite enemies are any mob with the "elite" tag.)
 
-### Vicious
-**Custom Tag:** `{Vicious:1}`
+### Bleeding
+**Custom Tag:** `{CustomEnchantments:[{id:"bleeding",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
@@ -287,8 +293,8 @@ _Custom Statuses is required for this enchant to work properly!_
 ## Ranged Enchantments
 Ranged Enchantments are enchantments that apply to projectiles from ranged weapons (Bows, Crossbows, and Tridents).
 
-### Conductive
-**Custom Tag:** `{Conductive:1}`
+### Electrode
+**Custom Tag:** `{CustomEnchantments:[{id:"electrode",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
@@ -297,14 +303,14 @@ Ranged Enchantments are enchantments that apply to projectiles from ranged weapo
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Frost
-**Custom Tag:** `{Frost:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"frost",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** Arrows from this weapon inflict Slowness II for 5 seconds.
 
 ### Flash
-**Custom Tag:** `{Flash:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"flash",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
@@ -312,8 +318,8 @@ _Custom Statuses is required for this enchant to work properly!_
 
 _Custom Statuses is required for this enchant to work properly!_
 
-### Pin Down
-**Custom Tag:** `{PinDown:1}`
+### Expose
+**Custom Tag:** `{CustomEnchantments:[{id:"expose",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
@@ -322,14 +328,14 @@ _Custom Statuses is required for this enchant to work properly!_
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Point Blank
-**Custom Tag:** `{PointBlank:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"point_blank",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** Arrows fired from this weapon gain +70% bonus damage per level, which is quickly lost as the arrow travels. The arrow loses the full bonus after traveling for half a second.
 
-### Putrefy
-**Custom Tag:** `{Putrefy:1}`
+### Infect
+**Custom Tag:** `{CustomEnchantments:[{id:"infect",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
@@ -338,14 +344,14 @@ _Custom Statuses is required for this enchant to work properly!_
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Sharpshot
-**Custom Tag:** `{Sharpshot:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"sharpshot",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** Arrows fired from this weapon gain +50% bonus damage per level, per second they travel.
 
 ### Auto Charge
-**Custom Tag:** `{AutoCharge:1,Charged:0b}`
+**Custom Tag:** `{CustomEnchantments:[{id:"auto_charge",lvl:1b}],Charged:0b}`
 _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto reload until the player manually loads and fires a shot._
 
 **Maximum Supported Level:** 1
@@ -353,22 +359,22 @@ _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto 
 **Description:** An enchant unique to Crossbows. When the holder kills a mob, the crossbow automatically reloads itself (for free). Auto Charge only activates if the crossbow is held in the offhand, or in the hotbar.
 
 ### Deadeye
-**Custom Tag:** `{Deadeye:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"deadeye",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** An enchant unique to Crossbows. This crossbow fires instant traveling bolts that auto lock onto enemies instead of arrows. Deadeye bolts do 10 damage. When combined with Trueshot, the range is increased. When combined with Curse of Encumbering, the range is decreased. When combined with Multishot, it instead creates a spread of non-autolocked projectiles that spray in a fan from the attacker in the direction they are looking. The projectiles have reduced default range and damage.
 
 ### Repeating
-**Custom Tag:** `{Repeating:1,Ammo:0}`
+**Custom Tag:** `{CustomEnchantments:[{id:"repeating",lvl:1b}],Ammo:0}`
 _Repeating requires "Ammo:0" to be set. Otherwise, the item will not load arrows properly._
 
 **Maximum Supported Level:** 7
 
-**Description:** An enchant unique to Crossbows. When loaded, an additional arrow is stored per level of Repeating. These Arrows can be fired in quick succession after each other, without needing to reload. When combined with Auto Charge, Auto Charge will restore 1 ammunition to the reserve.
+**Description:** An enchant unique to Crossbows. When loaded, an additional arrow is stored per level of Repeating. These Arrows can be fired in quick succession after each other, without needing to reload. When combined with Auto Charge, Auto Charge will restore 1 ammunition to the reserve (identical to the last arrow fired).
 
-### Rend
-**Custom Tag:** `{Rend:1}`
+### Bleed
+**Custom Tag:** `{CustomEnchantments:[{id:"bleed",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
@@ -377,49 +383,49 @@ _Repeating requires "Ammo:0" to be set. Otherwise, the item will not load arrows
 _Custom Statuses is required for this enchant to work properly!_
 
 ### Tempo Theft
-**Custom Tag:** `{TempoTheft:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"tempo_theft",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** Arrows from this weapon steal speed from the target. 15% of the target's movement speed per level is stolen from the attacked mob and given to the attacker for 10 seconds.
 
 ### Trueshot
-**Custom Tag:** `{Trueshot:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"trueshot",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** Arrows from this weapon are unaffected by gravity and move twice as fast. (Their damage is unaffected)
 
-### Volatile
-**Custom Tag:** `{Volatile:1}`
+### Explosive
+**Custom Tag:** `{CustomEnchantments:[{id:"explosive",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** Arrows from this weapon detonate fireworks when they hit enemies, dealing equivalent damage to the arrow. Ranged effect enchantments (Conductive, Flash, Frost, Pin Down, Putrefy, Rend) are also applied to the firework explosion.
 
 ### Current
-**Custom Tag:** `{Current:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"current",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** An enchant unique to Tridents. When thrown, an enemy hit by the trident will be dragged to the position of the trident (whether it has Loyalty or not). When it returns, your next attack recharges much faster.
 
 ### Hydraulic
-**Custom Tag:** `{Hydraulic:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"hydraulic",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** An enchant unique to Tridents. When thrown, instead of creating a trident projectile, create a large wave of water, which deals 7 damage to enemies in a cone in front of you, and knocks them all back. When combined with Tempest, Tempest will increase the damage of Hydraulic shoves.
 
 ### Ricochet
-**Custom Tag:** `{Ricochet:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"ricochet",lvl:1b}]}`
 
 **Maximum Supported Level:** 3
 
 **Description:** An enchant unique to Tridents. When thrown, after hitting an enemy, a jet of water will bounce off the target to a nearby enemy, dealing 7 damage. The jet of water will bounce to up to as many enemies as the level of Ricochet. Enemies must be within melee range of each other to be bounced to. When combined with Tempest, Tempest will increase the damage of Ricochet bounces.
 
 ### Tempest
-**Custom Tag:** `{Tempest:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"tempest",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
@@ -429,21 +435,21 @@ _Custom Statuses is required for this enchant to work properly!_
 Tool Enchantments are enchantments that apply when using tools or breaking specific blocks.
 
 ### Eruption
-**Custom Tag:** `{Eruption:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"eruption",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
 **Description:** An enchant unique to Pickaxes. When breaking a spawner, deal 3 damage per level to all enemies within 8 blocks. Additionally, melee effect enchantments (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) that are on the Eruption item are also applied.
 
 ### Sapper
-**Custom Tag:** `{Sapper:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"sapper",lvl:1b}]}`
 
 **Maximum Supported Level:** 10
 
 **Description:** An enchant for Pickaxes. When this pickaxe breaks a spawner, the user is healed 1 health per level instantly. Levels above 5 restore 1 health per level over 1.25 seconds instead of instantly. Additionally, the effects of Adrenaline, Energetic, and Frenzy will occur (if they are also on the tool).
 
 ### Splintering
-**Custom Tag:** `{Splintering:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"splintering",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
@@ -455,11 +461,11 @@ _Custom Statuses is required for this enchant to work properly!_
 These are other enchantments that do not fit into other categories.
 
 ### Infinity
-**Custom Tag:** `{Infinity:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"infinity",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
-**Description:** A special version of Infinity for consumables. This Infinity on any consumable item (food, potions, ender pearls) prevents it from being used up when used.
+**Description:** A special version of Infinity for consumables. This Infinity on any consumable item prevents it from being used up when used. (This applies to potions, blocks, food, ender pearls, pretty much anything that can be used that doesn't have durability or isn't a tool.)
 
 _Normal Infinity does not have this effect on consumables. This special version must be applied. This custom version of Infinity does not work on bows._
 
@@ -467,35 +473,35 @@ _Normal Infinity does not have this effect on consumables. This special version 
 These are curse enchantments.
 
 ### Curse of Encumbering
-**Custom Tag:** `{CurseEncumbering:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_encumbering",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** Unique to bows and crossbows. Arrows fired from the weapon have half the velocity (their damage is unaffected).
 
 ### Curse of Malevolence
-**Custom Tag:** `{CurseMalevolence:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_malevolence",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** When more than one item with **Curse of Malevolence** is held in the hotbar, offhand, or armor slots, the user is inflicted with Blindness.
 
 ### Curse of Regret
-**Custom Tag:** `{CurseRegret:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_regret",lvl:1b}]}`
 
 **Maximum Supported Level:** 5
 
-**Description:** Consuming the durability of this item deals 2 damage to the user per level. This damage is negated by all sources of damage resistance.
+**Description:** Consuming the durability of this item deals 2 damage to the user per level. This damage is negated by all sources of damage resistance. The damage is only taken when the durability is consumed.
 
 ### Curse of Shattering
-**Custom Tag:** `{CurseShattering:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_shattering",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
 **Description:** When the user dies and drops this item, it loses 50% of its remaining durability.
 
 ### Two Handed
-**Custom Tag:** `{CurseTwoHanded:1}`
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_two_handed",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
