@@ -69,30 +69,36 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 ### Adrenaline
 **Custom Tag:** `{CustomEnchantments:[{id:"adrenaline",lvl:1b}]}`
 
-**Maximum Supported Level:** 6
+**Description:** When the holder or wearer kills a mob, they gain a decaying speed buff. The buff decays (reduces in power) over the next 10 seconds. Kills refresh the buff at maximum potency.
 
-**Description:** When the holder/wearer kills a mob, they gain a temporary speed improvement. The speed improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
+**Maximum Level:** 6
+
+**Scaling:** +20% Speed Maximum (per level)
 
 ### Agility
 **Custom Tag:** `{CustomEnchantments:[{id:"agility",lvl:1b}]}`
 
-**Maximum Supported Level:** 5
+**Description:** The holder/wearer can jump higher.
 
-**Description:** The holder/wearer can jump an additional 1 block higher per level. (Up to a total of 5 more blocks).
+**Maximum Level:** 5
+
+**Scaling:** +1 Block of Jump Height (per level)
 
 ### Aquadynamic
 **Custom Tag:** `{CustomEnchantments:[{id:"aquadynamic",lvl:1b}]}`
 
-**Maximum Supported Level:** 1
-
 **Description:** The holder or wearer enters water with 8 seconds of Dolphin's Grace. When not sprint swimming in water, they receive 8 seconds of Conduit Power. Sprint swimming refreshes the Dolphin's Grace.
+
+**Maximum Level:** 1
 
 ### Concealed
 **Custom Tag:** `{CustomEnchantments:[{id:"concealed",lvl:1b}]}`
 
-**Maximum Supported Level:** 1
+**Description:** When the holder or wearer kills a mob, they are Stealthed for a limited time. While Stealthed, your next melee attack deals 50% additional damage. Taking damage or dealing melee damage removes Stealthed. Each armor piece you wear reduces the melee attack damage bonus by 5%.
 
-**Description:** When held or worn, the user gains "Stealth" when out of combat or after killing a mob. While stealthed, you have Invisibility, and your next melee attack will do 50% additional damage. Taking or dealing damages removes the user from Stealth.
+**Maximum Level:** 6
+
+**Scaling:** 3 Seconds | +2 seconds (per extra level)
 
 ### Cleansing
 **Custom Tag:** `{CustomEnchantments:[{id:"fatigue_cleansing",lvl:1b}]}`
@@ -105,65 +111,83 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Custom Tag:** `{CustomEnchantments:[{id:"wither_cleansing",lvl:1b}]}`
 
-**Maximum Supported Level:** 1
-
 **Description:** While held or worn, the user is immune to the specified debuff. When they would receive this debuff, they instead receive 10 seconds of Hunger II. While hungered, the user cannot cleanse the specified debuff.
+
+**Maximum Level:** 1
 
 ### Energetic
 **Custom Tags:** `{CustomEnchantments:[{id:"energetic",lvl:1b}]}`
 
-**Maximum Supported Level:** 6
+**Description:** When the holder or wearer kills a mob, they gain a decaying mining and attack speed buff. The buff decays over the next 10 seconds. Kills refresh the buff at maximum potency.
 
-**Description:** When the holder/wearer kills a mob, they gain a temporary mining speed improvement. The mining speed improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
+**Maximum Level:** 6
+
+**Scaling:** +20% Haste Maximum (per level) 
 
 ### Evasion
 **Custom Tags:** `{CustomEnchantments:[{id:"evasion",lvl:1b}]}`
 
-**Maximum Supported Level:** 20
+**Description:** When the holder or wearer takes damage, they have a chance to dodge. Dodging the attack negates all damage it would do, then repels and blinds enemies within 8 blocks for 3 seconds.
 
-**Description:** When the holder/wearer takes damage, they have a 4% chance per level to dodge, capping at 80%. Dodging negates all damage that would have been dealt. Additionally, when you dodge, enemies within 8 blocks are blinded and knocked back.
+**Maximum Level:** 20
+
+**Scaling:** +4% dodge chance per level
 
 ### Frenzy
 **Custom Tags:** `{CustomEnchantments:[{id:"frenzy",lvl:1b}]}`
 
-**Maximum Supported Level:** 6
+**Description:** When the holder or wearer kills a mob, they gain a decaying melee attack damage buff. The buff decays over the next 10 seconds. Kills refresh the buff at maximum potency.
 
-**Description:** When the holder/wearer kills a mob, they gain a temporary attack damage improvement. The attack damage improvement is equal to 20% per level. The improvement drains over time in potency, lasting for 10 seconds. 2% potency is drained per second (2% additional per level).
+**Maximum Level:** 6
+
+**Scaling:** +20% Attack Damage Maximum (per level)
 
 ### Lifesteal
 **Custom Tags:** `{CustomEnchantments:[{id:"lifesteal",lvl:1b}]}`
 
-**Maximum Supported Level:** 10
+**Description:** When the holder or wearer kills a mob, health immediately. Healing from levels above 5 is restored at a rate of 1 health / 1.25 seconds instead of instantly.
 
-**Description:** When the holder or wearer kills a mob, they restore 1 health per level immediately. Levels above 5 restore 1 health per level over 1.25 seconds instead of instantly.
+**Maximum Level:** 10
+
+**Scaling:** +1 Health (per level)
 
 ### Rally
 **Custom Tags:** `{CustomEnchantments:[{id:"rally",lvl:1b}]}`
 
-**Maximum Supported Level:** 10
+**Description:** When attacked, a percentage of the damage the holder/wearer took can be restored by attacks they make in the next 2.5 seconds. During those 2.5 seconds, you deal 25% more melee damage and attack 25% faster. The percentage of health that can be recovered depends on the total levels of Rally (With a max of 75%). 1 Health will always be able to be recovered.
 
-**Description:** When attacked, a percentage of the damage the holder/wearer took can be restored by attacks they make in the next 2.5 seconds. During those 2.5 seconds, you deal 25% more melee damage and attack 25% faster. Initially, 15% of the damage you took can be restored, with each additional level up to 4 increasing the percentage by 10%, and each additional level after that increasing the percentage by 5%. (Max of 75%)
+**Maximum Level:** 10
+
+**Scaling:** +15% Recovery (I) | +10% (per level II-V) | +5% (per additional level above V)
 
 ### Regeneration
 **Custom Tags:** `{CustomEnchantments:[{id:"regeneration",lvl:1b}]}`
 
-**Maximum Supported Level:** 10
+**Description:** The holder or wearer passively regenerates health over time, independent of their hunger.
 
-**Description:** The holder or wearer passively regenerates health, independent of their hunger. Health is initially regenerated at 1 Health per 4 seconds, with each additional level reducing the time to heal by 0.33 seconds.
+**Maximum Level:** 10
+
+**Scaling:** +1 Health / 4 seconds | -0.33 seconds (per extra level)
 
 ### Satiation
 **Custom Tags:** `{CustomEnchantments:[{id:"satiation",lvl:1b}]}`
 
-**Maximum Supported Level:** 3
+**Description:** When the holder/wearer consumes a food item (or drinkable potion) they will receive 15 seconds of Absorption and 5 seconds of Resistance I.
 
-**Description:** When the holder/wearer consumes a food item (or drinkable potion) they will receive 15 seconds of Absorption and 5 seconds of Resistance I. The user receives Absorption with potency equal to the level of Satiation.
+**Maximum Level:** 3
+
+**Scaling:** +1 Absorption Potency (per level)
 
 ### Second Wind
 **Custom Tags:** `{CustomEnchantments:[{id:"second_wind",lvl:1b}]}`
 
 **Maximum Supported Level:** 1
 
-**Description:** While you have no Absorption Health, you will be protected from a lethal attack, cleansing all potion effects. When you are, your fatal hit protection is removed, and you receive a "Fatal Shield", which lasts for at most 10 seconds. While you have this Fatal Shield, killing a mob will restore health equal to the remaining value of the shield and restore your fatal hit protection (cleansing the shield). If the Fatal Shield runs out, either by being damaged or running out of time, the player is instead dealt a heavy instance of damage, 20% of which is "true damage". Successive triggers of Second Wind reduce the starting shield value by 4 (minimum of 4), reduce the starting duration by 3 seconds (minimum of 4), and increase the damage dealt by 15.
+**Description:** While you have no Absorption Health, you will be protected from a lethal attack, cleansing all potion effects. When you are, your fatal hit protection is removed, and you receive a 'Fatal Shield' which lasts for at most 10 seconds. While you have this Fatal Shield, killing a mob will restore health equal to the remaining value of the shield and restore your fatal hit protection (cleansing the shield). If the Fatal Shield runs out, either by being damaged or running out of time, the player is instead dealt a heavy instance of damage.
+
+**Maximum Level:** 1
+
+**Scaling:** With each successive trigger, the starting shield value by 4 (minimum of 4), the starting duration is reduced by 3 seconds (minimum of 4), and penalty damage is increased by 15 (starts at 10).
 
 ### Soulbound
 **Custom Tags:** `{CustomEnchantments:[{id:"soulbound",lvl:1b}]}`
@@ -175,9 +199,9 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 ### Spurs
 **Custom Tags:** `{CustomEnchantments:[{id:"spurs",lvl:1b}]}`
 
-**Maximum Supported Level:** 1
+**Description:** The holder or wearer breaks nearby foliage, webs, and berry bushes as they travel.
 
-**Description:** When worn or held, walking destroys nearby webs, berry bushes, and tall foilage.
+**Maximum Level:** 1
 
 ## Melee Enchantments
 Melee Enchantments are enchantments that apply when attacking mobs with a melee weapon.
