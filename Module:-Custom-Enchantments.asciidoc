@@ -59,7 +59,7 @@ While not enchantments, Cartographer's Arcane Notes and Lexica have entries for 
 
 **Maximum Supported Level:** 20
 
-**Description:** When the holder/wearer takes damage, they will deal damage back to the attacker equal to the level of Thorns on all equipped items. Additionally, melee effect enchantments (Committed, Decay, Knockback, Fire Aspect, Frostbite, Overload, Stunning, Vicious) that are on the Thorns items are also applied.
+**Description:** When the holder/wearer takes damage, they will deal damage back to the attacker equal to the level of Thorns on all equipped items. Additionally, melee effect enchantments (such as Fire Aspect) that are on the Thorns items are also applied.
 
 # Enchantment Descriptions
 This is a list of all custom enchantments currently included in **Cartographer - Custom Enchantments**. Each description will provide its custom tag, maximum supported level, and a description of what the enchantment does.
