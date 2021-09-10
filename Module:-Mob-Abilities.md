@@ -40,7 +40,9 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 8 Seconds
 
-**Effect:** The enemy roars, and after a brief delay, charges in a straight line in the direction its facing. Players standing in the enemy's path are run over, taking 10 damage. The charge path is visible as the enemy prepares the attack. Charge will break blocks while the enemy moves.
+**Effect:** The enemy roars, and after a brief delay, charges in a straight line in the direction its facing. Players standing in the enemy's path are run over, taking damage. The charge path is visible as the enemy prepares the attack. Charge will break blocks while the enemy moves.
+
+**Damage:** 250% (of total Attack Damage)
 
 ### Cloaker
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.cloaker","ca.has_active"]}`
@@ -56,7 +58,9 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The mob laughs and after a brief delay, attacks the area in front of it. When it does, if it hits an enemy, it deals 4 damage and blinds them for 1 second. The mob will copy the weapon the player is currently holding, lose Disarm, and trade for a different mob ability based on the item copied.
+**Effect:** The mob laughs and after a brief delay, attacks the area in front of it. When it does, if it hits an enemy, it deals damage and blinds them for 1 second. The mob will copy the weapon the player is currently holding, lose Disarm, and trade for a different mob ability based on the item copied.
+
+**Damage:** 100% (of total Attack Damage)
 
 ### Duplicator
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.duplicator","ca.has_active"]}`
@@ -75,7 +79,9 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of flames all around it. Players within the burst take 8 damage, and the ground they are standing on is set on fire. While charging, the enemy's speed and damage are reduced.
+**Effect:** The enemy charges up, and after a delay, releases a burst of energy all around it. Players within the burst take damage. While charging, the enemy's speed and damage are reduced.
+
+**Damage:** 200% (of total Attack Damage)
 
 ### Healer
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.healer","ca.has_active"]}`
@@ -89,28 +95,38 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 8 Seconds
 
-**Effect:** The enemy laughs, and winds up an attack. After a brief delay, the enemy launches a hook projectile. Players caught by the hook projectile take 4 damage, and are dragged directly in front of the mob. After capturing a player, the mob cannot attack for 1 second. The path the hook is going to travel on can be seen during the windup.
+**Effect:** The enemy laughs, and winds up an attack. After a brief delay, the enemy shoots a hook in the direction it is facing. Players caught by the hook projectile take damage and are hooked. Over the next 5 seconds or until the hookshot mob attacks the player with a basic attack, the hooked player is dragged towards the mob.
+
+**Damage:** 50% (of total Attack Damage)
 
 ### Laser
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.laser","ca.has_active"]}`
 
 **Cooldown:** 12 Seconds
 
-**Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser casts an explosion at the end of it, dealing 18 splash damage and knocking entities back. The laser can be blocked by moving out of line of sight of the enemy, exploding instead at the obstruction. The explosion can break blocks.
+**Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser casts an explosion at the end of it, dealing splash damage and knocking entities back. The laser can be blocked by moving out of line of sight of the enemy, exploding instead at the obstruction. The explosion can break blocks.
+
+**Explosion Strength:** 1 + (1 per 8 Attack Damage) [Rounded Down to nearest Integer]
+
+_The above metric is equivalent to any explosion in the game. For reference, 3 is a standard Creeper explosion._
 
 ### Magic Missile
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.magic_missile","ca.has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy becomes immobile, and charges up. After a delay, the enemy creates a Magic Missile projectile, which chases after players. The missile chases after the target. When it collides with a block or player, it explodes, dealing 8 damage to nearby entities. After exploding, it leaves a cloud of temporary miasma, which inflicts 8 seconds of Wither II.
+**Effect:** The enemy becomes immobile, and charges up. After a delay, the enemy creates a Magic Missile projectile, which chases after players. The missile chases after the target. When it collides with a block, player, projectile, or melee attack, it explodes, dealing damage to nearby entities.
+
+**Projectile Damage:** 6 + (3 per 8 Total Attack Damage)
 
 ### Smash
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.smash","ca.has_active"]}`
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy growls and leaps forwards into the air. When it lands, it smashes the ground around it, dealing 8 damage to players caught in the blast.
+**Effect:** The enemy growls and leaps forwards into the air. When it lands, it smashes the ground around it, dealing damage to players caught in the blast.
+
+**Damage:** 200% (of total Attack Damage)
 
 **Additional Parameters:**
 `recast` and `rerecast` can be added to the mob to make it attack with successive smashes (1 or 2 additional).
@@ -120,7 +136,9 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 6 Seconds
 
-**Effect:** The enemy pauses and readies an attack. After a very brief delay, it slashes a cone in front and around it, dealing 6 damage, and moving forwards with the attack.
+**Effect:** The enemy pauses and readies an attack. After a very brief delay, it slashes a cone in front and around it, dealing damage, and moving forwards with the attack.
+
+**Damage:** 150% (of total Attack Damage)
 
 **Additional Parameters:**
 `recast` and `rerecast` tags can be added to the mob to make it attack with successive sweeps (1 or 2 additional).
@@ -134,14 +152,18 @@ _This ability will only work properly with Custom Statuses installed!_
 
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a cone burst of 5 trap projectiles aimed behind the player. These projectiles arm when they hit the ground, creating fields of Slowness III and Instant Damage I.
+**Effect:** The enemy charges up, and after a delay, releases a cone burst of 5 trap projectiles aimed behind the player. These projectiles arm when they hit the ground, creating fields of Slowness and Instant Damage I.
+
+**Slowness Scaling:** Slowness II (+1 Potency for every 4 Attack Damage)
 
 ### Webshot
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.webshot","ca.has_active"]}`
 
 **Cooldown:** 8 Seconds
 
-**Effect:** The enemy briefly becomes immobile, and after a brief delay, fires a string of web at the player. Players hit by the web are dealt 6 damage, and cobweb is placed at their feet. The web path is visible before it is fired.
+**Effect:** The enemy briefly becomes immobile, and after a brief delay, fires a string of web at the player. Players hit by the web are dealt damage, and cobweb is placed at their feet. The web path is visible before it is fired.
+
+**Damage:** 150% (of total Attack Damage)
 
 ### Wither Storm
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.wither_storm","ca.has_active"]}`
@@ -149,6 +171,118 @@ _This ability will only work properly with Custom Statuses installed!_
 **Cooldown:** 20 Seconds
 
 **Effect:** The enemy briefly becomes immobile and blind. After a lengthy charge, it releases a surge of wither skulls, which are rained down around nearby players.
+
+## Traits
+Traits are addons to active abilities that add additional effects to an active attack. When a mob attacks with an active. Traits do not do something unless paired with an active ability or the "Touch" passive (see below)
+
+## Stat Traits
+Traits that modify stats on mobs (relating to abilities)
+
+### Mystic
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.mystic"]}`
+
+**Effect:** The mob deals 1.5x Ability Damage.
+
+### Arcane
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.arcane"]}`
+
+**Effect:** The mob deals 2x Ability Damage.
+
+### Muted
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.muted"]}`
+
+**Effect:** The mob deals 0.75x Ability Damage.
+
+### Dampened
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.dampened"]}`
+
+**Effect:** The mob deals 0.5x Ability Damage.
+
+### Quickened
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.quickened"]}`
+
+**Effect:** The mob's cooldowns are reduced by 25%.
+
+### Hastened
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.hastened"]}`
+
+**Effect:** The mob's cooldowns are reduced by 50%.
+
+### Fatigued
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.fatigued"]}`
+
+**Effect:** The mob's cooldowns are increased by 25%.
+
+### Sluggish
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.sluggish"]}`
+
+**Effect:** The mob's cooldowns are increased by 50%.
+
+## Attack Traits
+Traits that trigger when the player is hit by an ability.
+
+### Blazing
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.blazing"]}`
+
+**Effect:** Mob abilities light the ground below attacked players on fire.
+
+### Glacial
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.glacial"]}`
+
+**Effect:** Mob abilities inflict attacked players with a speed penalty. The penalty is -60% and decays (to 0%) over the next 6 seconds.
+
+### Overloading
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.overloading"]}`
+
+**Effect:** Mob abilities create electric fields around attacked players. The fields inflict Wither, Mining Fatigue, and Slowness when stepped in (for a very brief duration).
+
+### Horrifying
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.horrifying"]}`
+
+**Effect:** Mob abilities create a ring of fear around the attacked player. Players who cross the ring destroy it, dealing 4 damage to the player, stunning them for a brief second, and forcing them to face the horrifying mob. The ring decays after 5 seconds.
+
+### Celestial
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.celestial"]}`
+
+**Effect:** Mob abilities heal the user for 50% of the damage dealt.
+
+### Venemous
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.venemous"]}`
+
+**Effect:** Mob abilities inflict Poison on the attacked player. The Poison is double potency but half duration if the player has Saturation.
+
+### Zephyrous
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.zephyrous"]}`
+
+**Effect:** Mob abilities create a cloud that throws entities into the air around attacked players.
+
+## Mob Traits
+Traits that trigger when an ability is simply casted.
+
+### Aftershock
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.aftershock"]}`
+
+**Effect:** A shockwave pulses around the ability after it finishes. The shockwave does 50% (total Attack Damage) to players within it.
+
+### Carapace
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.carapace"]}`
+
+**Effect:** The mob creates a shield around it that persists until it is attacked again. The shield provides the mob with 30 armor and full knockback immunity.
+
+### Predator
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.predator"]}`
+
+**Effect:** The enemy leaps towards the nearest player if the nearest player is far away, and away from the nearest player if they are close (after the ability finishes).
+
+### Evocative
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.evocative"]}`
+
+**Effect:** The mob directs a path of evoker fangs towards the nearest player (after the ability finishes).
+
+### Volatile
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.volatile"]}`
+
+**Effect:** The mob explodes (or their attacks explode) when they finish casting an ability.
 
 ## Death
 Death abilities are abilities that trigger when the enemy is killed. Enemies with Death abilities do not drop items.
@@ -227,6 +361,11 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.reflect_ranged"]}` `summon zombie ~ ~1 ~ {Tags:["ca.reflect_melee"]}`
 
 **Effect:** The enemy either counters ranged or melee attacks. The damage from that attack type is reduced by 50%, and when an attack of that type is received, the enemy is stunned for 0.5 seconds, and has their movement speed and damage reduced for 2 seconds. The attacker takes 50% of the total un-mitigated damage they inflicted on the enemy.
+
+### Touch
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.touch"]}`
+
+**Effect:** The enemy afflicts traits on basic attacks (melee and ranged) as if they were ability activations.
 
 ## Projectile Based Passives
 
