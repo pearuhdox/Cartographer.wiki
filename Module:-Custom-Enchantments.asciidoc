@@ -94,6 +94,15 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 
 **Maximum Level:** 1
 
+### Cauterize
+**Custom Tag:** `{CustomEnchantments:[{id:"cauterize",lvl:1b}]}`
+
+**Description:** When the holder or wearer attacks a mob that is on fire (ranged or melee attack) the mob is extinguished, dealt half the damage of the remaining fire tick in one burst, and made Brittle for equal time to the fire duration. Brittle enemies take 100% damage and extra knockback from the next attack they receive. If an enemy cannot be set on fire, Cauterize instead just deals additional 2.5 damage to the mob.
+
+_When combined with weapons that inflict fire, Cauterize happens after Fire is inflicted._
+
+**Maximum Level:** 1
+
 ### Concealed
 **Custom Tag:** `{CustomEnchantments:[{id:"concealed",lvl:1b}]}`
 
@@ -300,6 +309,15 @@ _Custom Statuses is required for this enchant to work properly!_
 
 _Custom Statuses is required for this enchant to work properly!_
 
+### Singe
+**Custom Tag:** `{CustomEnchantments:[{id:"singe",lvl:1b}]}`
+
+**Description:** Melee attacks with this weapon do additional damage to fire resistant enemies or enemies that are on fire.
+
+**Maximum Level:** 5
+
+**Scaling:** +2.5 Damage (per level)
+
 ### Stunning
 **Custom Tag:** `{CustomEnchantments:[{id:"stunning",lvl:1b}]}`
 
@@ -391,6 +409,13 @@ _Custom Statuses is required for this enchant to work properly!_
 
 _Custom Statuses is required for this enchant to work properly!_
 
+### Fleetfoot
+**Custom Tag:** `{CustomEnchantments:[{id:"fleetfoot",lvl:1b}]}`
+
+**Description:** While being reloaded, drawn back, or aimed, the user moves at normal walk speed.
+
+**Maximum Level:** 1
+
 ### Infect
 **Custom Tag:** `{CustomEnchantments:[{id:"infect",lvl:1b}]}`
 
@@ -408,6 +433,15 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Level:** 3
 
 **Scaling:** +70% Starting Bonus Damage (per level)
+
+### Overcharge
+**Custom Tag:** `{CustomEnchantments:[{id:"overcharge",lvl:1b}]}`
+
+**Description:** This bow can be drawn back for an additional time. Each "tier" of extra time it is drawn back for increases its damage by 100%.
+
+**Maximum Level:** 3
+
+**Scaling:** +1 Charge Tier (per level) | Charge Time: 1.5 seconds (+0.75 seconds per additional tier.)
 
 ### Sharpshot
 **Custom Tag:** `{CustomEnchantments:[{id:"sharpshot",lvl:1b}]}`
