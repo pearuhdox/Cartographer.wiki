@@ -43,16 +43,16 @@ Cartographer makes some modifications to existing enchantments and adds alternat
 ## Vanilla Enchantment Modifications
 *Flame*, *Power*, and *Punch* will now work on Crossbows it is applied to.
 
+## Vanilla Item Effect Support
+While not enchantments, Cartographer's Arcane Notes and Lexica have entries for Unbreakable (titled Unbreakable) and the `RepairCost:60` tag (titled "Curse of Irreparability" which detail the effects these nbt have on the item.
+
 ## Vanilla Replacement Enchantments (2.0 Enchantments)
 ### Loyalty
 **Custom Tag:** `{CustomEnchantments:[{id:"loyalty",lvl:1b}]}`
 
-## Vanilla Item Effect Support
-While not enchantments, Cartographer's Arcane Notes and Lexica have entries for Unbreakable (titled Unbreakable) and the `RepairCost:60` tag (titled "Curse of Irreparability" which detail the effects these nbt have on the item.
-
-**Maximum Supported Level:** 10
-
 **Description:** This trident returns to the user when thrown. The trident returns faster if it hits an entity, and based on the level of Loyalty. When thrown, a placeholder item is placed in the item where the trident was, which is replaced when the trident returns.
+
+**Maximum Level:** 10
 
 ### Thorns
 **Custom Tag:** `{CustomEnchantments:[{id:"thorns",lvl:1b}]}`
