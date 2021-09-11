@@ -178,45 +178,33 @@ Traits are addons to active abilities that add additional effects to an active a
 ## Stat Traits
 Traits that modify stats on mobs (relating to abilities)
 
-### Mystic
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.mystic"]}`
+### Ability Damage
+**Custom Tags:**
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg+"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg++"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg-"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg--"]}`
 
-**Effect:** The mob deals 1.5x Ability Damage.
+**Effect:** The mob deals increased or reduced ability damage.
 
-### Arcane
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.arcane"]}`
+Ability Damage Plus: 1.5x Ability Damage
+Ability Damage Plus Plus: 2x Ability Damage
+Ability Damage Minus: 0.75x Ability Damage
+Ability Damage Minus Minus: 0.5x Ability Damage
 
-**Effect:** The mob deals 2x Ability Damage.
+### Ability Haste
+**Custom Tags:** 
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_haste+"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_haste++"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_haste-"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_haste--"]}`
 
-### Muted
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.muted"]}`
+**Effect:** The mob has faster or slower cooldowns.
 
-**Effect:** The mob deals 0.75x Ability Damage.
-
-### Dampened
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.dampened"]}`
-
-**Effect:** The mob deals 0.5x Ability Damage.
-
-### Quickened
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.quickened"]}`
-
-**Effect:** The mob's cooldowns are reduced by 25%.
-
-### Hastened
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.hastened"]}`
-
-**Effect:** The mob's cooldowns are reduced by 50%.
-
-### Fatigued
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.fatigued"]}`
-
-**Effect:** The mob's cooldowns are increased by 25%.
-
-### Sluggish
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.sluggish"]}`
-
-**Effect:** The mob's cooldowns are increased by 50%.
+Ability Haste Plus: 25% Faster Cooldowns
+Ability Haste Plus Plus: 50% Faster Cooldowns
+Ability Haste Minus: 25% Slower Cooldowns
+Ability Haste Minus Minus: 50% Slower Cooldowns
 
 ## Attack Traits
 Traits that trigger when the player is hit by an ability.
