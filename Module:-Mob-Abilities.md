@@ -70,9 +70,9 @@ _This ability will only work properly with Custom Statuses installed!_
 **Effect:** The enemy shouts, and after a brief delay, creates an exact copy of itself. These copies replicate held items and armor. Copies are spawned with 50% the remaining health of the mob and vanish after existing for 18 seconds. When duplicates are killed (not vanished), they deal 4 damage to all entities (including players) within 2 blocks.
 
 **Additional Parameters:**
-`mitosis` tag allows duplicates to duplicate themselves, and prevents them from despawning.
+`ca.mitosis` tag allows duplicates to duplicate themselves, and prevents them from despawning.
 
-`triple`, `quadruple`, and `quintuple` create 2, 3, or 4 copies, instead of 1.
+`ca.triple`, `ca.quadruple`, and `ca.quintuple` create 2, 3, or 4 copies, instead of 1.
 
 ### Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.has_active"]}`
@@ -129,7 +129,7 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 **Damage:** 200% (of total Attack Damage)
 
 **Additional Parameters:**
-`recast` and `rerecast` can be added to the mob to make it attack with successive smashes (1 or 2 additional).
+`ca.recast` and `ca.rerecast` can be added to the mob to make it attack with successive smashes (1 or 2 additional).
 
 ### Sweep
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.sweep","ca.has_active"]}`
@@ -141,11 +141,11 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 **Damage:** 150% (of total Attack Damage)
 
 **Additional Parameters:**
-`recast` and `rerecast` tags can be added to the mob to make it attack with successive sweeps (1 or 2 additional).
+`ca.recast` and `ca.rerecast` tags can be added to the mob to make it attack with successive sweeps (1 or 2 additional).
 
-`mobile` tag can be added to make the mob move additional distance with the attack.
+`ca.mobile` tag can be added to make the mob move additional distance with the attack.
 
-`unstoppable` tag makes the mob sweep in the same direction on each recast, instead of immediately aiming the next sweep at the player.
+`ca.unstoppable` tag makes the mob sweep in the same direction on each recast, instead of immediately aiming the next sweep at the player.
 
 ### Trapper
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.trapper","ca.has_active"]}`
