@@ -184,11 +184,11 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 ### Satiation
 **Custom Tags:** `{CustomEnchantments:[{id:"satiation",lvl:1b}]}`
 
-**Description:** When the holder/wearer consumes a food item (or drinkable potion) they will receive 15 seconds of Absorption and 5 seconds of Resistance I.
+**Description:** When the holder/wearer consumes a food item (or drinkable potion) they will receive 10 seconds of a various combat buff (Speed/Strength/Regeneration/Haste/Absorption) at level 1.
 
 **Maximum Level:** 3
 
-**Scaling:** +1 Absorption Potency (per level)
+**Scaling:** +10 seconds duration (per level)
 
 ### Second Wind
 **Custom Tags:** `{CustomEnchantments:[{id:"second_wind",lvl:1b}]}`
@@ -280,6 +280,15 @@ _Custom Statuses is required for this enchant to work properly!_
 
 _Custom Statuses is required for this enchant to work properly!_
 
+### First Strike
+**Custom Tag:** `{CustomEnchantments:[{id:"first_strike",lvl:1b}]}`
+
+**Description:** The first enemy you hit in an instance of combat takes additional true damage.
+
+**Maximum Level:** 3
+
+**Scaling:** +4 Damage (per level)
+
 ### Frostbite
 **Custom Tag:** `{CustomEnchantments:[{id:"frostbite",lvl:1b}]}`
 
@@ -346,15 +355,6 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Level:** 5
 
 **Scaling:** +5% Conversion Chance (per level)
-
-### Unchanting
-**Custom Tag:** `{CustomEnchantments:[{id:"unchanting",lvl:1b}]}`
-
-**Description:** "Elite" enemies attacked by this weapon take additional damage per level. (Elite enemies are any mob with the "elite" tag.)
-
-**Maximum Level:** 5
-
-**Scaling:** 2.5 Damage (per level)
 
 ## Ranged Enchantments
 Ranged Enchantments are enchantments that apply to projectiles from ranged weapons (Bows, Crossbows, and Tridents).
@@ -547,15 +547,6 @@ Tool Enchantments are enchantments that apply when using tools or breaking speci
 **Maximum Level:** 10
 
 **Scaling:** +1 Sapper Health (per level)
-
-### Splintering
-**Custom Tag:** `{CustomEnchantments:[{id:"splintering",lvl:1b}]}`
-
-**Description:** An enchant for Axes. When this tool breaks down a door, fence gate, or trapdoor, mobs within 6 blocks are stunned for 2 seconds, taking 3 damage.
-
-**Maximum Level:** 1
-
-_Custom Statuses is required for this enchant to work properly!_
 
 ## Other Enchantments
 These are other enchantments that do not fit into other categories.
