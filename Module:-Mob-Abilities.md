@@ -227,7 +227,7 @@ Traits that trigger when the player is hit by an ability.
 ### Horrifying
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.horrifying"]}`
 
-**Effect:** Mob abilities create a ring of fear around the attacked player. Players who cross the ring destroy it, dealing 4 damage to the player, stunning them for a brief second, and forcing them to face the horrifying mob. The ring decays after 5 seconds.
+**Effect:** Mob abilities inflict paranoia on their victim. For 15 seconds after being hit, players suffer from Darkness, as well as hearing a twisted version of their own heartbeat. Enemy and environment sounds are suppressed for this duration, and occasional jumpscare sounds may be played on the player.
 
 ### Celestial
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.celestial"]}`
