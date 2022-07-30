@@ -52,7 +52,7 @@ While not enchantments, Cartographer's Arcane Notes and Lexica have entries for 
 
 **Description:** This trident returns to the user when thrown. The trident returns faster if it hits an entity, and based on the level of Loyalty. When thrown, a placeholder item is placed in the item where the trident was, which is replaced when the trident returns.
 
-**Maximum Level:** 10
+**Maximum Level:** 5
 
 ### Thorns
 **Custom Tag:** `{CustomEnchantments:[{id:"thorns",lvl:1b}]}`
