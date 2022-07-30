@@ -41,7 +41,8 @@ _A more user-friendly system to add custom enchantments to items is currently in
 Cartographer makes some modifications to existing enchantments and adds alternative versions of existing vanilla enchantments.
 
 ## Vanilla Enchantment Modifications
-*Flame*, *Power*, and *Punch* will now work on Crossbows it is applied to.
+*Flame*, *Power*, and *Punch* will work on Crossbows they are applied to.
+*Smite* and *Bane of Arthropods* will work on ranged Trident throws (similar to how Sharpness already does in Vanilla Minecraft).
 
 ## Vanilla Item Effect Support
 While not enchantments, Cartographer's Arcane Notes and Lexica have entries for Unbreakable (titled Unbreakable) and the `RepairCost:60` tag (titled "Curse of Irreparability" which detail the effects these nbt have on the item.
