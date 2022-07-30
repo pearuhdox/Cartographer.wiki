@@ -353,6 +353,11 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 
 **Effect:** The enemy either counters ranged or melee attacks. The damage from that attack type is reduced by 50%, and when an attack of that type is received, the enemy is stunned for 0.5 seconds, and has their movement speed and damage reduced for 2 seconds. The attacker takes 50% of the total un-mitigated damage they inflicted on the enemy.
 
+### Summoner
+**Custom Tag:** `summon evoker ~ ~1 ~ {Tags:["ca.summoner"]}`
+
+**Effect:** A passive unique to Evokers. When applied, the Evoker will spawn the mob contained in a spawn egg in its offhand instead of Vexes. You must supply a spawn egg in its offhand for this passive to work properly.
+
 ### Touch
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.touch"]}`
 
@@ -363,7 +368,7 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 ### Potion Bag
 **Custom Tag:** `summon witch ~ ~1 ~ {Tags:["ca.potion_bag"]}`
 
-**Effect:** A passive unique to Witches. The witch with this ability will throw custom potions instead of normal ones. Based on the hopper in its offhand, any potion thrown by the witch will randomly be replaced with one of the potions in the hopper. An empty slot means the witch throws a normal potion. Additionally, the any potion the witch drinks will be randomly reeplaced with one of the potions in a hopper on the witch's head slot. An empty slot means the witch drinks a normal potion.
+**Effect:** A passive unique to Witches. The witch with this ability will throw custom potions instead of normal ones. Based on the hopper in its offhand, any potion thrown by the witch will randomly be replaced with one of the potions in the hopper. An empty slot means the witch throws a normal potion. Additionally, the any potion the witch drinks will be randomly replaced with one of the potions in a hopper on the witch's head slot. An empty slot means the witch drinks a normal potion.
 
 ### Quiver
 **Custom Tag:** `summon skeleton ~ ~1 ~ {Tags:["ca.quiver"]}`
