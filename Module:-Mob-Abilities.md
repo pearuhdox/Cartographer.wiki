@@ -53,15 +53,6 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 _This ability will only work properly with Custom Statuses installed!_
 
-### Disarm
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.disarm","ca.has_active"]}`
-
-**Cooldown:** 10 Seconds
-
-**Effect:** The mob laughs and after a brief delay, attacks the area in front of it. When it does, if it hits an enemy, it deals damage and blinds them for 1 second. The mob will copy the weapon the player is currently holding, lose Disarm, and trade for a different mob ability based on the item copied.
-
-**Damage:** 100% (of total Attack Damage)
-
 ### Duplicator
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.duplicator","ca.has_active"]}`
 
@@ -118,6 +109,18 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 **Effect:** The enemy becomes immobile, and charges up. After a delay, the enemy creates a Magic Missile projectile, which chases after players. The missile chases after the target. When it collides with a block, player, projectile, or melee attack, it explodes, dealing damage to nearby entities.
 
 **Projectile Damage:** 6 + (3 per 8 Total Attack Damage)
+
+### Orbit
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.orbit","ca.has_active"]}`
+
+**Cooldown:** 16 Seconds
+
+**Effect:** The mob charges and releases 2 orbs that orbit around it. These orbs deal contact damage to players that touch them, and apply any on hit traits when they do as well. The orbs last for 16 seconds around the mob.
+
+**Additional Parameters:**
+`ca.inner_ring` and `ca.outer_ring` can be added to the mob to make the orbs orbit in a closer or further radius than normal.
+
+**Damage:** 100% (of total Attack Damage)
 
 ### Smash
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.smash","ca.has_active"]}`
