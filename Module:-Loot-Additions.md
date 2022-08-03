@@ -26,6 +26,7 @@ Drops 2-4 Bottles of Enchanting when broken.
 
 ### Fish Cache
 Drops Salmon and Cod, cooked an uncooked, when broken.
+
 Specifically, drops 2 rolls of Cooked/Uncooked Salmon/Cod. Rolls of Cooked fish range 1-2, and rolls of uncooked fish range 1-3 drops. Uncooked fish are more common than cooked fish, and cod is more common than salmon.
 
 ### Apple Cache
@@ -36,9 +37,13 @@ Drops 6-10 Bone Meal when broken.
 
 ### Ender Cache
 Drops an Ender Pearl when broken. Additionally, has a chance of dropping an additional Pearl, Eye of Ender, or Obsidian.
+
 30% - No additional drop
+
 20% - Obsidian
+
 20% - Eye of Ender
+
 10% - Ender Pearl
 
 ### Arrow Cache
