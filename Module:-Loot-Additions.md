@@ -1,5 +1,3 @@
-This is a page for Loot Additions! More to come here for those who see the wiki page in development.
-
 # Setup
 To begin working with Loot Additions, the command:
 
