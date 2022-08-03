@@ -1,4 +1,4 @@
-*Loot Additions* is a pack provided by Cartographer. It allows for more unique methods of distributing loot than conventional chests and GUI containers.
+**Loot Additions** is a module provided in Cartographer. It allows for more unique methods of distributing loot than conventional chests and GUI containers.
 
 # Setup
 To begin working with Loot Additions, the command:
