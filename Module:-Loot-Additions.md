@@ -88,50 +88,78 @@ Each of the potion caches will drop 1 potion, with a low chance of it being a sp
 
 10% - Lingering Potion
 
-## Red Potion
+### Red Potion
 Drops 1 Strength I Potion when broken.
 
-## Blue Potion
+### Blue Potion
 Drops 1 Water Breathing Potion when broken.
 
-## Yellow Potion
+### Yellow Potion
 Drops 1 Haste I Potion when broken.
 
-## Green Potion
+### Green Potion
 Drops 1 Luck I Potion when broken.
 
-## Indigo Potion
+### Indigo Potion
 Drops 1 Night Vision Potion when broken.
 
-## Orange Potion
+### Orange Potion
 Drops 1 Fire Resistance Potion when broken.
 
-## Light Blue Potion
+### Light Blue Potion
 Drops 1 Swiftness I Potion when broken.
 
-## Lime Potion
+### Lime Potion
 Drops 1 Jump Boost II Potion when broken.
 
-## Pink Potion
+### Pink Potion
 Drops 1 Regeneration I Potion when broken.
 
-## White Potion
+### White Potion
 Drops 1 Invisibility I Potion when broken.
 
-## Cyan Potion
+### Cyan Potion
 Drops 1 Conduit Power Potion when broken.
 
-## Black Potion
+### Black Potion
 Drops 1 Blindness Potion when broken. This potion will always be a Lingering Potion.
 
-## Maroon Potion
+### Maroon Potion
 Drops 1 Resistance I Potion when broken.
 
-## Purple Potion
+### Purple Potion
 Drops 1 Health Boost I Potion when broken.
 
-## Rose Potion
+### Rose Potion
 Drops 1 Instant Health I Potion when broken.
 
-## Deep Rose Potion
+### Deep Rose Potion
 Drops 1 Instant Health II Potion when broken.
+
+## Organics Caches
+These caches drop organic block types.
+
+### Sand Cache
+Drops 24-48 Sand, 3-8 Sandstone, 4-8 Nether Quartz when broken.
+
+### Dirt Cache
+Drops 16-32 Dirt, 4-8 Bricks when broken.
+
+### Granite Vase
+Drops 6-16 Granite when broken.
+
+### Leaf Cache
+Drops 16-32 Oak Leaves when broken.
+
+### Gravel Cache
+Drops a combination of Gravel and Flint.
+
+Specifically, drops 12 rolls of Gravel or Flint.
+
+Each roll of Gravel is 4 Gravel, and Each roll of Flint is 1 Flint.
+
+## Terracotta Vases
+Each Terracotta Vase drops 7-12 Glazed Terracotta of its respective color. There is a Terracotta Vase for each color of Glazed Terracotta.
+
+## Glass Vases
+Each Glass Vase drops 7-12 Stained Glass of its respective color. There is a Glass Vase for each color of Stained Glass.
