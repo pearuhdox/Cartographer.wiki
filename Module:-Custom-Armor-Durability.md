@@ -10,6 +10,8 @@ To make all armor drain at a more equal rate, armor pieces that are not helmets 
 
 Chestplates have a 40% chance to take an additional point of damage, Leggings have a 33% chance to take an additional point of damage, and Boots have a 16% chance to take an additional point of damage.
 
+(These values directly rate to the proportional additional durability the different armor piece has with respect to helmets in its tier)
+
 ## Overhit Durability Drain
 Additionally, if the damage the player would take exceeds their armor stat (i.e the player takes 7 damage while having 4 armor points) all armor pieces the player is using suffer 1 additional point of damage.
 
