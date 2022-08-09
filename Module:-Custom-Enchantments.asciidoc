@@ -167,11 +167,11 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 ### Rally
 **Custom Tags:** `{CustomEnchantments:[{id:"rally",lvl:1b}]}`
 
-**Description:** When attacked, a percentage of the damage the holder/wearer took can be restored by attacks they make in the next 2.5 seconds. During those 2.5 seconds, you deal 25% more melee damage and attack 25% faster. The percentage of health that can be recovered depends on the total levels of Rally (With a max of 75%). 1 Health will always be able to be recovered.
+**Description:** When attacked, 50% of the damage the holder/wearer took can be restored by melee attacks they make afterwards. For a limited time, 25% of the damage of each melee attack is restored as health, up to the 50% cap of the damage taken. The duration of Rally is dependent on the level.
 
 **Maximum Level:** 10
 
-**Scaling:** +15% Recovery (I) | +10% (per level II-V) | +5% (per additional level above V)
+**Scaling:** 1 Second + (Level Total) Seconds
 
 ### Regeneration
 **Custom Tags:** `{CustomEnchantments:[{id:"regeneration",lvl:1b}]}`
