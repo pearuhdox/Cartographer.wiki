@@ -212,6 +212,11 @@ Ability Haste Minus Minus: 50% Slower Cooldowns
 ## Attack Traits
 Traits that trigger when the player is hit by an ability.
 
+### Alchemist
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.alchemist"]}`
+
+**Effect:** The mob ability also applies the potion effects of the potion in the mob's offhand.
+
 ### Blazing
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.blazing"]}`
 
@@ -337,6 +342,12 @@ Death abilities are abilities that trigger when the enemy is killed. Enemies wit
 
 ## Passive
 Passive abilities are abilities that trigger and affect the enemy at all times.
+
+### Block Effects
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.block_effects"]}`
+
+**Effect:** Any potion effects this mob would apply to the user are blocked. (Cave Spider Poison, Wither Skeleton Wither, Elder Guardian Mining Fatigue)
+Additionally, creepers with this tag do not create lingering clouds.
 
 ### Breaker
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.breaker"]}`
