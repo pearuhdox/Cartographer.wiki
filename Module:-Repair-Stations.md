@@ -3,20 +3,17 @@
 ***
 
 # Creating a Repair Station
-A repair station can be created using a structure block. With the module installed, first give yourself a structure block with the following command.
+A repair station can be created using this function.
+```/function cartographer_repair_stations:create_repair_station```
 
-`/give @s structure_block`
+This creates the station at the position of your player. Only 1 station can exist in the world at a time. This function will not place the entities that run the station if one already exists. The station cannot be rotated.
 
-Change the structure block's function to "Load" (by default it is "Data" and can be changed by clicking on the "Data" button). After changing it, enter the following into the structure block's "Structure Name" box.
-
-`cartographer_repair_stations:repair_station`
-
-Ensure both "Show Bounding Box" and "Include Entities" are on (click on buttons to set them both to "ON). Then click "LOAD" on the right side of the interface to show the bounding box. The outlined box will be the space the repair station occupies. The location can be changed by modifying the numbers in the "Relative Position" boxes. (X, Y, and Z respectively). Click "LOAD" again to create the repair station within the bounding box. If it has generated properly, there will be an anvil icon on the lime glass block in the center of the station.
-
-**At this time, you cannot rotate Repair Stations. You must leave the rotation as "0" when Loading the Structure.**
 
 # Removing a Repair Station
-A repair station can be destroyed and deactivated by destroying the anvil icon in creative mode with an attack. This can only be done in Creative Mode. You will likely have to also remove the visible item frame on top of the lime glass. With both of these destroyed, the repair station will no longer exist.
+A repair station can be deleted with this function.
+```/function cartographer_repair_stations:delete_station```
+
+This will remove all repair station entities but not the blocks. The station must be loaded in world for this function to work.
 
 # Using a Repair Station
 To use a Repair Station, place an item in the item frame on top of the Repair Station. If the item can be repaired (has durability, and has durability damage) the item will be displayed above the repair station, as well as the cost above it. 
@@ -65,3 +62,8 @@ The following Materials are used to repair items in the repair station:
 
 # Limitless Tesseract
 Repair Stations have an additional functionality called the "Limitless Tesseract". Once a player approaches a Repair Station, all future items they would break (by exhausting durability) are stored in the Limitless Tesseract, and can be re-obtained (at empty durability) for a small Material Cost. The Limitless Tesseract can be right clicked on to open, and shows the closest player's inventory of lost items.
+
+The Limitless Tesseract can be disabled with the following command.
+```/scoreboard players set $no_tesseract ca.gamerule 1```
+
+If this is set before creating the station, the Tesseract will not be created when the command is run.
