@@ -67,3 +67,8 @@ The Limitless Tesseract can be disabled with the following command.
 ```/scoreboard players set $no_tesseract ca.gamerule 1```
 
 If this is set before creating the station, the Tesseract will not be created when the command is run.
+
+# Modified Vanilla Crafting Recipes
+Repair Stations modifies the crafting recipe of Chain blocks to make Chains cost 3 Iron Nuggets instead of 1 Iron Ingot and 2 Iron Nuggets. This is so they can serve as the repair station material for Chainmail armor without costing more to repair than traditional Iron Armor.
+
+The original chain recipe is updated to be the same pattern, but 3 iron nuggets in a line crafting 1 chain block. You can also craft 3 iron ingots in the same pattern to make 9 chains, and uncraft chain blocks into iron nuggets.
