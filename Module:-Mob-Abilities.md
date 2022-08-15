@@ -407,13 +407,13 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 
 **Effect:** The enemy afflicts traits on basic attacks (melee and ranged) as if they were ability activations.
 
-## Projectile Based Passives
-
 ### Prevent Effects
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.prevent_effects"]}`
 
 **Effect:** Any potion effects this mob would apply to the user are prevented. (Cave Spider Poison, Wither Skeleton Wither, Elder Guardian Mining Fatigue)
 Additionally, creepers with this tag do not create lingering clouds.
+
+## Projectile Based Passives
 
 ### Potion Bag
 **Custom Tag:** `summon witch ~ ~1 ~ {Tags:["ca.potion_bag"]}`
