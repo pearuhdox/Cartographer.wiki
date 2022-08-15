@@ -65,6 +65,15 @@ _This ability will only work properly with Custom Statuses installed!_
 
 `ca.triple`, `ca.quadruple`, and `ca.quintuple` create 2, 3, or 4 copies, instead of 1.
 
+### Grenadier
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.grenadier","ca.has_active"]}`
+
+**Cooldown:** 12 Seconds
+
+**Effect:** The mob launches 3 grenade projectiles over the next 3 seconds. The projectiles are launched in the general direction of the nearest player and explode in a small radius when they touch the ground. The explosions deal damage to players, but not other mobs or blocks.
+
+**Damage:** 200% (of total Attack Damage) per projectile. (3 Projectiles Total)
+
 ### Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.has_active"]}`
 
@@ -110,6 +119,15 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 
 **Projectile Damage:** 6 + (3 per 8 Total Attack Damage)
 
+### Needle
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.needle","ca.has_active"]}`
+
+**Cooldown:** 16 Seconds
+
+**Effect:** The mob immediately launches 8 projectiles at the nearest player over the next 4 seconds. These projectiles travel in a straight path and are unaffected by gravity. They are blocked by walls and eventually despawn after traveling far enough. The mob launches these projectiles with decent but not perfect accuracy, and the projectiles travel at a moderately fast speed.
+
+**Damage:** 100% (of total Attack Damage) per projectile. (8 Projectiles Total)
+
 ### Orbit
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.orbit","ca.has_active"]}`
 
@@ -121,6 +139,15 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 `ca.inner_ring` and `ca.outer_ring` can be added to the mob to make the orbs orbit in a closer or further radius than normal.
 
 **Damage:** 100% (of total Attack Damage)
+
+### Rift
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.rift","ca.has_active"]}`
+
+**Cooldown:** 12 Seconds
+
+**Effect:** The mob charges and releases three damaging shockwaves that travel away from it (equally placed in a circle around the mob). These shockwaves do damage to players that are hit by them. Shockwaves will travel up/down gentle slopes.
+
+**Damage:** 300% (of total Attack Damage)
 
 ### Smash
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.smash","ca.has_active"]}`
