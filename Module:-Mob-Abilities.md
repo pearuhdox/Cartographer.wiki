@@ -374,6 +374,14 @@ Death abilities are abilities that trigger when the enemy is killed. Enemies wit
 ## Passive
 Passive abilities are abilities that trigger and affect the enemy at all times.
 
+### Ambidextrous
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.ambidextrous"]}`
+
+**Effect:** When a player backs more than 5 blocks away from a mob with Ambidextrous, it will attack with the weapon in its offhand instead. Approaching the mob will cause it to attack with its mainhand weapon again.
+
+**Additional Parameters:**
+`ca.follow_up` will instead make the mob swap its weapon after landing an attack and dealing damage to a player. (The mob must actually do damage with the attack.)
+
 ### Block Effects
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.block_effects"]}`
 
