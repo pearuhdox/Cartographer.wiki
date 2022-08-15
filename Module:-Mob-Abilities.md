@@ -215,6 +215,10 @@ Traits that trigger when the player is hit by an ability.
 ### Alchemist
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.alchemist"]}`
 
+**Examples:** `summon zombie ~ ~1 ~ {Tags:["ca.alchemist"],HandItems:[{},{id:"minecraft:splash_potion",Count:1b,tag:{Potion:"minecraft:slowness"}}]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.alchemist"],HandItems:[{},{id:"minecraft:splash_potion",Count:1b,tag:{CustomPotionEffects:[{Id:18,Amplifier:0b,Duration:100}],Potion:"minecraft:awkward"}}]}`
+
 **Effect:** The mob ability also applies the potion effects of the potion in the mob's offhand.
 
 ### Blazing
