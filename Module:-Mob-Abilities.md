@@ -382,12 +382,6 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 **Additional Parameters:**
 `ca.follow_up` will instead make the mob swap its weapon after landing an attack and dealing damage to a player. (The mob must actually do damage with the attack.)
 
-### Block Effects
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.block_effects"]}`
-
-**Effect:** Any potion effects this mob would apply to the user are blocked. (Cave Spider Poison, Wither Skeleton Wither, Elder Guardian Mining Fatigue)
-Additionally, creepers with this tag do not create lingering clouds.
-
 ### Breaker
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.breaker"]}`
 
@@ -414,6 +408,12 @@ Additionally, creepers with this tag do not create lingering clouds.
 **Effect:** The enemy afflicts traits on basic attacks (melee and ranged) as if they were ability activations.
 
 ## Projectile Based Passives
+
+### Prevent Effects
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.prevent_effects"]}`
+
+**Effect:** Any potion effects this mob would apply to the user are prevented. (Cave Spider Poison, Wither Skeleton Wither, Elder Guardian Mining Fatigue)
+Additionally, creepers with this tag do not create lingering clouds.
 
 ### Potion Bag
 **Custom Tag:** `summon witch ~ ~1 ~ {Tags:["ca.potion_bag"]}`
