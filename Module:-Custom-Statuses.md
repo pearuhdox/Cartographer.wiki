@@ -43,7 +43,11 @@ When an enemy is Enraged, it becomes Blind for 1 second. After that second, it i
 To make a mob enraged, set its "effect_rage" score to 21.
 
 ## Shocked
-While an enemy is Shocked, it takes 2 damage every second. When it takes damage from Shocked, it also deals 1 damage to all mobs within 3 blocks. Each damage tick has a 20% chance to knock back enemies, and a 20% chance to inflict a "mini stun" (0.5 seconds of Stunned)
+While an enemy is Shocked, it takes 1 damage every second. When it takes damage from Shocked, it also deals 1 damage to the closest 3 mobs within 3.5 blocks. Every third damage tick, it deals 3 damage (to itself and neighboring targets) instead, stunning itself for 0.75 seconds and knocking back the neighboring targets.
+
+Shocked targets can deal damage to each other, and the damage ticks are increased proportionally.
+
+Targets in water take the increased effect from the damage tick every other damage tick instead.
 
 To give an entity (not player) Shocked, give them Nausea 11 for the duration you want them to be shocked for (in seconds) `/effect give @e nausea 1 11`.
 
