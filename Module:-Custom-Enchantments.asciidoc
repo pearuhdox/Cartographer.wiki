@@ -284,7 +284,7 @@ _Custom Statuses is required for this enchant to work properly!_
 ### First Strike
 **Custom Tag:** `{CustomEnchantments:[{id:"first_strike",lvl:1b}]}`
 
-**Description:** The first enemy you hit in an instance of combat takes additional true damage.
+**Description:** The first enemy you hit with this weapon in an instance of combat takes additional true damage. (It does not have to necessarily be your first attack of the combat instance, just your first attack with a weapon with First Strike.)
 
 **Maximum Level:** 3
 
