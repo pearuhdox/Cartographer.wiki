@@ -37,10 +37,10 @@ While an enemy is Infected, it takes 2 damage every second. Infected enemies are
 
 To give an entity (not player) Infection, give them Nausea 12 for the duration you want them to be infected for (in seconds) `/effect give @e nausea 1 12`.
 
-## Rage
-When an enemy is Enraged, it becomes Blind for 1 second. After that second, it is angered at the nearest mob to it, and will attack that mob.
+## Possessed
+When an enemy is possessed, it becomes blinded for 3 seconds. When the blind expires, the target attacks the nearest hostile mob to it for 6 seconds. Possessed mobs also move 20% faster.
 
-To make a mob enraged, set its "effect_rage" score to 21.
+To make a mob Possessed, set its "ca.possess_time" score to 1.
 
 ## Shocked
 While an enemy is Shocked, it takes 1 damage every second. When it takes damage from Shocked, it also deals 1 damage to the closest 3 mobs within 3.5 blocks. Every third damage tick, it deals 3 damage (to itself and neighboring targets) instead, stunning itself for 0.75 seconds and knocking back the neighboring targets.
