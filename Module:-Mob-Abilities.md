@@ -217,10 +217,13 @@ Traits that modify stats on mobs (relating to abilities)
 
 **Effect:** The mob deals increased or reduced ability damage.
 
-Ability Damage Plus: 1.5x Ability Damage
-Ability Damage Plus Plus: 2x Ability Damage
-Ability Damage Minus: 0.75x Ability Damage
-Ability Damage Minus Minus: 0.5x Ability Damage
+*Ability Damage Plus:* 1.5x Ability Damage
+
+*Ability Damage Plus Plus:* 2x Ability Damage
+
+*Ability Damage Minus:* 0.75x Ability Damage
+
+*Ability Damage Minus Minus:* 0.5x Ability Damage
 
 ### Ability Haste
 **Custom Tags:** 
@@ -231,10 +234,14 @@ Ability Damage Minus Minus: 0.5x Ability Damage
 
 **Effect:** The mob has faster or slower cooldowns.
 
-Ability Haste Plus: 25% Faster Cooldowns
-Ability Haste Plus Plus: 50% Faster Cooldowns
-Ability Haste Minus: 25% Slower Cooldowns
-Ability Haste Minus Minus: 50% Slower Cooldowns
+*Ability Haste Plus:* 25% Faster Cooldowns
+
+*Ability Haste Plus Plus:* 50% Faster Cooldowns
+
+*Ability Haste Minus:* 25% Slower Cooldowns
+
+*Ability Haste Minus Minus:* 50% Slower Cooldowns
+
 
 ## Attack Traits
 Traits that trigger when the player is hit by an ability.
