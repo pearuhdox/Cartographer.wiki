@@ -29,3 +29,10 @@ The villager can be summoned with this command: "function cartographer_charon:su
 
 ## Cage
 Cage changes a player's death to drop a bundle like all other modes. However, the bundle is hidden inside of a random spawner within 32 blocks of the death point. This spawner will glow and spawn mobs at a faster rate. When destroyed, the Cage will drop the bundle at the spawner, and like with all other modes, the bundle can be picked up, unpacking itself and returning the dropped items.
+
+## Multiplayer Option: Shades
+Multiplayer Shades are an optional mechanic that can be turned on separate from setting the death mode. When enabled, when there are at least 2 players in the world, a Shade will be spawned holding the item bundle when a player dies. The shade will persist for 30 seconds, after which it will despawn unless it was "revived". When the Shade despawns, the set death mode will occur at the position of the Shade (e.g. if set to Death Drop, a Death Drop will be created at the feet of the Shade).
+
+Shades can be revived by a player sneaking and looking at them within 4.5 blocks of the Shade. After completing the channel effect, the owner of the Shade will be teleported back to the Shade, and the Shade will vanish, dropping its bundle at the feet of the owner player (restoring their items).
+
+Shades can also be right clicked with an empty hand to take the bundle from them, but this will forcibly despawn the Shade, preventing the owner from being teleported back to it (but protecting the bundle of items from any incoming death mode)
