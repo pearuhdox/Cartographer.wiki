@@ -43,6 +43,7 @@ Cartographer makes some modifications to existing enchantments and adds alternat
 ## Vanilla Enchantment Modifications
 *Flame*, *Power*, and *Punch* will work on Crossbows they are applied to.
 *Smite* and *Bane of Arthropods* will work on ranged Trident throws (similar to how Sharpness already does in Vanilla Minecraft).
+*Swift Sneak*, *Frost Walker*, and *Soul Speed* will work on armor slots other than Boots and Leggings.
 
 ## Vanilla Item Effect Support
 While not enchantments, Cartographer's Arcane Notes and Lexica have entries for Unbreakable (titled Unbreakable) and the `RepairCost:60` tag (titled "Curse of Irreparability" which detail the effects these nbt have on the item.
@@ -235,11 +236,11 @@ _Custom Statuses is required for this enchant to work properly!_
 ### Echo
 **Custom Tag:** `{CustomEnchantments:[{id:"echo",lvl:1b}]}`
 
-**Description:** The weapon stores Echo charges. When a melee attack is made, a charge is consumed to instantly refresh your attack cooldown. Charges are restored out of combat, or 1 when an enemy is killed. Additionally, while the player has a charge, they have 20% Knockback Resistance.
+**Description:** The weapon stores Echo charges. When a melee attack is made, a charge is consumed to instantly refresh your attack cooldown. Charges are restored out of combat, or 1 when an enemy is killed. Additionally, while the player has a charge, they have 20% Knockback Resistance. When the player has no charges, they instead have a 25% Attack Speed Penalty.
 
-**Maximum Level:** 3
+**Maximum Level:** 4
 
-**Scaling:** 2 Charge Maximum | +1 Charge (per extra level)
+**Scaling:** 1 Charge Maximum | +1 Charge (per extra level)
 
 ### Electrocute
 **Custom Tag:** `{CustomEnchantments:[{id:"electrocute",lvl:1b}]}`
@@ -259,7 +260,7 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Level:** 3
 
-**Scaling:** -70% Attack Speed | +20% Attack Speed (per extra level)
+**Scaling:** 2 Second Delay Fang Traps (-0.5 Seconds per extra level)
 
 ### Executioner
 **Custom Tag:** `{CustomEnchantments:[{id:"executioner",lvl:1b}]}`
@@ -477,7 +478,7 @@ _Custom Statuses is required for this enchant to work properly!_
 **Custom Tag:** `{CustomEnchantments:[{id:"auto_charge",lvl:1b}],Charged:0b}`
 _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto reload until the player manually loads and fires a shot._
 
-**Description:** An enchant unique to Crossbows. When the holder kills a mob, the crossbow automatically reloads itself (for free). Auto Charge only activates if the crossbow is held in the offhand, or in the hotbar.
+**Description:** An enchant unique to Crossbows. When the holder kills a mob (or breaks a spawner), the crossbow automatically reloads itself (for free). Auto Charge only activates if the crossbow is held in the offhand, or in the hotbar.
 
 **Maximum Level:** 1
 
@@ -487,6 +488,13 @@ _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto 
 **Description:** An enchant unique to Crossbows. This crossbow fires instant traveling bolts that auto lock onto enemies instead of arrows. Deadeye bolts do 10 damage. When combined with Trueshot, the range is increased. When combined with Curse of Encumbering, the range is decreased. When combined with Multishot, it instead creates a spread of non-autolocked bolts that spray in a fan from the attacker in the direction they are looking. The spread bolts have reduced default range and damage.
 
 **Maximum Level:** 1
+
+### Recoil
+**Custom Tag:** `{CustomEnchantments:[{id:"recoil",lvl:1b}]}`
+
+**Description:** An enchant unique to Crossbows. When firing this crossbow, the user is knocked backwards (opposite the direction they are looking). The higher the level of Recoil, the farther the user is knocked back. Sneaking will prevent the knockback. Recoil can only be used once before touching the ground again, unless paired with Auto Charge or Repeating.
+
+**Maximum Level:** 5
 
 ### Repeating
 **Custom Tag:** `{CustomEnchantments:[{id:"repeating",lvl:1b}],Ammo:0}`
@@ -504,6 +512,13 @@ _Repeating will prioritize loading tipped and spectral arrows over normal arrows
 **Custom Tag:** `{CustomEnchantments:[{id:"current",lvl:1b}]}`
 
 **Description:** An enchant unique to Tridents. When thrown, an enemy hit by the trident will be dragged to the position of the trident (whether it has Loyalty or not). When it returns, your next attack recharges much faster.
+
+**Maximum Level:** 1
+
+### Collapse
+**Custom Tag:** `{CustomEnchantments:[{id:"collapse",lvl:1b}]}`
+
+**Description:** An enchant unique to Tridents. When thrown and landing in a spawner, the Trident will create an entity that will break the spawner for you over time. A player must remain near the spawner for the entity to break it. When broken, if the Collapse Trident has Eruption, Sapper, or any other enchantment synergistic Pickaxe effects, those are applied. Efficiency will allow the entity to break the spawner faster.
 
 **Maximum Level:** 1
 
@@ -531,6 +546,13 @@ _Repeating will prioritize loading tipped and spectral arrows over normal arrows
 **Maximum Level:** 5
 
 **Scaling:** +3 Throw Damage (per level)
+
+### Wavedash
+**Custom Tag:** `{CustomEnchantments:[{id:"wavedash",lvl:1b}]}`
+
+**Description:** An enchant unique to Tridents. When thrown and hitting a mob, the user will be teleported in front of the mob hit. The mob hit will be briefly incapacitated so the player can make a follow up attack.
+
+**Maximum Level:** 1
 
 ## Tool Enchantments
 Tool Enchantments are enchantments that apply when using tools or breaking specific blocks.
