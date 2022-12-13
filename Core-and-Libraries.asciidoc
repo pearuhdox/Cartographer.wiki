@@ -28,12 +28,12 @@ Player Data Storage by Suso is a datapack which creates a modular array of custo
 
 Link and Documentation: https://github.com/5uso/Player-Data-Storage
 
-## Common Damage Library by RockNRed and myself
+## Common Damage Library by RockNRed and PearUhDox
 Common Damage Library (CDL) is a datapack which allows for doing precise and custom damage to an entity via a function command. Damage can be dealt normally (meaning blocked by armor and enchantments) or as true damage (unblockable by any means).
 
 Link and Documentation: https://github.com/RockNRui/Common-Damage-Library
 
-## Black Box Library by RockNRed, 14er, myself, and NickNackGus
+## Black Box Library by RockNRed, 14er, PearUhDox, and NickNackGus
 Black Box Library is a collection of utilities designed by the above authors. It allows for random number generation, subtracting precise xp, and other various functions.
 
 Link and Documentation: https://github.com/RockNRui/Black-Box-Library
