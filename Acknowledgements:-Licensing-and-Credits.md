@@ -16,13 +16,11 @@ You can read the full legal license in the main page of this repository.
 # Credits
 Cartographer would not have been possible without the help of all these individuals.
 
-**PearUhDox:** Pack Creator, wrote 80% of this stuff!
+**PearUhDox:** Pack Creator, wrote 85% of this stuff!
 
 **Asometric, Suso, Gibbsly, McTsTs:** Optimization Assistance, Bugfixing, Code Creation, and Additional Library Packs! These guys are awesome. You should go check them out at https://www.crowdford.com/.
 
 **RockNRed:** Inspiration, ideas, and implementation assistance across Cartographer. Also Libraries! (That we made together originally.) You can also check him out at https://www.crowdford.com/.
-
-**Nava:** Original inspiration for Custom Enchantments and Cartographer.
 
 **Gizmo, BeastMasterFTW, Compsogbrickus, Rhino, Tris:** Bugfixing and Betatesting.
 
