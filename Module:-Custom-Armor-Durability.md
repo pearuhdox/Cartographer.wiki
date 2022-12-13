@@ -1,5 +1,7 @@
 **Custom Armor Durability** is a module provided in Cartographer. It applies a revised durability format to Armor that makes armor last much longer than in vanilla.
 
+Custom Armor Durability is not currently provided for Minecraft Version 1.19.3.
+
 # Revised Formula
 When the player takes damage while using this module and wearing armor, all armor pieces will take damage, just like in traditional Minecraft.
 
