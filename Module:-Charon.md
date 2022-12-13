@@ -38,3 +38,28 @@ Shades can be revived by a player sneaking and looking at them within 4.5 blocks
 Shades can also be right clicked with an empty hand to take the bundle from them, but this will forcibly despawn the Shade, preventing the owner from being teleported back to it (but protecting the bundle of items from any incoming death mode)
 
 Note: Shades can be enabled in a world and if there is only one player, the mechanic will not activate. 2 players must be in the world for Shades to activate, even if the setting is turned on.
+
+# Void Settings
+Charon allows for configuring how the void works when it comes to interacting with death modes.
+Because Charon activates effects at the last safe ground the player was at, all death modes will drop their bundles/effects at the last safe position the player was standing at, rather than losing the items to the void.
+
+## Execute
+Execute is the default setting, and kills the player immediately when they cross below the void level.
+
+## Lift
+Lift will damage players when they reach the void level, and provide them with Levitation based on the distance they fell. This will allow the player to rise back up out of the void to (hopefully) safe ground. The damage the player takes is proportional to the distance fallen. If the player would instead die to the damage, they will be executed instead.
+
+## Return
+Return will damage players when they reach the void level, and then warp them back to their last safe ground. The damage the player takes is proportional to the distance fallen. If the player would instead die to the damage, they will be executed instead.
+
+## Void Home
+Void Home settings allow Charon to spawn void death items at a custom position rather than the last safe place the player was at. This can also extend to all deaths (not just void) if set using the Settings menu. **Void Home Location** can be set to the mapper's current position by clicking on it in the options menu, but the mapper **must** then forceload the chunk they are currently standing in.
+
+# Item Drop Rules and Taxes
+Item Drop Rules and Taxes are settings that configure what items can drop from a player death into a bundle and what penalties might apply to them.
+
+## Item Drop Rules
+### Always Drop Shulker Boxes
+Causes all Shulker Boxes to drop every time a player dies while holding one.
+
+# Death Settings
