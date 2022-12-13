@@ -51,9 +51,9 @@ While not enchantments, Cartographer's Arcane Notes and Lexica have entries for 
 ### Loyalty
 **Custom Tag:** `{CustomEnchantments:[{id:"loyalty",lvl:1b}]}`
 
-**Description:** This trident returns to the user when thrown. The trident returns faster if it hits an entity, and based on the level of Loyalty. When thrown, a placeholder item is placed in the item where the trident was, which is replaced when the trident returns.
+**Description:** This trident returns to the user when thrown. When thrown, a placeholder item is placed in the item where the trident was. Over time, this item reforms back into the trident. The trident projectile does not return to the player, unlike traditional Loyalty. Hitting an enemy will cause the item to reform back to the trident faster.
 
-**Maximum Level:** 5
+**Maximum Level:** 10
 
 ### Thorns
 **Custom Tag:** `{CustomEnchantments:[{id:"thorns",lvl:1b}]}`
@@ -91,14 +91,14 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 ### Aquadynamic
 **Custom Tag:** `{CustomEnchantments:[{id:"aquadynamic",lvl:1b}]}`
 
-**Description:** The holder or wearer enters water with 8 seconds of Dolphin's Grace. When not sprint swimming in water, they receive 8 seconds of Conduit Power. Sprint swimming refreshes the Dolphin's Grace.
+**Description:** Provides 15 seconds of Conduit Power X (10) and Dolphins' Grace when entering water. An additional 15 seconds are gained per level of Respiration the player is wearing, or if they are wearing a turtle helmet. Kills will extend the duration by 15 additional seconds.
 
 **Maximum Level:** 1
 
 ### Cauterize
 **Custom Tag:** `{CustomEnchantments:[{id:"cauterize",lvl:1b}]}`
 
-**Description:** When the holder or wearer attacks a mob that is on fire (ranged or melee attack) the mob is extinguished, dealt half the damage of the remaining fire tick in one burst, and made Brittle for equal time to the fire duration. Brittle enemies take 100% damage and extra knockback from the next attack they receive. If an enemy cannot be set on fire, Cauterize instead just deals additional 2.5 damage to the mob.
+**Description:** When the holder or wearer attacks a mob that is on fire (ranged or melee attack) the mob is extinguished and made "Brittle" for equal time to the fire duration. Brittle enemies take more damage and extra knockback from the next attack they receive. If an enemy cannot be set on fire, Cauterize instead just deals additional 2.5 damage to the mob. The damage applied to a Brittle mob is dependent on the time they were on fire for (where 1 second equals 20% bonus damage.)
 
 _When combined with weapons that inflict fire, Cauterize happens after Fire is inflicted._
 
@@ -381,7 +381,11 @@ _Custom Statuses is required for this enchant to work properly!_
 ### Explosive
 **Custom Tag:** `{CustomEnchantments:[{id:"explosive",lvl:1b}]}`
 
-**Description:** Arrows from this weapon detonate fireworks when they hit enemies, dealing equivalent damage to the arrow. Ranged effect enchantments (such as Flame) are also applied to the firework explosion.
+**Description:** Arrows from this weapon deal damage in an AoE around the hit mob. The damage all mobs take is equal to 67% of the arrow's expected damage. Effects from the arrow (such as fire from the Flame enchantment) are applied to all mobs in the AoE.
+
+You can give the explosion a custom appearance by placing Firework Item data on the Bow/Crossbow with Explosive. Here is an example of a bow with custom Explosive particles.
+
+`/give @p bow{CustomEnchantments:[{id:"explosive",lvl:1b}],Fireworks:{Explosions:[{Type:0,Flicker:1b,Trail:1b,Colors:[I;16711680],FadeColors:[I;16777215]}]}} 1`
 
 **Maximum Level:** 1
 
@@ -513,11 +517,11 @@ _Repeating will prioritize loading tipped and spectral arrows over normal arrows
 ### Ricochet
 **Custom Tag:** `{CustomEnchantments:[{id:"ricochet",lvl:1b}]}`
 
-**Description:** An enchant unique to Tridents. Ranged attacks with this weapon strike additional enemies within 9 blocks.
+**Description:** An enchant unique to Tridents. Ranged attacks with this weapon will bounce to an additional target (if they hit a mob).
 
 **Maximum Level:** 3
 
-**Scaling:** +1 Strike (per level) [On a different enemy]
+**Scaling:** +1 Bounce (per level)
 
 ### Tempest
 **Custom Tag:** `{CustomEnchantments:[{id:"tempest",lvl:1b}]}`
