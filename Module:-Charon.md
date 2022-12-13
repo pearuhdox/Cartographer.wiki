@@ -16,6 +16,8 @@ Charon features 4 different (plus an optional addon for multiplayer) death "mode
 
 All of these system interact with "dropped items". Explained in later sections, not all items drop when a player dies with Charon enabled. By default settings, only a percentage of your items are dropped, randomly. The rest are kept on respawning. The amount of items and which item slots can drop items can be dropped are configurable (explained further below).
 
+Note: Curses like Shattering from Cartographer and Vanishing from vanilla still apply their effects, regardless of the new system.
+
 ## Death Drop
 Death Drop changes a player's death to drop a bundle at their last safe location (the last location they touched the ground at). The bundle is placed in an item frame and safe from despawning. The Bundle will contain all dropped items of a player's inventory. The Bundle can be punched out of the frame to drop on the ground, and picking it up will automatically unpack and return the items in the Bundle to the collector's inventory.
 
@@ -61,5 +63,75 @@ Item Drop Rules and Taxes are settings that configure what items can drop from a
 ## Item Drop Rules
 ### Always Drop Shulker Boxes
 Causes all Shulker Boxes to drop every time a player dies while holding one.
+### Never Drop Hotbar / Armor / Offhand / Backpack
+Causes items in the selected slots to never drop into a bundle (Backpack is the 27 inventory slots the player has that aren't equipped or on the hotbar).
+
+## Drop Rates
+### Experience Drop Rate
+Configures the amount of XP dropped on death. When dropped, the player loses all xp but stores the set percentage in the dropped bundle. Picking up the bundle will restore the exact percent of XP (in points, not levels) placed into the bundle.
+
+### Item Drop Rate Presets
+Can be set to Default, Gentle, or Harsh, with Gentle dropping less items overall into the bundle, and Harsh dropping more. More precise tuning can be done by directly modifying the gamerule values via scoreboard commands.
+
+### Use Difficulty
+Toggles on the use of difficulty in item drop rates. Easy will drop less items, and Hard will drop more.
+
+## Death Taxes
+### Item Count Tax
+Items that are dropped on death lose a percentage of their total Count size, if applicable. Items will always leave at least 1 count, and unstackable items are unaffected. (20/40/60% via settings)
+
+### Item Durability Tax
+Items that are dropped on death lose a percentage of their remaining durability, if applicable. Items without durability are unaffected. (20/40/60% via settings)
+
+### Item Vanishing Tax
+Items that are dropped on death have a percentage chance to be destroyed instead of dropped, not appearing in the bundle. (10/20/30% via settings)
+
+### Progressive Taxes
+Each death accrued over time increases the taxes by an amount up to a cap. Not dying over time will slowly lower the tax rates back down to 0. This can be toggled to start gaining Vanishing Tax if enough deaths occur.
+
+### Retain Items for Taxes
+Items that would have normally dropped are not dropped, but their tax penalties will still apply.
 
 # Death Settings
+Other miscellaneous effects added by Charon.
+
+## Death Compass
+When players respawn, they are given a custom Recovery Compass that points to their death location. The compass has Curse of Vanishing.
+
+## Spawner Defenses
+When players die, spawners near their death location can have their times reduced or reset back to 0, repriming the spawners. (This mechanic is designed to make hostile and hastily ran through areas more dangerous and to discourage "death running". It is not recommended to be combined with severe item penalties like Vanishing Taxes.)
+
+## Retain Potion Effects
+When players die, their potion effects' durations will be cut in half rather than losing all effects. This only applies to Positive effects, not Negative ones.
+
+
+# Specific Settings
+Each Charon gamerule can be more precisely tuned via direct scoreboard settings. This is a list of all fake players on the "charon.gmr" score who's scoreboard values can be set. While the settings menu allows you to change all of these, they are set to presets for simplicity. You can modify these yourself to have more control over the pack.
+
+*$xp_percent*: The amount of experience recovered on death pile. (They will always drop all) When set to -1 or not set, the player retains all experience.
+
+*$drop_coeff*: The number that controls how likely items are to be dropped. (Minimum of 1, Default of 5).
+The drop chance is equal to 1/(x-1), where x is drop coefficient. (So 5 is a 25% or 1/4 chance)
+Lower numbers make items more likely to drop.
+Higher numbers make items less likely to drop.
+
+*$inv_coeff*: The number that controls how inventory size increases drop_coeff. (Minimum of 1, Default of 9).
+This number is equivalent to the number of filled slots to raise the drop_coeff by 1 (making drops less likely).
+(Every "x" items, where x is this number will increase drop_coeff by 1.)
+TLDR - The higher this number, the more items drop in fuller inventories.
+Setting this to a number of slots greater than the size of the player inventory (e.g 50) will make this setting irrelevant.
+
+*$scale_coeff*: The number that controls how the max coeff changes per item taken. (Minimum and Default of 0)
+When an item is taken successfully, the max coefficient will be increased by this value.
+This being set to a value above 0 will make an item less likely to be taken after the first. (And even less likely for each additional item taken)
+Resets at starting value each death.
+
+
+*$tax_count*: takes away a portion of count of item (if the item is stolen)
+The number specified is the percentage taken. Any value unspecified, 0, or less disables this.
+
+*$tax_durability*: takes away a portion of remaining durability (if the item is stolen)
+The number specified is the percentage taken. Any value unspecified, 0, or less disables this.
+
+*$tax_vanish*: Percentage chance that a stolen item slot is deleted instead of stolen.
+Any value equal to or less than 0 (or unspecified) disables this.
