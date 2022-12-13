@@ -104,6 +104,12 @@ When players die, spawners near their death location can have their times reduce
 ## Retain Potion Effects
 When players die, their potion effects' durations will be cut in half rather than losing all effects. This only applies to Positive effects, not Negative ones.
 
+# Item NBT
+### Always Steal
+{AlwaysSteal:1b} will cause Charon to **always** take this item on death and place it in a death bundle.
+
+### Never Steal
+{NeverSteal:1b} will cause Charon to **never** take this item on death and place it in a death bundle.
 
 # Specific Settings
 Each Charon gamerule can be more precisely tuned via direct scoreboard settings. This is a list of all fake players on the "charon.gmr" score who's scoreboard values can be set. While the settings menu allows you to change all of these, they are set to presets for simplicity. You can modify these yourself to have more control over the pack.
