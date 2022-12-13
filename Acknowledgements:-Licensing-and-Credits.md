@@ -16,7 +16,7 @@ You can read the full legal license in the main page of this repository.
 # Credits
 Cartographer would not have been possible without the help of all these individuals.
 
-**PearUhDox:** Pack Creator, wrote 85% of this stuff!
+**PearUhDox:** Pack Creator, wrote like 85% of this stuff!
 
 **Asometric, Suso, Gibbsly, McTsTs:** Optimization Assistance, Bugfixing, Code Creation, and Additional Library Packs! These guys are awesome. You should go check them out at https://www.crowdford.com/.
 
