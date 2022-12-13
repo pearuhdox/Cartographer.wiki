@@ -7,7 +7,25 @@ Charon features an in game Advancement tutorial page called the "Lexica: Death N
 
 Death Note only shows itself when the player has died at least one time, to prevent spoiling map mechanics.
 
-A helper function exists to reset a player's death note called "cartographer_charon:revoke_death_note"
+A helper function exists to reset a player's death note called via "function cartographer_charon:revoke_death_note"
 
 An option in settings of the pack allows the Death Note to be disabled and permanently hidden.
 
+# Death Modes
+Charon features 4 different (plus an optional addon for multiplayer) death "modes" that modify how items are dropped / the base penalty for death in game.
+
+All of these system interact with "dropped items". Explained in later sections, not all items drop when a player dies with Charon enabled. By default settings, only a percentage of your items are dropped, randomly. The rest are kept on respawning. The amount of items and which item slots can drop items can be dropped are configurable (explained further below).
+
+## Death Drop
+Death Drop changes a player's death to drop a bundle at their last safe location (the last location they touched the ground at). The bundle is placed in an item frame and safe from despawning. The Bundle will contain all dropped items of a player's inventory. The Bundle can be punched out of the frame to drop on the ground, and picking it up will automatically unpack and return the items in the Bundle to the collector's inventory.
+
+## Collector
+Collector changes a player's death to spawn a hostile entity (a Collector) at their death location. The Collector will hold a bundle of items that the player dropped. When defeated, the Collector will drop this bundle floating in the air, allowing players to collect it. Like with Death Drop, the Bundle automatically unpacks itself, returning the player's items.
+
+## Trader
+Trader changes a player's death to create a bundle and send it to a special villager. The Bundle will be rebuyable for an amount of Emeralds (changeable in the datapack file). The cost of the bundle is directly equal to the number of unique item slots the bundle contains. (So taking 4 different slots of items costs 4 Emeralds) Once bought, the bundle in question can no longer be purchased again. All players' bundles are shipped to the same villager.
+
+The villager can be summoned with this command: "function cartographer_charon:summon_charon". This villager has a unique UUID which MUST be used. Only one of these villagers can exist in the world at a time.
+
+## Cage
+Cage changes a player's death to drop a bundle like all other modes. However, the bundle is hidden inside of a random spawner within 32 blocks of the death point. This spawner will glow and spawn mobs at a faster rate. When destroyed, the Cage will drop the bundle at the spawner, and like with all other modes, the bundle can be picked up, unpacking itself and returning the dropped items.
