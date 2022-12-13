@@ -28,6 +28,25 @@ Player Data Storage by Suso is a datapack which creates a modular array of custo
 
 Link and Documentation: https://github.com/5uso/Player-Data-Storage
 
+## Common Damage Library by RockNRed and myself
+Common Damage Library (CDL) is a datapack which allows for doing precise and custom damage to an entity via a function command. Damage can be dealt normally (meaning blocked by armor and enchantments) or as true damage (unblockable by any means).
+
+Link and Documentation: https://github.com/RockNRui/Common-Damage-Library
+
+## Black Box Library by RockNRed, 14er, myself, and NickNackGus
+Black Box Library is a collection of utilities designed by the above authors. It allows for random number generation, subtracting precise xp, and other various functions.
+
+Link and Documentation: https://github.com/RockNRui/Black-Box-Library
+
+## Inventory Manipulation by McTsts
+Inventory Manipulation is a datapack that allows for easy saving and loading of a player's inventory into or from storage.
+Cartographer uses a modified version to fix a bug. The original version will disable the vanilla shulker loot box loot table. (It will not drop properly).
+
+Link and Documentation: https://github.com/McTsts/inv-manipulation
+
+## Mob Motion by CooleyBrekka and Suso
+Mob Motion allows for dynamically pushing entities in any direction at any velocity. Cartographer uses a modified version made by Suso to improve the performance of the pack.
+
 # Core Functionality
 
 ## Loot Table Overwrites
@@ -45,15 +64,6 @@ The following is the Bat's loot table in Core.
         {
           "type": "minecraft:loot_table",
           "name": "cartographer_mob_abilities:death_test/test"
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
-          "name": "cartographer_mob_abilities:death_test/token_return"
         }
       ]
     },
@@ -86,66 +96,8 @@ In order to make any custom mob loot table work with cartographer effects, the f
       "entries": [
         {
           "type": "minecraft:loot_table",
-          "name": "cartographer_mob_abilities:death_test/token_return"
-        }
-      ]
-    },
-    {
-      "rolls": 1,
-      "entries": [
-        {
-          "type": "minecraft:loot_table",
           "name": "cartographer_custom_statuses:death_test/test"
         }
       ]
     }
 ```
-
-## Custom Entity Tags
-Cartographer has a number of entity tags which are used for numerous mechanics. These tags can be referenced with the form "#cartographer_core:<name_of_tag_all_lowercase>"
-
-### Arrow
-Contains Arrows and Spectral Arrows
-
-### Arthropod
-Contains Spiders, Cave Spiders, Endermites, Silverfish, and Bees
-
-### Explosive
-Contains enemies or entities that create explosions. (Creepers, Fireballs, TNT, TNT Minecart, and Ender Crystals)
-
-### Hostile
-Contains all hostile and neutral mobs (defined by Mojang).
-
-### Humanoid
-Contains Evokers, Pillagers, Ravagers, Vindicators, Vexes, Witches, Illusioners, and Iron Golems (Villager and Illager related Hostile and Neutral mobs)
-
-### Monstrous
-Contains the hostile/neutral enemies not included in Arthropod, Humanoid, or Undead Categories. This includes Blazes, Creepers, Endermen, Ender Dragons, Guardians, Elder Guardians, Shulkers, Piglins, Piglin Brutes, Zombified Piglins, Slime, Magma Cube, Hoglin, Zoglin, Wolf, Rabbits (for Killer Bunnies)
-
-### Projectile
-Contains all projectile entities. This includes Arrows, Fireballs, Eggs, Ender Pearls, Experience Bottles, Fireballs, Firework Rockets, Llama Spit, Potions, Shulker Bullets, Small Fireballs, Snowballs, Spectral Arrows, Tridents, Wither Skulls.
-
-### Undead
-Contains Zombies, Husks, Drowned, Zombie Villagers, Zombified Piglins, Skeletons, Strays, Wither Skeletons, Phantoms, Withers, and Zoglins.
-
-## Helper Functions
-Cartographer contains helper functions for effects that are called frequently. These can be used outside of Cartographer in systems in other datapacks.
-All Cartographer helper functions follow this format:
-
-`/function cartographer_core:helper/<function>`
-
-### Damage Functions
-`deal_damage/by_score` - Deals damage to the calling entity (not a player) based on the calling entity's "damage_queue" score. Damage dealt by this function bypasses all damage reduction, but will not damage entities with Resistance 5. Damage dealt from this function will remove Absorption first.
-
-`deal_damage/invulnerable/tick` - Creates the effects of taking damage on the calling entity (not a player) [The red flash and brief invulnerability.]
-
-`hurt_player/by_score` - Deals damage to the player, based on the calling player's "damage_queue" score. Damage dealt by this function does not bypass damage resistance of any form.
-
-### Healing Functions
-`heal_entity/by_score` - Heals the calling entity (not a player) based on the calling entity's "heal_queue" score.
-
-`heal_player/by_score` - heals the calling *player* based on their "heal_queue" score.
-
-### Knockback Functions
-`push` - Knocks the calling entity (not a player) back a short distance (roughly equivalent to Knockback 1). The knockback is in the opposite direction the entity is facing.
-`push_2`, `push_3`, `push_4`, `push_5`, `push_half`, `push_third` - All these sub functions knock the calling entity back at a different proportion to the base `push` function. (So Push 2 is approximately equivalent to Knockback 2, and Push Half is approximately half of knockback 1)
