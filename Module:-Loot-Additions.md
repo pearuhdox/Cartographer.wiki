@@ -12,6 +12,8 @@ The supply chest contains barrels of player heads with custom drops while this p
 # Custom Player Heads
 The first feature of Loot Additions is Custom Player Heads. These drop different unique items based on the head broken. All custom player head drops are seeded depending on their position in the world. This means a player head placed in the same location will always drop the same items. This means that when a player breaks a head in your map, it will always drop the same supplies for all players. There are different types of player heads:
 
+Player Heads placed on the ground will break far faster with this pack installed.
+
 ## Supply Caches
 Supply Caches drop various crafting ingredients, mob drops, food, or consumables.
 
@@ -170,6 +172,8 @@ There are multiple types of placeables offered by Loot Additions for placing cus
 ## Loot Placeable Item Frames
 Loot Placeable Item Frames can be placed using the given egg. Once placed, they will await an item from a player in Creative Mode. When provided, the frame is setup and locked. Punching out the item in Creative Mode will allow a new item to be placed in the frame. Alternatively, punching out the item in Survival or Adventure mode will delete the frame entirely.
 
+Placing a filled container (picked up via Pick Blocking a chest or hopper with NBT) into one of these frames will create a player head loot cache instead. This loot cache, when broken, will drop 
+
 There is a non-emissive and emissive version of Loot Placeable Item Frames. Emissive versions are more visible in darkness (Glow Item Frames).
 
 ## Loot Armor Stands
@@ -185,11 +189,14 @@ Unlike normal Loot Placeables, when a survival mode player takes one of these it
 
 You can punch out any of the frames on sides that you are not using (to provide pedestals with less than 4 choices).
 
+Right Clicking the center of the Multichoice Pedestal area will reveal a Trader UI that will allow players to see the nbt of the items in the pedestal.
+
 If a player breaks the pedestal in an attempt to cheese it, it will destroy itself, leaving behind a block of Light Gray Concrete.
 
 ## Loot Altar
 Places a small structure with 1 Loot Placeable on it. An item can be placed inside (and removed in Creative mode as usual). Unlike normal Loot Placeables, if a Survival mode player attempts to take the item off the Altar, the Altar will prevent it if there is a nearby hostile mob. When all hostile mobs are gone, the Altar will allow the player to take the item as usual.
 
-Additionally, the Altar will passively buff nearby hostile mobs with Resistance, Speed, and Strength I.
+The Loot Altar supports Loot Caches.
 
-Attempting to break the altar to cheese it will instead cause the Altar to drop a block of Lime Concrete.
+Additionally, the Altar will passively buff nearby hostile mobs with Resistance III.
+
