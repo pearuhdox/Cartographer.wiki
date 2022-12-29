@@ -165,3 +165,6 @@ Colossus have 7 types which exist, based off the Seven Deadly Sins. Each one is 
 **Ability List:** Hookshot, Resummons when Explode (Spectral + Deathbomb)
 
 **Enrage:** [Always Resummons Enraged] - Trades Hookshot for Sidearm (Overloading Needle) - Gains 90 seconds of Speed I
+
+# Slower Spawners
+Slower Spawners is an option that can be enabled (off by default). When enabled, players receive Mining Fatigue I / II / III when trying to mine a spawner that is directly above Obsidian / Reinforced Deepslate / or Bedrock (respectively). This means spawners on top of those blocks will take longer to break (or in Bedrock's case, be borderline unbreakable).
