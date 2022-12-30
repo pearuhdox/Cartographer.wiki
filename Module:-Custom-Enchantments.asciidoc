@@ -168,11 +168,11 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 ### Rally
 **Custom Tags:** `{CustomEnchantments:[{id:"rally",lvl:1b}]}`
 
-**Description:** When attacked, 50% of the damage the holder/wearer took can be restored by melee attacks they make afterwards. For a limited time, 25% of the damage of each melee attack is restored as health, up to the 50% cap of the damage taken. The duration of Rally is dependent on the level.
+**Description:** When attacked, the attacking mob is marked for 3 seconds. While the mob is marked, attacking it will consume the mark and heal the attacking player (at a rate of 5% max health per second). Only one mark can be active at a time. (Marks can only be made every 5 seconds)
 
 **Maximum Level:** 10
 
-**Scaling:** 1 Second + (Level Total) Seconds
+**Scaling:** 1 Second of Healing Per Level
 
 ### Regeneration
 **Custom Tags:** `{CustomEnchantments:[{id:"regeneration",lvl:1b}]}`
