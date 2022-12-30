@@ -141,3 +141,5 @@ The number specified is the percentage taken. Any value unspecified, 0, or less 
 
 *$tax_vanish*: Percentage chance that a stolen item slot is deleted instead of stolen.
 Any value equal to or less than 0 (or unspecified) disables this.
+
+*$death_disabled*: Set to 1 or higher, this will turn off player death mechanics, enabling traditional and normal Keep Inventory.
