@@ -549,11 +549,6 @@ Additionally, creepers with this tag do not create lingering clouds.
 
 **Effect:** A passive unique to Witches. The witch with this ability will throw custom potions instead of normal ones. Based on the hopper in its offhand, any potion thrown by the witch will randomly be replaced with one of the potions in the hopper. An empty slot means the witch throws a normal potion. Additionally, the any potion the witch drinks will be randomly replaced with one of the potions in a hopper on the witch's head slot. An empty slot means the witch drinks a normal potion.
 
-### Quiver
-**Custom Tag:** `summon skeleton ~ ~1 ~ {Tags:["ca.quiver"]}`
-
-**Effect:** A passive unique to ranged enemies. The enemy with this ability will fire tipped and normal arrows from its offhand hopper. It will select one each time randomly, empty spaces counting as a normal arrow.
-
 ### Shoot Custom Projectile
 **Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.sh_custom","ca.sh_arrow"]}`
 
@@ -576,6 +571,11 @@ The list of allowed tags are (per projectile):
 `ca.sh_lightning_bolt` (shoots Lightning projectiles)
 `ca.sh_rift` (shoots Rift projectiles)
 `ca.sh_empty` (shoots no projectile)
+
+### Quiver
+**Custom Tag:** `summon skeleton ~ ~1 ~ {Tags:["ca.quiver"]}`
+
+**Effect:** A passive that works in tandem with shooting custom projectiles. The enemy with this will fire random projectiles based on the tipped arrows placed into a hopper that sits in the mob's offhand. (aka the quiver). Must be combined with projectiles that support Potion Effects natively (such as arrows)
 
 ### Fireskin
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.fireskin"]}`
