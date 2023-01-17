@@ -14,6 +14,7 @@ Examples:
 A mob may only have one "Active" ability at a time.
 A mob may also only have one "Death" ability at a time.
 A mob can have as many "Passive" abilities as you want. (With obvious incompatibilities)
+A mob can only have one specified "Projectile" tag for anything that cast projectiles.
 
 # Abilities
 ## Active
@@ -33,7 +34,14 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 20 Seconds
 
-**Effect:** The enemy charges up power, and after a delay, applies Speed II, Strength II, and Resistance II to the three hostile mobs closest to it. The Augmenter's speed and damage are reduced while charging.
+**Effect:** The enemy charges up power, and after a delay, applies Speed II and Resistance II to the three hostile mobs closest to it. In addition, those mobs are temporarily given all on hit traits of the parent mob for a limited time, and deal 50% additional damage as *true* damage (unblockable by resistances or armor). The Augmenter's speed and damage are reduced while charging. If no mob is within range, the Augmenter buffs itself instead. The augmenter will also apply non-hit traits to itself and the 3 mobs within range.
+
+### Barrage
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.barrage","ca.has_active","ca.sh_arrow"]}`
+
+**Cooldown:** 12 Seconds
+
+**Effect:** The mob immediately launches a huge number of projectiles at the nearest player over the next 4 seconds. The mob launches these projectiles with decent but not perfect accuracy. (See the above example and below for custom projectiles)
 
 ### Charge
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.charge","ca.has_active"]}`
@@ -44,14 +52,12 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Damage:** 250% (of total Attack Damage)
 
-### Cloaker
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.cloaker","ca.has_active"]}`
+### Command
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.command","ca.has_active"]}`
 
 **Cooldown:** 15 Seconds
 
-**Effect:** The enemy charges up power, and after a delay, applies 12 seconds of Cloaked to all hostile mobs within 15 blocks. The Cloaker's speed and damage are reduced while charging.
-
-_This ability will only work properly with Custom Statuses installed!_
+**Effect:** The enemy charges up power, and after a delay, applies non-hit oriented traits (movement, cloaking, etc) to the nearest 3 enemies.
 
 ### Duplicator
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.duplicator","ca.has_active"]}`
@@ -65,30 +71,32 @@ _This ability will only work properly with Custom Statuses installed!_
 
 `ca.triple`, `ca.quadruple`, and `ca.quintuple` create 2, 3, or 4 copies, instead of 1.
 
-### Grenadier
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.grenadier","ca.has_active"]}`
-
-**Cooldown:** 12 Seconds
-
-**Effect:** The mob launches 3 grenade projectiles over the next 3 seconds. The projectiles are launched in the general direction of the nearest player and explode in a small radius when they touch the ground. The explosions deal damage to players, but not other mobs or blocks.
-
-**Damage:** 200% (of total Attack Damage) per projectile. (3 Projectiles Total)
-
 ### Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.has_active"]}`
 
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.pulse","ca.has_active"]}`
+
 **Cooldown:** 10 Seconds
 
-**Effect:** The enemy charges up, and after a delay, releases a burst of energy all around it. Players within the burst take damage. While charging, the enemy's speed and damage are reduced.
+**Effect:** The enemy charges up, and after a delay, releases a burst of energy all around it. Players within the burst take damage. While charging, the enemy's speed and damage are reduced. With the pulse tag, the nova is smaller and faster.
 
 **Damage:** 200% (of total Attack Damage)
+
+### Haunt
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.haunt","ca.has_active"]}`
+
+**Cooldown:** 10 Seconds
+
+**Effect:** The enemy releases a shade that chases the nearest player. The shade damages nearby players to it.
+
+**Damage:** 150% (of total Attack Damage)
 
 ### Healer
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.healer","ca.has_active"]}`
 
 **Cooldown:** 15 Seconds
 
-**Effect:** The enemy charges up, and after a long delay, heals the nearest 3 enemies within 10 blocks 8 health. While charging, the enemy's speed and damage are reduced.
+**Effect:** The enemy charges up, and after a long delay, heals the nearest 3 enemies within 10 blocks 8 health. While charging, the enemy's speed and damage are reduced. If no enemies are available, it heals itself instead.
 
 ### Hookshot
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.hookshot","ca.has_active"]}`
@@ -102,29 +110,13 @@ _This ability will only work properly with Custom Statuses installed!_
 ### Laser
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.laser","ca.has_active"]}`
 
-**Cooldown:** 12 Seconds
+**Cooldown:** 16 Seconds
 
 **Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser casts an explosion at the end of it, dealing splash damage and knocking entities back. The laser can be blocked by moving out of line of sight of the enemy, exploding instead at the obstruction. The explosion can break blocks.
 
-**Explosion Strength:** 1 + (1 per 8 Attack Damage) [Rounded Down to nearest Integer]
+**Attack Damage:** 500% (of Attack Damage)
 
 _The above metric is equivalent to any explosion in the game. For reference, 3 is a standard Creeper explosion._
-
-### Magic Missile
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.magic_missile","ca.has_active"]}`
-
-**Cooldown:** 10 Seconds
-
-**Effect:** The enemy becomes immobile, and charges up. After a delay, the enemy creates a Magic Missile projectile, which chases after players. The missile chases after the target. When it collides with a block, player, projectile, or melee attack, it explodes, dealing damage to nearby entities.
-
-**Projectile Damage:** 6 + (3 per 8 Total Attack Damage)
-
-### Needle
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.needle","ca.has_active"]}`
-
-**Cooldown:** 16 Seconds
-
-**Effect:** The mob immediately launches 8 projectiles at the nearest player over the next 4 seconds. These projectiles travel in a straight path and are unaffected by gravity. They are blocked by walls and eventually despawn after traveling far enough. The mob launches these projectiles with decent but not perfect accuracy, and the projectiles travel at a moderately fast speed.
 
 **Damage:** 100% (of total Attack Damage) per projectile. (8 Projectiles Total)
 
@@ -145,9 +137,25 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 
 **Cooldown:** 12 Seconds
 
-**Effect:** The mob charges and releases three damaging shockwaves that travel away from it (equally placed in a circle around the mob). These shockwaves do damage to players that are hit by them. Shockwaves will travel up/down gentle slopes.
+**Effect:** The mob charges and releases damaging shockwaves that travel away from it (equally placed in a circle around the mob). These shockwaves do damage to players that are hit by them. Shockwaves will travel up/down gentle slopes.
 
 **Damage:** 300% (of total Attack Damage)
+
+**Additional Parameters:**
+`ca.inverse` Spawns waves that travel inwards to the mob. (Reverses the direction)
+
+`ca.single_wave` Fires a single set of waves instead of 3.
+
+`ca.chase` The waves will after a brief delay chase after players rather than travel in a straight line.
+
+### Sidearm
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.sidearm","ca.has_active","ca.sh_arrow"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.sidearm_after","ca.charge","ca.has_active","ca.sh_arrow"]}`
+
+**Cooldown:** 6 Seconds
+
+**Effect:** The mob immediately launches one projectile at the nearest player. The mob launches the projectile with decent but not perfect accuracy. (See the above example and below for custom projectiles) Alternatively, `ca.sidearm_after` can be used to make the mob call Sidearm after its other ability.
 
 ### Smash
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.smash","ca.has_active"]}`
@@ -158,8 +166,22 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 
 **Damage:** 200% (of total Attack Damage)
 
+### Sniper Shot
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.sniper_shot","ca.has_active","ca.sh_arrow"]}`
+
+**Cooldown:** 12 Seconds
+
+**Effect:** The mob charges up and launches one projectile at the nearest player. The mob launches the projectile with high speed and accuracy. (See the above example and below for custom projectiles)
+
+### Summoner
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.summoner","ca.has_active"]}`
+
+**Cooldown:** 6 Seconds
+
+**Effect:** The enemy pauses and then summons an enemy. The enemies summoned are dependent on the mob's offhand spawn egg.
+
 **Additional Parameters:**
-`ca.recast` and `ca.rerecast` can be added to the mob to make it attack with successive smashes (1 or 2 additional).
+`ca.summon_two` and `ca.summon_three` can be added in addition to make additional mobs summon, up to 3. Only one should be used.
 
 ### Sweep
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.sweep","ca.has_active"]}`
@@ -170,37 +192,39 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 
 **Damage:** 150% (of total Attack Damage)
 
-**Additional Parameters:**
-`ca.recast` and `ca.rerecast` tags can be added to the mob to make it attack with successive sweeps (1 or 2 additional).
-
-`ca.mobile` tag can be added to make the mob move additional distance with the attack.
-
-`ca.unstoppable` tag makes the mob sweep in the same direction on each recast, instead of immediately aiming the next sweep at the player.
-
-### Trapper
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.trapper","ca.has_active"]}`
-
-**Cooldown:** 10 Seconds
-
-**Effect:** The enemy charges up, and after a delay, releases a cone burst of 5 trap projectiles aimed behind the player. These projectiles arm when they hit the ground, creating fields of Slowness and Instant Damage I.
-
-**Slowness Scaling:** Slowness II (+1 Potency for every 4 Attack Damage)
-
-### Webshot
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.webshot","ca.has_active"]}`
+### Quickdraw
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.quickdraw","ca.has_active"]}`
 
 **Cooldown:** 8 Seconds
 
-**Effect:** The enemy briefly becomes immobile, and after a brief delay, fires a string of web at the player. Players hit by the web are dealt damage, and cobweb is placed at their feet. The web path is visible before it is fired.
+**Effect:** The enemy briefly becomes immobile, and after a brief delay, fires a shot at the player. Players hit by the shot are dealt damage. The path is visible before it is fired. The shot is hitscan, and is not modified by projectile tags.
 
-**Damage:** 150% (of total Attack Damage)
+### Volley
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.volley","ca.has_active","ca.sh_arrow"]}`
 
-### Wither Storm
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.wither_storm","ca.has_active"]}`
+**Cooldown:** 10 Seconds
 
-**Cooldown:** 20 Seconds
+**Effect:** The mob charges up and launches a cone of 3 projectiles at the nearest player. The mob launches the projectile with high speed and accuracy. (See the above example and below for custom projectiles)
 
-**Effect:** The enemy briefly becomes immobile and blind. After a lengthy charge, it releases a surge of wither skulls, which are rained down around nearby players.
+**Additional Parameters:**
+`ca.volley+` `ca.volley++` `ca.volley+++` tags are added in addition to the base tag add more projectiles (2 per, so up to 9)
+
+### Storm
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.storm","ca.has_active"]}`
+
+**Cooldown:** 9 Seconds
+
+**Effect:** The enemy briefly becomes immobile. After a quick charge, it summons lightning around the player it is attacking. Lightning does damage after a slight delay.
+
+**Damage:** 200% (of Attack Damage)
+
+**Additional Parameters:**
+`ca.lightning_rod` causes lightning to center the mob casting in addition to the player
+
+`ca.lightning_rod_only` causes lightning to center the mob casting and not the player.
+
+`ca.restrike` causes lightning to strike again if the player was successfully hit
+
 
 ## Traits
 Traits are addons to active abilities that add additional effects to an active attack. When a mob attacks with an active. Traits do not do something unless paired with an active ability or the "Touch" passive (see below)
@@ -212,8 +236,10 @@ Traits that modify stats on mobs (relating to abilities)
 **Custom Tags:**
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg+"]}`
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg++"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg+++"]}`
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg-"]}`
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg--"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg---"]}`
 
 **Effect:** The mob deals increased or reduced ability damage.
 
@@ -221,16 +247,22 @@ Traits that modify stats on mobs (relating to abilities)
 
 *Ability Damage Plus Plus:* 2x Ability Damage
 
+*Ability Damage Plus Plus Plus:* 3x Ability Damage
+
 *Ability Damage Minus:* 0.75x Ability Damage
 
 *Ability Damage Minus Minus:* 0.5x Ability Damage
+
+*Ability Damage Minus Minus Minus:* 0.25x Ability Damage
 
 ### Ability Haste
 **Custom Tags:** 
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_haste+"]}`
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_haste++"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_haste+++"]}`
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_haste-"]}`
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_haste--"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.ability_haste---"]}`
 
 **Effect:** The mob has faster or slower cooldowns.
 
@@ -268,7 +300,7 @@ Traits that trigger when the player is hit by an ability.
 ### Overloading
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.overloading"]}`
 
-**Effect:** Mob abilities create electric fields around attacked players. The fields inflict Wither, Mining Fatigue, and Slowness when stepped in (for a very brief duration).
+**Effect:** Mob abilities create electric strikes around attacked players. The fields deal damage and inflict Mining Fatigue and Slowness when hit by them.
 
 ### Horrifying
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.horrifying"]}`
@@ -280,10 +312,20 @@ Traits that trigger when the player is hit by an ability.
 
 **Effect:** Mob abilities heal the user for 50% of the damage dealt.
 
+### Cursing
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.cursing"]}`
+
+**Effect:** Mob abilities inflict Wither on the attacked player. They also reduce the duration of status effects by 50% of their remaining time.
+
 ### Venemous
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.venemous"]}`
 
 **Effect:** Mob abilities inflict Poison on the attacked player. The Poison is double potency but half duration if the player has Saturation.
+
+### Webbing
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.webbing"]}`
+
+**Effect:** Mob abilities create webs around the attacked player.
 
 ### Zephyrous
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.zephyrous"]}`
@@ -293,25 +335,98 @@ Traits that trigger when the player is hit by an ability.
 ## Mob Traits
 Traits that trigger when an ability is simply casted.
 
+### Accelerate
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.accelerate+"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.accelerate++"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.accelerate+++"]}`
+
+**Effect:** The enemy will recast the ability depending on the number of + added to the tag. Up to 3 + can be added.
+
+### Amplification Stacks
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.brutal_amplify"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.relentless_amplify"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.devious_amplify"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.sacrificial_amplify"]}`
+
+**Effect:** Apply 2 stacks of the corresponding buff to the caster. (See Death Abilities for the related buff Blood abilities for descriptions)
+
+### Animation
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.animation+"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation++"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation+++"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation++++"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation+++++"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation-"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation--"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation---"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation----"]}`
+
+`summon zombie ~ ~1 ~ {Tags:["ca.animation-----"]}`
+
+**Effect:** The enemy will recast the ability depending on the number of + added to the tag. Up to 3 + can be added.
+
+### Acrobatic
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.acrobatic","ca.acro_strafe"]}`
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.acrobatic","ca.acro_pass","ca.acro_strafe_pass"]}`
+
+
+**Effect:** The enemy leaps in a direction based on the secondary tag it is given (when an ability activates). Giving it an "after" tag will make the movement effect trigger after an ability finishes channeling. Giving it a "passive" (pass) tag will instead do the chosen movement option randomly (with a 5 second cooldown before it can potentially happen again)
+
+The full list of tags is:
+`ca.acro_strafe`,`ca.acro_kite_strafe`,`ca.acro_kite_forward`,`ca.acro_kite`,`ca.acro_gap_close`,`ca.acro_retreat`
+`ca.acro_strafe_after`,`ca.acro_kite_strafe_after`,`ca.acro_kite_forward_after`,`ca.acro_kite_after`,`ca.acro_gap_close_after`,`ca.acro_retreat_after`
+`ca.acro_strafe_pass`,`ca.acro_kite_strafe_pass`,`ca.acro_kite_forward_pass`,`ca.acro_kite_pass`,`ca.acro_gap_close_pass`,`ca.acro_retreat_pass`
+
 ### Aftershock
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.aftershock"]}`
 
 **Effect:** A shockwave pulses around the ability after it finishes. The shockwave does 50% (total Attack Damage) to players within it.
 
 ### Carapace
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.carapace"]}`
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.carapace+"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.carapace++"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.carapace+++"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.carapace++++"]}`
 
 **Effect:** The mob creates a shield around it that persists until it is attacked again. The shield provides the mob with 30 armor and full knockback immunity.
 
-### Predator
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.predator"]}`
+### Cloaking
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.claoking"]}`
 
-**Effect:** The enemy leaps towards the nearest player if the nearest player is far away, and away from the nearest player if they are close (after the ability finishes).
+**Effect:** The mob cloaks itself with the Custom Status effect "Cloaked" for 10 seconds.
 
 ### Evocative
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.evocative"]}`
 
 **Effect:** The mob directs a path of evoker fangs towards the nearest player (after the ability finishes).
+
+### Legionary
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.legionary"]}`
+
+**Effect:** The mob throws mob eggs at the player which hatch into enemies. The eggs thrown are copies of the mob in the offhand of the mob.
+
+### Shrieker
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.shrieker"]}`
+
+**Effect:** The mob has this trait INSTEAD of ca.has_active. When the mob drops under half health, it shrieks and activates its active ability ONE time.
+
+### Warping
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.warping"]}`
+
+**Effect:** The mob teleports a short distance after using the ability.
 
 ### Volatile
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.volatile"]}`
@@ -321,22 +436,15 @@ Traits that trigger when an ability is simply casted.
 ## Death
 Death abilities are abilities that trigger when the enemy is killed. Enemies with Death abilities do not drop items.
 
+### Deathbomb
+**Custom Tags:** `summon creeper ~ ~1 ~ {Tags:["ca.deathbomb"]}`
+
+**Effect:** Unique to creepers, causes Death Effects to trigger when the creeper explodes rather than on their death.
+
 ### Corpse Crawler
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler"]}`
 
-`summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler_husk"]}`
-
-`summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler_drowned"]}`
-
-`summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler_piglin"]}`
-
-`summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler_zoglin"]}`
-
-`summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler_bee"]}`
-
-`summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler_spider"]}`
-
-**Effect:** When the enemy dies, they drop 2-4 eggs where they die. After a short time, these eggs hatch into Corpse Crawlers. The eggs can be destroyed by attacks. Corpse Crawlers can be zombies, husks, drowned, piglins, zoglins, cave spiders, or bees. Corpse Crawlers are baby variants (with the exception of bees and cave spiders) with reduced health and speed.
+**Effect:** When the enemy dies, they drop 2-4 eggs where they die. After a short time, these eggs hatch into Corpse Crawlers. The eggs can be destroyed by attacks. The mob summoned by Corpse Crawler is dependent on the spawn egg in the offhand of the mob (with the tag).
 
 ### Exalted
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.exalted"]}`
@@ -346,7 +454,9 @@ Death abilities are abilities that trigger when the enemy is killed. Enemies wit
 ### Parting Gift
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.parting_gift"]}`
 
-**Effect:** When the enemy dies, they drop a block of ignited TNT where they die. The TNT has a fuse of 5 seconds.
+**Effect:** When the enemy dies, they drop a custom bomb where they die. The bomb detonates shortly after, dealing damage based on the mob's attack damage. When combined with the Volatile trait, the mob drops primed TNT instead. Other traits will apply their effects as well.
+
+**Additional Parameters:** `ca.lingering` will cause the bomb to make a lingering cloud of damage / its effects as well.
 
 ### Pyromania
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.pyromania"]}`
@@ -356,7 +466,7 @@ Death abilities are abilities that trigger when the enemy is killed. Enemies wit
 ### Spectral
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.spectral"]}`
 
-**Effect:** When the enemy dies, they spawn in a Spectre where they die. Spectres are powerful entities with high stats and custom abilities.
+**Effect:** When the enemy dies, they spawn in a Spectre where they die. Spectres are powerful entities with high stats and custom abilities. The mob summoned is dependent on the mob spawn egg in the offhand.
 
 ### Brutal Blood
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.brutal_blood"]}`
@@ -404,8 +514,8 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 
 **Effect:** The enemy either counters ranged or melee attacks. The damage from that attack type is reduced by 50%, and when an attack of that type is received, the enemy is stunned for 0.5 seconds, and has their movement speed and damage reduced for 2 seconds. The attacker takes 50% of the total un-mitigated damage they inflicted on the enemy.
 
-### Summoner
-**Custom Tag:** `summon evoker ~ ~1 ~ {Tags:["ca.summoner"]}`
+### Summon Swap
+**Custom Tag:** `summon evoker ~ ~1 ~ {Tags:["ca.summon_swap"]}`
 
 **Effect:** A passive unique to Evokers. When applied, the Evoker will spawn the mob contained in a spawn egg in its offhand instead of Vexes. You must supply a spawn egg in its offhand for this passive to work properly.
 
@@ -420,6 +530,15 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 **Effect:** Any potion effects this mob would apply to the user are prevented. (Cave Spider Poison, Wither Skeleton Wither, Elder Guardian Mining Fatigue)
 Additionally, creepers with this tag do not create lingering clouds.
 
+### Size Shrink and Size Grow
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.size_shrink"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slower"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slowerer"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slowerest"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_faster"]}`
+
+**Effect:** Only applicable for enemies that have the Size tag. Changes the size of the enemy to be bigger or smaller than its starting size depending on how much health it loses.
+
 ## Projectile Based Passives
 
 ### Potion Bag
@@ -432,39 +551,28 @@ Additionally, creepers with this tag do not create lingering clouds.
 
 **Effect:** A passive unique to ranged enemies. The enemy with this ability will fire tipped and normal arrows from its offhand hopper. It will select one each time randomly, empty spaces counting as a normal arrow.
 
-## Projectile Replace Passives (Armaments)
+### Shoot Custom Projectile
+**Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.sh_custom","ca.sh_arrow"]}`
 
-### Armament: Fire Charge
-**Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.shoot_fire_charge"]}`
+**Effect:** Replaces the projectiles this mob shoots with custom projectiles defined by the projectile passive.
 
-**Effect:** Replaces the projectiles this mob shoots with fire charges.
+The list of allowed tags are (per projectile):
+`ca.sh_arrow`
+`ca.sh_trident`
+`ca.sh_potion`
+`ca.sh_small_fireball`
+`ca.sh_fire_charge`
+`ca.sh_dragon_fireball`
+`ca.sh_wither_skull`
 
-### Armament: Fireball
-**Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.shoot_fireball"]}`
-
-**Effect:** Replaces the projectiles this mob shoots with ghast fireballs.
-
-### Armament: Potion
-**Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.shoot_potion"]}`
-
-**Effect:** Replaces the projectiles this mob shoots with potions. The potion thrown is equal to the potion in the mob's offhand.
-
-### Armament: Shulker Bullet
-**Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.shoot_shulker_bullet"]}`
-
-**Effect:** Replaces the projectiles this mob shoots with Shulker Bullets. Shulker Bullets from these mobs do not inflict Levitation. However, they will inflict the _first_ potion effect on the item in the mob's offhand. (if it has one)
-
-### Armament: Dragon Fireball
-**Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.shoot_dragon_fireball"]}`
-
-**Effect:** Replaces the projectiles this mob shoots with fire charges.
-
-### Armament: Wither Skull
-**Custom Tags:** `summon skeleton ~ ~1 ~ {Tags:["ca.shoot_wither_skull"]}`
-
-**Effect:** Replaces the projectiles this mob shoots with wither skulls.
-
-## Potion Effect Passives (Skins)
+(Cartographer Custom Projectiles)
+`ca.sh_needle` (shoots Needle projectiles)
+`ca.sh_grenade` (shoots Grenade projectiles)
+`ca.sh_magic_missile` (shoots Magic Missile projectiles)
+`ca.sh_trap` (shoots Trap projectiles)
+`ca.sh_lightning_bolt` (shoots Lightning projectiles)
+`ca.sh_rift` (shoots Rift projectiles)
+`ca.sh_empty` (shoots no projectile)
 
 ### Fireskin
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.fireskin"]}`
@@ -487,6 +595,31 @@ _This effect requires Custom Statuses to work properly._
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.shroudskin"]}`
 
 **Effect:** Every 20 seconds, this mob receives Invisibility I for 20 seconds.
+
+### Soul Chain
+**Custom Tags:** `summon zombie ~ ~ ~ {Tags:["ca.soul_chain_start"],Passengers:[{id:"minecraft:zombie",Tags:["ca.soul_chain"]}]}`
+
+**Effect:** The summoned stack of mobs are linked together. If one dies, the other will also die. Only works with stacked enemies. Tags must be applied in a similar fashion to the example.
+
+### Feeble and Feeble Void
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.feeble"]}`
+`summon zombie ~ ~1 ~ {Tags:["ca.feeble_void"]}`
+
+**Effect:** This mob dies when it uses its ability. (The void makes it tp to void rather than play the kill animation.)
+
+### Trigger Traits
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.trigger_traits"]}`
+
+**Effect:** This mob will randomly and periodically trigger its passive no hit traits (such as Evocative) without needing an ability.
+
+# Helper Tags
+
+### Attack Override (`ca.attack_override`)
+Give this tag to a mob for it to immediately use its active attack regardless of circumstance.
+
+### No Glowing (`ca.no_glowing`)
+Give this tag to a mob for it to not glow while casting an active attack. (This is intended for invisible mobs and cosmetic purposes, not to cheapen difficulty by removing telegraphing.)
+
 
 # Vanilla Additions
 Cartographer - Mob Abilities adds additions to mobs as well that are not abilities, but modifications to Minecraft and mobs.
