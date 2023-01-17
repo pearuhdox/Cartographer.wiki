@@ -379,7 +379,7 @@ Traits that trigger when an ability is simply casted.
 
 `summon zombie ~ ~1 ~ {Tags:["ca.animation-----"]}`
 
-**Effect:** The enemy will recast the ability depending on the number of + added to the tag. Up to 3 + can be added.
+**Effect:** The enemy will cast abilities faster than normal, 20% faster or slower per +/-. (Max and Minimum of 100% faster and slower.)
 
 ### Acrobatic
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.acrobatic","ca.acro_strafe"]}`
