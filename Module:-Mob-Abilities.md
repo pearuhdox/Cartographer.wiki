@@ -270,10 +270,13 @@ Traits that modify stats on mobs (relating to abilities)
 
 *Ability Haste Plus Plus:* 50% Faster Cooldowns
 
+*Ability Haste Plus Plus Plus:* 100% Faster Cooldowns
+
 *Ability Haste Minus:* 25% Slower Cooldowns
 
 *Ability Haste Minus Minus:* 50% Slower Cooldowns
 
+*Ability Haste Minus Minus Minus:* 100% Slower Cooldowns
 
 ## Attack Traits
 Traits that trigger when the player is hit by an ability.
