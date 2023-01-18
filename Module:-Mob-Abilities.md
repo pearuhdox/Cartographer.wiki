@@ -114,7 +114,7 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Effect:** The enemy becomes immobile, and channels a laser at the nearest player. At the end of the channel, the laser casts an explosion at the end of it, dealing splash damage and knocking entities back. The laser can be blocked by moving out of line of sight of the enemy, exploding instead at the obstruction. The explosion can break blocks.
 
-**Attack Damage:** 500% (of Attack Damage)
+**Attack Damage:** 500% (of total Attack Damage)
 
 _The above metric is equivalent to any explosion in the game. For reference, 3 is a standard Creeper explosion._
 
@@ -198,6 +198,8 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 **Cooldown:** 8 Seconds
 
 **Effect:** The enemy briefly becomes immobile, and after a brief delay, fires a shot at the player. Players hit by the shot are dealt damage. The path is visible before it is fired. The shot is hitscan, and is not modified by projectile tags.
+
+**Damage:** 100% (of total Attack Damage)
 
 ### Volley
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.volley","ca.has_active","ca.sh_arrow"]}`
@@ -404,7 +406,7 @@ The full list of tags is:
 `summon zombie ~ ~1 ~ {Tags:["ca.carapace+++"]}`
 `summon zombie ~ ~1 ~ {Tags:["ca.carapace++++"]}`
 
-**Effect:** The mob creates a shield around it that persists until it is attacked again. The shield provides the mob with 30 armor and full knockback immunity.
+**Effect:** The mob creates a shield around it that persists until it is attacked again. The shield provides the mob with Resistance 5. The number of plus signs is how many hits the mob is protected from until the shield breaks.
 
 ### Cloaking
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.claoking"]}`
@@ -534,11 +536,11 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 Additionally, creepers with this tag do not create lingering clouds.
 
 ### Size Shrink and Size Grow
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.size_shrink"]}`
-`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slower"]}`
-`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slowerer"]}`
-`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slowerest"]}`
-`summon zombie ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_faster"]}`
+**Custom Tag:** `summon slime ~ ~1 ~ {Tags:["ca.size_shrink"]}`
+`summon slime ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slower"]}`
+`summon slime ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slowerer"]}`
+`summon slime ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_slowerest"]}`
+`summon slime ~ ~1 ~ {Tags:["ca.size_grow","ca.growth_faster"]}`
 
 **Effect:** Only applicable for enemies that have the Size tag. Changes the size of the enemy to be bigger or smaller than its starting size depending on how much health it loses.
 
