@@ -9,7 +9,9 @@ Installing Cartographer is designed to be fairly simple and easy. To do so:
 
 2. Download the source code from the latest release, unzip the source, and drag and drop all Datapacks you want into your datapacks folder of your minecraft world (located in .minecraft/saves). In addition, install Core and all Libraries included in the download in your datapacks folder.
 
-3. Open your world and the packs should auto install. If your world is already open, type `/reload` in the chat to reload your world and install the packs.
+3. Move the zip file "Delta Resourcepack" out of your datapacks and into your resource pack folder. This is the Delta Resourcepack that works with Cartographer and you will want to bundle it with your world as a resources.zip when you release your map. (You may have to combine existing textures for your map with the pack if you have another resource pack to use. Guidance can be seen on the Delta FAQ wiki page.)
+
+3. Open your world and the packs should auto install. If your world is already open, type `/reload` in the chat to reload your world and install the packs. Make sure you turn on the Delta Resourcepack!
 
 4. If installed correctly, you should receive a chat message upon reloading/startup.
 
