@@ -18,6 +18,11 @@ Installing Cartographer is designed to be fairly simple and easy. To do so:
 It is important to note that no module in Cartographer will work properly without Core or the below Libraries. Make sure you include them in your world even though they do not add features!
 
 # Libraries
+## Delta Library by BigPapi
+This pack adds customizable and extensive player motion commands via tech with negative explosion creepers (yes its magic). Because of this, it requires a Resource Pack provided with both Cartographer and with Delta itself. More information can be found at its link or in the Delta FAQ tab on this wiki.
+
+Link and Documentation: https://github.com/BigPapi13/Delta
+
 ## Entity Id and Hit Detection by Gibbs (gibbsly)
 Entity Id and Hit Detection is a datapack which detects when players or mobs attack each other. It tracks the attackers and attackees and allows Cartographer to run effects from the positions of the player and the entity.
 
