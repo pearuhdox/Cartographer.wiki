@@ -166,37 +166,24 @@ Each Terracotta Vase drops 7-12 Glazed Terracotta of its respective color. There
 ## Glass Vases
 Each Glass Vase drops 7-12 Stained Glass of its respective color. There is a Glass Vase for each color of Stained Glass.
 
-# Loot Placeables
-There are multiple types of placeables offered by Loot Additions for placing custom loot in world. These include Item Frames and Armor Stands which will disappear when items are removed off of them, and special altars that have extra effects on the environment around them.
+# Loot Caches
+Placing a chest or hopper with items in it (pick blocked in creative with nbt data) into a D.I.E.S frame will instead create a loot cache head that when punched drops all items that were in the placed container.
 
-## Loot Placeable Item Frames
-Loot Placeable Item Frames can be placed using the given egg. Once placed, they will await an item from a player in Creative Mode. When provided, the frame is setup and locked. Punching out the item in Creative Mode will allow a new item to be placed in the frame. Alternatively, punching out the item in Survival or Adventure mode will delete the frame entirely.
+## Loot Altar
+Places a small structure with 1 D.I.E.S frame on it. Once the frame is filled, the altar activates. While there are nearby hostile mobs, the item will not be able to be taken from the pedestal. When there are no hostile mobs, the item can be claimed. The altar can be destroyed in Creative by punching the item out of the frame.
 
-Placing a filled container (picked up via Pick Blocking a chest or hopper with NBT) into one of these frames will create a player head loot cache instead. This loot cache, when broken, will drop 
-
-There is a non-emissive and emissive version of Loot Placeable Item Frames. Emissive versions are more visible in darkness (Glow Item Frames).
-
-## Loot Armor Stands
-Similar to Loot Placeable Item Frames, these can be placed in world and filled with loot. Just like the item frames, items can be added and removed in Creative mode, and when no items are on the stand (while a player is in Survival mode) the stand will be deleted. Items can be added to each slot of the stand (though the stand will appear complete with only 1 item, more can be added).
-
-When placed on Redstone Dust (unconnected dot of Redstone Dust, not the cross variant) when a Survival mode player removes an item, the remaining items will spawn on a Skeleton and attack the player. All items will be dropped by this Skeleton.
-
-There are multiple different poses provided in the supply chest, and you can modify the rotational data of an armor stand to any pose you want.
+Additionally, the Altar will passively buff nearby hostile mobs with Resistance III.
 
 ## Loot Multichoice Pedestal
-Places a small structure with up to 4 Loot Placeables on it. An item can be placed in each of these (and removed in Creative mode as usual).
+Places a small structure with up to 4 D.I.E.S frames, one on each side. An item can be placed in each of these (and removed in Creative mode as usual).
 Unlike normal Loot Placeables, when a survival mode player takes one of these items on the pedestal, all other items will be deleted (and the pedestal will vanish).
 
 You can punch out any of the frames on sides that you are not using (to provide pedestals with less than 4 choices).
 
-Right Clicking the center of the Multichoice Pedestal area will reveal a Trader UI that will allow players to see the nbt of the items in the pedestal.
+Pushing the button will activate the pedestal, then punching out any frame in Creative will destroy it. In survival, taking any item destroys the other connected ones.
 
-If a player breaks the pedestal in an attempt to cheese it, it will destroy itself, leaving behind a block of Light Gray Concrete.
+## Soul Chest
+Places on top of a chest to turn it into a Soul Chest. The chest requires mob kills equal to the item slots occupied in the chest, after which it becomes unlocked and opens. Until then, the chest is locked and cannot be interacted with or broken.
 
-## Loot Altar
-Places a small structure with 1 Loot Placeable on it. An item can be placed inside (and removed in Creative mode as usual). Unlike normal Loot Placeables, if a Survival mode player attempts to take the item off the Altar, the Altar will prevent it if there is a nearby hostile mob. When all hostile mobs are gone, the Altar will allow the player to take the item as usual.
-
-The Loot Altar supports Loot Caches.
-
-Additionally, the Altar will passively buff nearby hostile mobs with Resistance III.
-
+## Locked Chest
+Places on top of a chest to lock it. It then takes a block to texture the lock, and a key input (both are given by right clicking). That chest then can only be opened with that specific key (nbt must match). The key is consumed on right clicking to unlock the chest. Until the chest is unlocked, it cannot be interacted with or broken.
