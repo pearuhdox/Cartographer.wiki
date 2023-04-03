@@ -2,71 +2,35 @@
 
 ***
 
-# Creating a Repair Station
-A repair station can be created using this function.
-```/function cartographer_repair_stations:create_repair_station```
+# Getting Started
+To get started with Repair Station the mapper can type:
+`/trigger give_dev_box`
+to give them the Repair Station dev box (as well as other installed dev boxes). The Repair Station dev box contains the placeable Repair Station and Tesseract items, as well as Repair Station upgrades.
 
-This creates the station at the position of your player. Only 1 station can exist in the world at a time. This function will not place the entities that run the station if one already exists. The station cannot be rotated.
-
-
-# Removing a Repair Station
-A repair station can be deleted with this function.
-```/function cartographer_repair_stations:delete_station```
-
-This will remove all repair station entities but not the blocks. The station must be loaded in world for this function to work.
+You can place a Repair Station and a Tesseract with these. Only one can exist at a time in the world and placing a new one will delete the old one. (You will have to place the Tesseract twice if one already exists due to an unfixable MC bug, once to delete the old, and once to place the new one. In order to delete the chunks must be loaded of the previous station).
 
 # Using a Repair Station
-To use a Repair Station, place an item in the item frame on top of the Repair Station. If the item can be repaired (has durability, and has durability damage) the item will be displayed above the repair station, as well as the cost above it. 
+To use a Repair Station, right click on the repair station with a damaged item (only items with durability that are damaged can be repaired) or an upgrade to either repair or upgrade the station.
 
-If the nearest player to the station has the required materials to repair the item, they will be able to repair the item by attacking the prompt on the left side (the green prompt) which will repair and return the item.
+Once given an item, the station will show the required levels, lapis, and materials required to repair the item.
 
-Otherwise, the item can be returned to the player by attacking the prompt on the right side (the red prompt) which will return the item (and not repair it).
+Left click on the station will attempt to repair the item. The item is only repaired if the clicking player has the repair materials in their inventory. Exact levels are taken from the player in XP amounts, not in total number of levels.
 
-If the nearest player to the station lacks the materials to repair the item, it will highlight the item as "Too Expensive" while displaying the total needed cost. If the item cannot be repaired due to an excessive cost, it will display "Too Expensive" and no cost for whichever quantity is too expensive.
+Right clicking will return the item to the player unrepaired.
 
-Items with no specified repair or lapis cost will have a default cost of 12 Levels, 4 Lapis Lazuli, and 4 of the Material it is made of (see below for exceptions). When an item is repaired, its Level and Lapis costs will double. Material Cost will not increase.
+Once repaired, the XP and Lapis cost will increase by 50% of the current cost. The material cost will never increase. After enough repairs, the repair station will consider an item "Too Expensive" and be unable to repair it. The Repair station considers values above 50 Levels and 25 Lapis Lazuli too expensive.
 
-_Material Cost will always be 4, with the exception of Netherite, where the repair cost is 3 Netherite Ingots._
+_These max values can be changed by changing the $xp_maximum and $lapis_maximum ca.repair_station fake player scores._
 
-Items with a Level Cost above 50 or a Lapis Cost above 25 cannot be repaired, and will always be marked as too expensive.
 
-These max values can be changed by changing the XPcost and LapisCost scores of $repair_max. (You will need to change these in the load function of the datapack, `cartographer_repair_stations:load/setup`.)
+Items with no specified costs will have a default cost of 8 Levels, 4 Lapis Lazuli, and 2-4 of the Material it is made of.
 
 The following Materials are used to repair items in the repair station:
 
-**Wooden Planks:** Wooden Tools and Weapons
+# Repair Tesseract
+The Repair Tesseract is an additional station that will store the players items that reach 0 durability. When an item the player is using would break, the player receives a chat notification instead and the item is sent to the Repair Tesseract. The item can be purchased here for a small cost of the materials the item costs to repair. It will be bought at its lowest durability and can then be repaired at the Repair Station.
 
-**Cobblestone:** Stone Tools and Weapons
-
-**Iron Ingots:** Iron Tools, Weapons, Shears, Armor, Shields, Flint and Steel
-
-**Gold Ingots:** Gold Tools, Weapons, Armor
-
-**Diamonds:** Diamond Tools, Weapons, Armor
-
-**Netherite Ingots:** Netherite Tools, Weapons
-
-**Leather:** Leather Armor
-
-**Chains:** Chainmail Armor
-
-**Scute:** Turtle Shell
-
-**String:** Bows, Crossbows, Fishing Rods
-
-**Nether Quartz:** Tridents
-
-**Carrots:** Carrot on a Stick
-
-**Warped Fungus:** Warped Fungus on a Stick
-
-# Limitless Tesseract
-Repair Stations have an additional functionality called the "Limitless Tesseract". Once a player approaches a Repair Station, all future items they would break (by exhausting durability) are stored in the Limitless Tesseract, and can be re-obtained (at empty durability) for a small Material Cost. The Limitless Tesseract can be right clicked on to open, and shows the closest player's inventory of lost items.
-
-The Limitless Tesseract can be disabled with the following command.
-```/scoreboard players set $no_tesseract ca.gamerule 1```
-
-If this is set before creating the station, the Tesseract will not be created when the command is run.
+The Tesseract is not active if no Tesseract is placed in the world.
 
 # Modified Vanilla Crafting Recipes
 Repair Stations modifies the crafting recipe of Chain blocks to make Chains cost 3 Iron Nuggets instead of 1 Iron Ingot and 2 Iron Nuggets. This is so they can serve as the repair station material for Chainmail armor without costing more to repair than traditional Iron Armor.
