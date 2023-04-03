@@ -3,9 +3,9 @@
 # Setup
 To begin working with Loot Additions, the command:
 
-`function cartographer_loot_additions:give/supplies`
+`/trigger give_dev_box`
 
-will place a chest (at your location) that contains all spawn items for Loot Additions and lootable player heads. These can then be placed and further setup, depending on the feature.
+will give you all the dev supplies of Loot Additions (as well as any other packs you have installed with dev supplies).
 
 The supply chest contains barrels of player heads with custom drops while this pack is enabled, as well as loot placeables that allow you to place loot in world rather than chests.
 
