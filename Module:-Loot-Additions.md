@@ -7,7 +7,7 @@ To begin working with Loot Additions, the command:
 
 will give you all the dev supplies of Loot Additions (as well as any other packs you have installed with dev supplies).
 
-The supply chest contains barrels of player heads with custom drops while this pack is enabled, as well as loot placeables that allow you to place loot in world rather than chests.
+The supply chest contains barrels of player heads with custom drops while this pack is enabled, as well as loot placeables that allow you to place loot in world rather than chests. It also contains a D.I.E.S frame that you can use to place items in world thematically.
 
 # Custom Player Heads
 The first feature of Loot Additions is Custom Player Heads. These drop different unique items based on the head broken. All custom player head drops are seeded depending on their position in the world. This means a player head placed in the same location will always drop the same items. This means that when a player breaks a head in your map, it will always drop the same supplies for all players. There are different types of player heads:
