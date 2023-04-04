@@ -1,4 +1,4 @@
-**Mimics** is a module provided in Cartographer. It adds a new mob type (The Mimic) into the game, which poses as a chest, and awakens when a player opens it or breaks it.
+**Mimics and Traps** is a module provided in Cartographer. It adds a variety of new trap augmentations to the game, including miniboss traps and ways to modify Spawner Behavior.
 
 _Mimics requires Cartographer: Mob Abilities in order to function properly!_
 
