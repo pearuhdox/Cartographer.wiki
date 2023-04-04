@@ -145,7 +145,39 @@ Colossus will scale like Mimics, but to less severe degree. Their attack damage 
 **Enrage:** [Always Resummons Enraged] - Trades Hookshot for Sidearm (Overloading Needle) - Gains 90 seconds of Speed I
 
 # Placeables: Spawner Traps
-Spawner Traps are various structures that can be placed on spawners to modify their behavior. A spawner can have more than one trap, but only some types are compatible. The behavior modification of the spawner depends on the trap placed on it.
+Spawner Traps are various structures that can be placed on spawners to modify their behavior. A spawner can have more than one trap applied, but only some types are compatible. The behavior modification of the spawner depends on the trap placed on it.
+
+## Spawning Rule Modifying Traps
+A Spawner can only have **one** of these. Adding more than 1 will cause unintentional behavior.
+
+### Ambush Spawner
+Ambush Spawners will spawn mobs every second until they run out of Spawn Potentials or a set wave count (depending on the Ambush place tool used). Once they are out of Spawn Potentials or wave count, the spawner will break itself and despawn. The wave count can be increased by left clicking or sneak left clicking on the sides of the spawner when you first place the Ambush Spawner. (Spawn Potentials types do not have settable wave count.) Ambush Spawners have green glass panes inside of them to signify their unique behavior.
+
+### Controlled Spawner
+Controlled Spawners will spawn mobs only when there are no nearby hostile mobs (within 20 blocks). They will spawn until they have been exhausted of Spawn Potentials or wave count, similar to Ambush Spawners. After running out of whichever resource the Controlled Spawner relies on, it will break itself and despawn. Like with Ambush Spawners, the type of Controlled spawner (normal or Spawn Potentials) can be set with the tool used to place it, and also like Ambush spawners, the wave count (when applicable) can be increasde by left clicking or sneak left clicking on the spawner shortly after creation. Controlled Spawners have cyan glass panes inside of them to signify their unique behavior.
+
+### Hyper Spawner
+Hyper Spawners will spawn mobs until they run out of wave count very rapidly (every possible tick they can.) Hyper Spawners are not penalized by MaxNearbyEntities, as they will be auto set to 30,000 in the statistic. When out of charges, the Hyper Spawner will despawn. Like with Ambush and Control Spawners, the Hyper Spawner's wave count can be increased by left clicking or sneak left clicking the spawner sides shortly after creation. Hyper Spawners have red glass panes inside of them to signify their unique behavior.
+
+## Other Spawner Traps
+A Spawner also have only one of these.
+
+### Falling Spawner
+Falling Spawners will make the ground beneath them have the appearance of the block beneath them and +1 in the Positive X direction. This will only happen if that block is a block that would be affected by gravity (such as Sand). When the Falling Spawner is broken, the block being disguised (aka the one directly beneath) will be dropped as if it were a gravity block, causing a Falling Block update to any touching suspended gravity blocks.
+
+_This can be used to make Falling Sand traps that aren't damaged by mapmaker tools such as BSE or such as Cartographer's Charon Cage death rules._
+
+### Redstone Spawner
+Redstone Spawners only activate when broken. When broken, the spawner will look at all adjacent blocks and see if there is an Observer directly past them aimed at the Spawner. If there is one, the block between the Spawner and the Observer will be broken, causing an Observer update (and triggering the Observer in question.) This takes 1 second to happen, and there is a noise cue when broken, and the second after when it breaks the blocks. The Redstone Spawner has a Redstone wire placed beneath it to signify the trap.
+
+_This can be used to make Redstone Observer Spawner traps that aren't damaged by mapmaker tools such as BSE or such as Cartographer's Charon Cage death rules._
+
+### Disguise Spawner
+Disguise Spawners when placed will prompt the mapmaker to left click on the sides with a block. When that happens, the Disguise Spawner will take the appearance of the block clicked with. This will NOT hide the flame particles or smoke particles the spawner makes when near a player. After the spawner spawns a mob, 10 seconds later, the trap will be revealed, and the disguise will be removed permanently (the trap entity will remain if a spawn rule trap has also been applied).
+
+### Slowbreak Spawner
+Slowbreak Spawners when placed will inflict an aura of Mining Fatigue I within 8 blocks of them. Once the spawner is destroyed, the aura will automatically be removed and cleansed from all players nearby. Slowbreak Spawners are signified by panes of Tinted Glass within them.
+
 
 
 
