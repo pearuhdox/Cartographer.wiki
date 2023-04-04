@@ -13,7 +13,7 @@ will give you all the dev supplies of Mimics and Traps (as well as any other pac
 
 The supply chest contains a number of item frame placeables that can create or modify Mimics and Traps's various structures. This includes a placer for Mimics, Colossus, and various Spawner Traps the pack includes.
 
-# Placeables
+# Placeables: Miniboss Traps
 
 ## Mimic
 Mimics are structures that are placed on top of a trapped chest and will then pretend to be a chest. If the player attempts to interact with the Mimic chest (by left or right clicking) the Mimic will trigger, spawning a dangerous Mimic mob to attack the player. When the mob dies, it will place the chest back on the ground with all items or the loot table inside it. Right clicking to open the chest will make the Mimic attack the player. Left clicking to break the chest will damage the mimic slightly and stun it for a very brief period. Mimics are immediately armed and can be removed by left clicking on the chest in Creative mode. Mimics cannot be triggered by right clicking in Creative.
@@ -143,6 +143,9 @@ Colossus will scale like Mimics, but to less severe degree. Their attack damage 
 **Ability List:** Hookshot, Resummons when Explode (Spectral + Deathbomb)
 
 **Enrage:** [Always Resummons Enraged] - Trades Hookshot for Sidearm (Overloading Needle) - Gains 90 seconds of Speed I
+
+# Placeables: Spawner Traps
+Spawner Traps are various structures that can be placed on spawners to modify their behavior. A spawner can have more than one trap, but only some types are compatible. The behavior modification of the spawner depends on the trap placed on it.
 
 
 
