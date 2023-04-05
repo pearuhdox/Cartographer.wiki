@@ -439,57 +439,73 @@ The full list of tags is:
 **Effect:** The mob explodes (or their attacks explode) when they finish casting an ability.
 
 ## Death
-Death abilities are abilities that trigger when the enemy is killed. Enemies with Death abilities do not drop items.
+Death abilities are abilities that trigger when the enemy is killed. Enemies with Death abilities do not drop items. Death effects require the mob to have the `ca.has_death` tag to work.
 
 ### Deathbomb
-**Custom Tags:** `summon creeper ~ ~1 ~ {Tags:["ca.deathbomb"]}`
+**Custom Tags:** `summon creeper ~ ~1 ~ {Tags:["ca.has_death","ca.deathbomb"]}`
 
 **Effect:** Unique to creepers, causes Death Effects to trigger when the creeper explodes rather than on their death.
 
 ### Corpse Crawler
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.corpse_crawler"]}`
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.corpse_crawler"]}`
 
 **Effect:** When the enemy dies, they drop 2-4 eggs where they die. After a short time, these eggs hatch into Corpse Crawlers. The eggs can be destroyed by attacks. The mob summoned by Corpse Crawler is dependent on the spawn egg in the offhand of the mob (with the tag).
 
 ### Exalted
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.exalted"]}`
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.exalted"]}`
 
 **Effect:** When the mob dies, it drops a soul near its position and leaves its weapon at it's death pile. The mob's soul will be placed within 12 blocks of the dropped weapon. It will move towards the nearest weapon to "reclaim" it. If the soul manages to reclaim the weapon (stands on the weapon for 4 seconds) the entity will be respawned in its default spawn state.
 
+### Hazard
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.hazard"]}`
+
+**Effect:** When the enemy dies, they create an environmental hazard where they die. This ability requires a trait specified (such as ca.blazing) to have an effect. The effect is dependent on the traits the mob has.
+
+Blazing will cause the mob to drop lava.
+
+Glacial will cause the mob to create snow field that slows players (despawns after an amount of time).
+
+Overloading will create a zone which strikes lightning around it (despawns after an amount of time).
+
+Venemous will place a section of Sweet Berry Bushes at the mob's death location.
+
+Cursing will place a section of Wither Roses at the mob's death location.
+
+Zephyrous will create a cloud that throws players into the air at the mob's death location (despawns after an amount of time).
+
+Webbing will create webs at the mob's death position.
+
+Horrifying will create a zone that horrifies everyone within while they stand within it. (despawns after an amount of time).
+
 ### Parting Gift
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.parting_gift"]}`
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.parting_gift"]}`
 
 **Effect:** When the enemy dies, they drop a custom bomb where they die. The bomb detonates shortly after, dealing damage based on the mob's attack damage. When combined with the Volatile trait, the mob drops primed TNT instead. Other traits will apply their effects as well.
 
 **Additional Parameters:** `ca.lingering` will cause the bomb to make a lingering cloud of damage / its effects as well.
 
-### Pyromania
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.pyromania"]}`
-
-**Effect:** When the enemy dies, they create a lava shulker where they die. After a couple seconds, the lava shulker will create lava and fire around it, despawning. The lava shulker can be destroyed by placing a block on it.
-
 ### Spectral
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.spectral"]}`
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.spectral"]}`
 
 **Effect:** When the enemy dies, they spawn in a Spectre where they die. Spectres are powerful entities with high stats and custom abilities. The mob summoned is dependent on the mob spawn egg in the offhand.
 
 ### Brutal Blood
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.brutal_blood"]}`
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.brutal_blood"]}`
 
 **Effect:** When the enemy dies, all enemies within 16 blocks gain +10% Melee Attack Damage, and are healed for 4 health. This buff can stack up to +100% Attack Damage.
 
 ### Relentless Blood
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.relentless_blood"]}`
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.relentless_blood"]}`
 
 **Effect:** When the enemy dies, nearby mobs gain +5% Speed and are healed for 4 health. This buff can stack up to +50% Speed.
 
 ### Devious Blood
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.devious_blood"]}`
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.devious_blood"]}`
 
 **Effect:** When the enemy dies, all enemies within 16 blocks gain +30% Cooldown Reduction, and are healed for 4 health. This buff can stack up to +300% Cooldown Reduction. If an enemy has no active ability, it gains a Relentless stack (movement speed) instead.
 
 ### Sacrificial Blood
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.sacrificial_blood"]}`
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.sacrificial_blood"]}`
 
 **Effect:** When the enemy dies, nearby mobs gain 1 Absorption Shielding and are healed for 4 health. Each time an entity receives an Absorption Shielding from Sacrificial Blood, the Shielding they receive is +1 additional Absorption Shielding.
 
