@@ -280,6 +280,10 @@ Traits that modify stats on mobs (relating to abilities)
 
 *Ability Haste Minus Minus Minus:* 100% Slower Cooldowns
 
+### Knockback
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.knockback"]}`
+Abilities gain the knockback of the punch or knockback level on the mainhand item of the mob. By default with nothing supplied it is set to Knockback 1.
+
 ## Attack Traits
 Traits that trigger when the player is hit by an ability.
 
