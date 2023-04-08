@@ -14,33 +14,36 @@ The first feature of Loot Additions is Custom Player Heads. These drop different
 
 Player Heads placed on the ground will break far faster with this pack installed.
 
+Player Heads also use internal scaling for multiplayer and for custom values. The mapmaker can set the $scale player's ca.loot_multiplier score to influence the amount of rolls from heads, and that scale will be multiplied by the number of players (so 2 players means double the drops, 3 is triple, and so on.)
+
+Loot Additions sets scale to a default of 2. The values below will be based on a scale of 1 (so default settings is to double the numbers on the wiki.)
+
 ## Supply Caches
 Supply Caches drop various crafting ingredients, mob drops, food, or consumables.
 
 ### Feather Cache
-Drops 2-8 Feathers when broken.
+Drops 3 Feathers when broken.
 
 ### Gunpowder Cache
-Drops 2-8 Gunpowder when broken.
+Drops 4 Gunpowder when broken.
 
 ### Experience Cache
-Drops 2-4 Bottles of Enchanting when broken.
+Drops 3 Bottles of Enchanting when broken.
 
 ### Fish Cache
 Drops Salmon and Cod, cooked an uncooked, when broken.
 
-Specifically, drops 2 rolls of Cooked/Uncooked Salmon/Cod. Rolls of Cooked fish range 1-2, and rolls of uncooked fish range 1-3 drops. Uncooked fish are more common than cooked fish, and cod is more common than salmon.
+Specifically, drops 1 roll of Cooked/Uncooked Salmon/Cod. Rolls of Cooked fish range 1-2, and rolls of uncooked fish range 1-3 drops. Uncooked fish are more common than cooked fish, and cod is more common than salmon.
 
 ### Apple Cache
-Drops 2-8 Apples when broken.
+Drops 2 Apples when broken.
 
 ### Bone Cache
-Drops 6-10 Bone Meal when broken.
+Drops 3 Bone Meal when broken.
 
 ### Ender Cache
-Drops an Ender Pearl when broken. Additionally, has a chance of dropping an additional Pearl, Eye of Ender, or Obsidian.
-
-30% - No additional drop
+Drops from the following chances when rolled.
+30% - No drop
 
 20% - Obsidian
 
@@ -49,37 +52,37 @@ Drops an Ender Pearl when broken. Additionally, has a chance of dropping an addi
 10% - Ender Pearl
 
 ### Arrow Cache
-Drops 4 to 6 Arrows when broken.
+Drops 4 Arrows when broken.
 
 ## Supply Caches
 Supply Caches drop various crafting ingredients, mob drops, food, or consumables.
 
 ### Amethyst Bag
-Drops 1-3 Amethyst when broken.
+Drops 3 Amethyst when broken.
 
 ### Coal Bag
-Drops 2-4 Coal when broken.
+Drops 3 Coal when broken.
 
 ### Copper Bag
-Drops 1-3 Raw Copper when broken.
+Drops 2 Raw Copper when broken.
 
 ### Diamond Bag
-Drops 1-3 Diamonds when broken.
+Drops 2 Diamonds when broken.
 
 ### Emerald Bag
-Drops 1-3 Emeralds when broken.
+Drops 2 Emeralds when broken.
 
 ### Gold Bag
-Drops 1-3 Raw Gold when broken.
+Drops 2 Raw Gold when broken.
 
 ### Iron Bag
-Drops 1-3 Raw Iron when broken.
+Drops 2 Raw Iron when broken.
 
 ### Lapis Lazuli Bag
-Drops 1-3 Lapis Lazuli when broken.
+Drops 3 Lapis Lazuli when broken.
 
 ### Redstone Bag
-Drops 1-3 Redstone when broken.
+Drops 3 Redstone when broken.
 
 ## Potions
 Each of the potion caches will drop 1 potion, with a low chance of it being a splash or lingering potion instead of a drinkable one. The potion will always be the same duration and potency.
@@ -142,16 +145,16 @@ Drops 1 Instant Health II Potion when broken.
 These caches drop organic block types.
 
 ### Sand Cache
-Drops 24-48 Sand, 3-8 Sandstone, 4-8 Nether Quartz when broken.
+Drops 8 Sand, 4 Sandstone, 4 Nether Quartz when broken.
 
 ### Dirt Cache
-Drops 16-32 Dirt, 4-8 Bricks when broken.
+Drops 16 Dirt when broken.
 
 ### Granite Vase
-Drops 6-16 Granite when broken.
+Drops 8 Granite when broken.
 
 ### Leaf Cache
-Drops 16-32 Oak Leaves when broken.
+Drops 16 Oak Leaves when broken.
 
 ### Gravel Cache
 Drops a combination of Gravel and Flint.
@@ -161,10 +164,10 @@ Specifically, drops 12 rolls of Gravel or Flint.
 Each roll of Gravel is 4 Gravel, and Each roll of Flint is 1 Flint.
 
 ## Terracotta Vases
-Each Terracotta Vase drops 7-12 Glazed Terracotta of its respective color. There is a Terracotta Vase for each color of Glazed Terracotta.
+Each Terracotta Vase drops 6 Glazed Terracotta of its respective color. There is a Terracotta Vase for each color of Glazed Terracotta.
 
 ## Glass Vases
-Each Glass Vase drops 7-12 Stained Glass of its respective color. There is a Glass Vase for each color of Stained Glass.
+Each Glass Vase drops 6 Stained Glass of its respective color. There is a Glass Vase for each color of Stained Glass.
 
 # Loot Caches
 Placing a chest or hopper with items in it (pick blocked in creative with nbt data) into a D.I.E.S frame will instead create a loot cache head that when punched drops all items that were in the placed container.
