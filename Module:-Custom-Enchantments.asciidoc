@@ -452,7 +452,7 @@ _Custom Statuses is required for this enchant to work properly!_
 ### Sharpshot
 **Custom Tag:** `{CustomEnchantments:[{id:"sharpshot",lvl:1b}]}`
 
-**Description:** Arrows fired from this weapon gain bonus damage per level. This damage improvement decays down to 0% as the arrow travels for the next half second.
+**Description:** Arrows fired from this weapon gain bonus damage per level. This damage improvement increases as the arrow travels.
 
 **Maximum Level:** 3
 
