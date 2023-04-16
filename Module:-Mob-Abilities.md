@@ -581,6 +581,7 @@ The list of allowed tags are (per projectile):
 `ca.sh_trident`
 `ca.sh_potion`
 `ca.sh_small_fireball`
+`ca.sh_fireball`
 `ca.sh_dragon_fireball`
 `ca.sh_wither_skull`
 
