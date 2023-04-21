@@ -323,7 +323,11 @@ _Custom Statuses is required for this enchant to work properly!_
 ### Possession
 **Custom Tag:** `{CustomEnchantments:[{id:"possession",lvl:1b}]}`
 
-**Description:** Melee attacks with this weapon have a chance to Possess enemies.
+**Description:** Melee attacks with this weapon have a chance to Possess enemies. This can only be rolled once per mob.
+
+**Maximum Level:** 3
+
+**Scaling:** +10% (per level)
 
 ### Singe
 **Custom Tag:** `{CustomEnchantments:[{id:"singe",lvl:1b}]}`
@@ -448,7 +452,9 @@ _Custom Statuses is required for this enchant to work properly!_
 ### Possess
 **Custom Tag:** `{CustomEnchantments:[{id:"possess",lvl:1b}]}`
 
-**Description:** Ranged attacks with this weapon have a chance to Possess enemies.
+**Description:** Ranged attacks with this weapon have a 20% chance to Possess enemies. This can only be rolled once per mob.
+
+**Maximum Level:** 1
 
 ### Overcharge
 **Custom Tag:** `{CustomEnchantments:[{id:"overcharge",lvl:1b}]}`
