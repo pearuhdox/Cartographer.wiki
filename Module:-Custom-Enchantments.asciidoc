@@ -320,6 +320,11 @@ _Custom Statuses is required for this enchant to work properly!_
 
 _Custom Statuses is required for this enchant to work properly!_
 
+### Possession
+**Custom Tag:** `{CustomEnchantments:[{id:"possession",lvl:1b}]}`
+
+**Description:** Melee attacks with this weapon have a chance to Possess enemies.
+
 ### Singe
 **Custom Tag:** `{CustomEnchantments:[{id:"singe",lvl:1b}]}`
 
@@ -356,7 +361,7 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Level:** 5
 
-**Scaling:** +5% Conversion Chance (per level)
+**Scaling:** +6% Conversion Chance (per level)
 
 ## Ranged Enchantments
 Ranged Enchantments are enchantments that apply to projectiles from ranged weapons (Bows, Crossbows, and Tridents).
@@ -439,6 +444,11 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Level:** 3
 
 **Scaling:** +70% Starting Bonus Damage (per level)
+
+### Possess
+**Custom Tag:** `{CustomEnchantments:[{id:"possess",lvl:1b}]}`
+
+**Description:** Ranged attacks with this weapon have a chance to Possess enemies.
 
 ### Overcharge
 **Custom Tag:** `{CustomEnchantments:[{id:"overcharge",lvl:1b}]}`
