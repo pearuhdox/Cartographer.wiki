@@ -513,7 +513,7 @@ _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto 
 **Maximum Level:** 5
 
 ### Repeating
-**Custom Tag:** `{CustomEnchantments:[{id:"repeating",lvl:1b}],Ammo:0b}`
+**Custom Tag:** `{CustomEnchantments:[{id:"repeating",lvl:1b}]}`
 
 **Description:** When reloaded, this crossbow reloads an additional arrows, which can be fired in quick succession. Your ammo count display can be toggled via Cartographer's settings.
 
