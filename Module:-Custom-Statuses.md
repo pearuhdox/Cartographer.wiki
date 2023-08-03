@@ -70,6 +70,7 @@ To give an entity (not player) Stunned, give them Nausea 10 for the duration you
 With Custom Statuses, items can be made to apply both vanilla and custom effects when they are used to attack mobs.
 
 To add this behavior to an item for custom status effects, an example of each syntax is provided here:
+
 `/give @s diamond_sword{StatusInflict:[{Id:"bleeding",Amount:5}]}` (Amount is the tick of bleeding damage, which decays in half each time it damages)
 
 `/give @s diamond_sword{StatusInflict:[{Id:"shocking",Duration:5}]}` (Duration is the time of the effect, in seconds)
@@ -85,6 +86,7 @@ To add this behavior to an item for custom status effects, an example of each sy
 `/give @s diamond_sword{StatusInflict:[{Id:"morph",Chance:50}]}` (Chance is the chance of triggering, where 100 is 100%)
 
 On splash or lingering potions the structure of the data is similar, but the NBT is called "CustomStatuses". Potions also have two additional background effects, "fire" and "entropy". Fire will apply fire tick to the hit mobs, and Entropy will apply basic damage (unlike Instant Health/Damage):
+
 `/give @s splash_potion{CustomStatuses:[{Id:"bleeding",Amount:5}]}`
 
 `/give @s splash_potion{CustomStatuses:[{Id:"shocking",Duration:5}]}`
