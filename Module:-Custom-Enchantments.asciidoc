@@ -35,8 +35,6 @@ Be noted that when you use MCStacker's import function, there is a bug that will
 
 If a number or tag is placed on an item that is not supported, enchantments will not work properly (or at all).
 
-_A more user-friendly system to add custom enchantments to items is currently in active development for future versions of Cartographer. It is planned for version 1.2._
-
 # Vanilla Modifications
 Cartographer makes some modifications to existing enchantments and adds alternative versions of existing vanilla enchantments.
 
