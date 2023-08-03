@@ -76,7 +76,7 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 12 Seconds
 
-**Effect:** The enemy picks up another mob and throws it at the nearest player.
+**Effect:** The enemy picks up another nearby mob and throws it at the nearest player.
 
 ### Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.has_active"]}`
@@ -550,6 +550,12 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 
 **Effect:** The enemy teleports to a random nearby location when a projectile passes near them. When they teleport, they receive 8 seconds of Speed 2 and Strength 2.
 
+### Mount and Pickup
+**Custom Tag:** `summon zombie~ ~1 ~ {Tags:["ca.mount"]}`
+**Custom Tag:** `summon zombie~ ~1 ~ {Tags:["ca.pickup"]}`
+
+**Effect:** The enemy picks up or mounts a nearby enemy near them. Enemies can only pickup enemies with the tag 'ca.mob_pickup_able', and can only mount mobs with the tag 'ca.mob_mount_able'
+
 ### Summon Swap
 **Custom Tag:** `summon evoker ~ ~1 ~ {Tags:["ca.summon_swap"]}`
 
@@ -613,27 +619,10 @@ The list of allowed tags are (per projectile):
 
 **Effect:** A passive that works in tandem with shooting custom projectiles. The enemy with this will fire random projectiles based on the tipped arrows placed into a hopper that sits in the mob's offhand. (aka the quiver). Must be combined with projectiles that support Potion Effects natively (such as arrows)
 
-### Fireskin
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.fireskin"]}`
+### Passive Effects
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.passive_effects"]}`
 
-**Effect:** Every 20 seconds, this mob receives Fire Resistance I for 20 seconds.
-
-### Scaleskin
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.scaleskin"]}` `summon zombie ~ ~1 ~ {Tags:["ca.scaleskin_2"]}` `summon zombie ~ ~1 ~ {Tags:["ca.scaleskin_3"]}`
-
-**Effect:** Every 20 seconds, this mob receives Regenertaion I/II/III for 20 seconds.
-
-### Shimmerskin
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.shimmerskin"]}`
-
-**Effect:** Every 20 seconds, this mob receives Cloaked (from Custom Statuses) for 20 seconds.
-
-_This effect requires Custom Statuses to work properly._
-
-### Shroudskin
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.shroudskin"]}`
-
-**Effect:** Every 20 seconds, this mob receives Invisibility I for 20 seconds.
+**Effect:** Every 5 seconds, this mob receives the potion effects of the item in the mob's mainhand. (The item can have potion data without having to be a potion, if correct formatting of the potion data is used.)
 
 ### Soul Chain
 **Custom Tags:** `summon zombie ~ ~ ~ {Tags:["ca.soul_chain_start"],Passengers:[{id:"minecraft:zombie",Tags:["ca.soul_chain"]}]}`
