@@ -66,6 +66,8 @@ This is a list of all custom enchantments currently included in **Cartographer -
 
 The maximum supported level is the maximum level that can be placed on an item that will work. Some enchantments' effects can be stacked to further amounts by wearing or holding more levels of that enchantment.
 
+Some enchantments below work combined with other Enchantments. This is usually referred to as "on hit enchantments" or "enchantment effects". The enchantments that work this way include Fire Aspect, Frostbite, Executioner, and Knockback. Custom Status applications or inflictions also work this way.
+
 ## Passive Enchantments
 Passive Enchantments are enchantments that work while held (in either hand) or worn.
 
