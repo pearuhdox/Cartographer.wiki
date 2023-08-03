@@ -71,6 +71,13 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 `ca.triple`, `ca.quadruple`, and `ca.quintuple` create 2, 3, or 4 copies, instead of 1.
 
+### Fling
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.fling","ca.has_active"]}`
+
+**Cooldown:** 12 Seconds
+
+**Effect:** The enemy picks up another mob and throws it at the nearest player.
+
 ### Nova
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.has_active"]}`
 
@@ -210,6 +217,15 @@ _The above metric is equivalent to any explosion in the game. For reference, 3 i
 
 **Additional Parameters:**
 `ca.volley+` `ca.volley++` `ca.volley+++` tags are added in addition to the base tag add more projectiles (2 per, so up to 9)
+
+### Reflect
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.reflect","ca.has_active"]}`
+
+**Effect:** The enemy enters a stance where it does damage in a radius around it. While dealing damage, it will block all attacks, rendering itself briefly invulnerable.
+
+**Cooldown: 8 Seconds**
+
+**Damage:** 100% (of total Attack Damage)
 
 ### Storm
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.storm","ca.has_active"]}`
@@ -533,11 +549,6 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.enderport"]}`
 
 **Effect:** The enemy teleports to a random nearby location when a projectile passes near them. When they teleport, they receive 8 seconds of Speed 2 and Strength 2.
-
-### Reflect
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.reflect_ranged"]}` `summon zombie ~ ~1 ~ {Tags:["ca.reflect_melee"]}`
-
-**Effect:** The enemy either counters ranged or melee attacks. The damage from that attack type is reduced by 50%, and when an attack of that type is received, the enemy is stunned for 0.5 seconds, and has their movement speed and damage reduced for 2 seconds. The attacker takes 50% of the total un-mitigated damage they inflicted on the enemy.
 
 ### Summon Swap
 **Custom Tag:** `summon evoker ~ ~1 ~ {Tags:["ca.summon_swap"]}`
