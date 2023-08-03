@@ -43,8 +43,6 @@ While an enemy is Bleeding, it takes damage every second, equal to the amount/po
 ## Infection
 While an enemy is Infected, it takes 2 damage every second. Infected enemies are weakened and slowed depending on how much health they are missing. When an Infected enemy dies, it will spread Infection to the closest 2 (not currently Infected) enemies within 6 blocks. (The duration of the spread will be shared from the remaining time of Infection on the original mob.) If there are no enemies to spread it to, it deals 6 damage in a small AoE (3 block radius) instead.
 
-To give an entity (not player) Infection, give them Nausea 12 for the duration you want them to be infected for (in seconds) `/effect give @e nausea 1 12`.
-
 ## Possession
 When an enemy is possessed, it becomes blinded for 3 seconds. When the blind expires, the target attacks the nearest hostile mob to it for 6 seconds. Possessed mobs also move 20% faster.
 
@@ -57,14 +55,15 @@ Shocked targets can deal damage to each other, and the damage ticks are increase
 
 Targets in water take the increased effect from the damage tick every other damage tick instead.
 
-To give an entity (not player) Shocked, give them Nausea 11 for the duration you want them to be shocked for (in seconds) `/effect give @e nausea 1 11`.
-
 ## Stunned
 While an enemy is Stunned, it cannot move, attack, or cast an active ability. Any active ability this mob was casting is cancelled and put on a short cooldown.
 
 Additionally, all knockback the stunned target receives is inflicted at the end of the stun effect.
 
-To give an entity (not player) Stunned, give them Nausea 10 for the duration you want them to be stunned for (in seconds) `/effect give @e nausea 1 10`.
+## Morph
+While an enemy is Morphed, it is briefly turned into a Chicken with matching Health. If killed as a chicken, it drops cooked meat. It stays turned for 4 seconds, and if not killed, is reverted back to the original mob it was, with the health it still had.
+
+Morph can only trigger one time on an entity, and cannot trigger again.
 
 # Custom Effect Application
 With Custom Statuses, items can be made to apply both vanilla and custom effects when they are used to attack mobs.
