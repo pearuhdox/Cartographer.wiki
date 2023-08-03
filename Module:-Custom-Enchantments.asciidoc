@@ -99,11 +99,15 @@ Passive Enchantments are enchantments that work while held (in either hand) or w
 ### Cauterize
 **Custom Tag:** `{CustomEnchantments:[{id:"cauterize",lvl:1b}]}`
 
-**Description:** When the holder or wearer attacks a mob that is on fire (ranged or melee attack) the mob is extinguished and made "Brittle" for equal time to the fire duration. Brittle enemies take more damage and extra knockback from the next attack they receive. If an enemy cannot be set on fire, Cauterize instead just deals additional 2.5 damage to the mob. The damage applied to a Brittle mob is dependent on the time they were on fire for (where 1 second equals 20% bonus damage.)
+**Description:** When the holder or wearer attacks a mob that is on fire, the mob is extinguished and dealt a portion of the remaining fire tick as burst damage.
 
 _When combined with weapons that inflict fire, Cauterize happens after Fire is inflicted._
 
-**Maximum Level:** 1
+_When striking a mob that is immune to fire, Cauterize adds damage equal to Singe's scaling instead._
+
+**Maximum Level:** 10
+
+**Scaling:** +15% remaining fire tick as burst damage (per level) [Max of 150% the fire's remaining tick damage]
 
 ### Concealed
 **Custom Tag:** `{CustomEnchantments:[{id:"concealed",lvl:1b}]}`
@@ -128,6 +132,33 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 **Description:** While held or worn, the user is immune to the specified debuff. When they would receive this debuff, they instead receive 10 seconds of Hunger II. While hungered, the user cannot cleanse the specified debuff.
 
 **Maximum Level:** 1
+
+### Confidence
+**Custom Tags:** `{CustomEnchantments:[{id:"confidence",lvl:1b}]}`
+
+**Description:** Gain attack damage when above 75% Max Health.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Attack Damage (per level)
+
+### Desperation
+**Custom Tags:** `{CustomEnchantments:[{id:"desperation",lvl:1b}]}`
+
+**Description:** Gain attack damage when under 50% Max Health.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Attack Damage (per level)
+
+### Disengage
+**Custom Tags:** `{CustomEnchantments:[{id:"disengage",lvl:1b}]}`
+
+**Description:** When the holder or wearer takes damage, they can sneak jump shortly after to perform a disengage jump. Disengage Jumps move the user backwards and upwards the way they are facing.
+
+**Maximum Level:** 3
+
+**Scaling:** +2 Blocks Disengage Distance (per level)
 
 ### Energetic
 **Custom Tags:** `{CustomEnchantments:[{id:"energetic",lvl:1b}]}`
@@ -165,6 +196,34 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 
 **Scaling:** +5% Max Health Per Second (Duration Equals Level)
 
+### Momentum
+**Custom Tags:** `{CustomEnchantments:[{id:"momentum",lvl:1b}]}`
+
+**Description:** The wearer or holder builds up charge as they sprint. Charge grants the user stacking movement speed and attack damage. When charge is maxed, the user's next attack will expend the charge to hit in a cone behind the attacked enemy. All effects from the attack, as well as enchantments and effects from Momentum gear, are applied to enemies hit by the blast.
+
+**Maximum Level:** 4
+
+**Scaling:** +25% Attack Damage at max Charge (per level)
+
+### Poise
+**Custom Tags:** `{CustomEnchantments:[{id:"poise",lvl:1b}]}`
+
+**Description:** Gain bonus Armor when above 50% Max Health.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Armor (per level)
+
+### Quake
+**Custom Tags:** `{CustomEnchantments:[{id:"quake",lvl:1b}]}`
+
+**Description:** When the holder or wearer kills a mob, they deal damage to mobs in a short radius around them. Enchantments and effects from Quake gear are applied with the damage.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Damage (per level)
+
+
 ### Rally
 **Custom Tags:** `{CustomEnchantments:[{id:"rally",lvl:1b}]}`
 
@@ -174,6 +233,15 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 
 **Scaling:** 1 Second of Healing Per Level
 
+### Reconstruction
+**Custom Tags:** `{CustomEnchantments:[{id:"reconstruction",lvl:1b}]}`
+
+**Description:** The item passively regenerates durability while it is worn or on your hotbar or offhand.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Durability every 30 seconds (per level)
+
 ### Regeneration
 **Custom Tags:** `{CustomEnchantments:[{id:"regeneration",lvl:1b}]}`
 
@@ -182,6 +250,15 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 **Maximum Level:** 10
 
 **Scaling:** +5% Max Health / 4 seconds | +1.64% Max Health (per extra level)
+
+### Resourceful
+**Custom Tags:** `{CustomEnchantments:[{id:"resourceful",lvl:1b}]}`
+
+**Description:** The holder or wearer has a chance of not using arrows when firing a Bow or Crossbow.
+
+**Maximum Level:** 10
+
+**Scaling:** +10% chance to not consume (per level)
 
 ### Satiation
 **Custom Tags:** `{CustomEnchantments:[{id:"satiation",lvl:1b}]}`
@@ -203,6 +280,24 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 
 **Scaling:** With each successive trigger, the starting shield value by 4 (minimum of 4), the starting duration is reduced by 3 seconds (minimum of 4), and penalty damage is increased by 15 (starts at 10).
 
+### Shielding
+**Custom Tags:** `{CustomEnchantments:[{id:"shielding",lvl:1b}]}`
+
+**Description:** The holder or wearer gains an Absorption Shield that has infinite duration. When it is broken, the effect goes on cooldown for a period of time.
+
+**Maximum Level:** 6
+
+**Scaling:** 90 Second Cooldown | -15 Seconds (per additional level)
+
+### Sprint Dash
+**Custom Tags:** `{CustomEnchantments:[{id:"sprint_dash",lvl:1b}]}`
+
+**Description:** The holder or wearer has a more powerful sprint jump that moves further horizontally.
+
+**Maximum Level:** 3
+
+**Scaling:** +1 Block Jump Length (per level)
+
 ### Spurs
 **Custom Tags:** `{CustomEnchantments:[{id:"spurs",lvl:1b}]}`
 
@@ -210,19 +305,26 @@ _When combined with weapons that inflict fire, Cauterize happens after Fire is i
 
 **Maximum Level:** 1
 
+### Stalwart
+**Custom Tags:** `{CustomEnchantments:[{id:"stalwart",lvl:1b}]}`
+
+**Description:** Gain bonus Armor when below 50% Max Health.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Armor (per level)
+
+### Starfall
+**Custom Tags:** `{CustomEnchantments:[{id:"starfall",lvl:1b}]}`
+
+**Description:** While held or worn, an enemy around the user takes damage every 5 seconds. The same enemy cannot be hit by Starfall within 9 seconds. When struck, enchants and effects from all worn gear with Starfall are applied.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 damage (per level)
+
 ## Melee Enchantments
 Melee Enchantments are enchantments that apply when attacking mobs with a melee weapon.
-
-### Bleeding
-**Custom Tag:** `{CustomEnchantments:[{id:"bleeding",lvl:1b}]}`
-
-**Description:** Melee attacks with this weapon inflict Bleeding for 3 seconds. If the target is already Bleeding, the duration is increased by 1 second and the potency is increased based on the enchantment level.
-
-**Maximum Level:** 3
-
-**Scaling:** +1 Bleeding Potency
-
-_Custom Statuses is required for this enchant to work properly!_
 
 ### Duelist
 **Custom Tag:** `{CustomEnchantments:[{id:"duelist",lvl:1b}]}`
@@ -242,17 +344,6 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Scaling:** 1 Charge Maximum | +1 Charge (per extra level)
 
-### Electrocute
-**Custom Tag:** `{CustomEnchantments:[{id:"electrocute",lvl:1b}]}`
-
-**Description:** Melee attacks with this weapon inflict Shocked (from Custom Statuses).
-
-**Maximum Level:** 3
-
-**Scaling:** 3 Seconds of Shocked | +2 seconds (per extra level)
-
-_Custom Statuses is required for this enchant to work properly!_
-
 ### Evocation
 **Custom Tag:** `{CustomEnchantments:[{id:"evocation",lvl:1b}]}`
 
@@ -270,17 +361,6 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Level:** 3
 
 **Scaling:** +10% Max Health Threshold (per level)
-
-### Exposing
-**Custom Tag:** `{CustomEnchantments:[{id:"exposing",lvl:1b}]}`
-
-**Description:** Melee attacks with this weapon inflict Exposed (from Custom Statuses) for 4 seconds.
-
-**Maximum Level:** 3
-
-**Scaling:** +1 Exposed Potency
-
-_Custom Statuses is required for this enchant to work properly!_
 
 ### First Strike
 **Custom Tag:** `{CustomEnchantments:[{id:"first_strike",lvl:1b}]}`
@@ -309,45 +389,23 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Scaling:** 2.5 Damage (per level)
 
-### Infection
-**Custom Tag:** `{CustomEnchantments:[{id:"infection",lvl:1b}]}`
+### Hex Eater
+**Custom Tag:** `{CustomEnchantments:[{id:"hex_eater",lvl:1b}]}`
 
-**Description:** Melee attacks with this weapon inflict Infection (from Custom Statuses).
+**Description:** Melee attacks with this weapon do additional damage to enemies afflicted with debuffs. When they are hit, all their debuffs are cleansed. The more debuffs applied, the more damage from this enchantment.
 
-**Maximum Level:** 3
+**Maximum Level:** 5
 
-**Scaling:** 3 Second Duration | +2 Seconds (per extra level)
-
-_Custom Statuses is required for this enchant to work properly!_
-
-### Possession
-**Custom Tag:** `{CustomEnchantments:[{id:"possession",lvl:1b}]}`
-
-**Description:** Melee attacks with this weapon have a chance to Possess enemies. This can only be rolled once per mob.
-
-**Maximum Level:** 3
-
-**Scaling:** +10% (per level)
+**Scaling:** +1 Damage [per debuff] (per level)
 
 ### Singe
 **Custom Tag:** `{CustomEnchantments:[{id:"singe",lvl:1b}]}`
 
 **Description:** Melee attacks with this weapon do additional damage to fire resistant enemies or enemies that are on fire.
 
-**Maximum Level:** 5
+**Maximum Level:** 10
 
-**Scaling:** +2.5 Damage (per level)
-
-### Stunning
-**Custom Tag:** `{CustomEnchantments:[{id:"stunning",lvl:1b}]}`
-
-**Description:** Melee attacks with this weapon have a chance to inflict Stunned (from Custom Statuses) for 1 second. A stunned enemy cannot attack or move.
-
-**Maximum Level:** 5
-
-**Scaling:** +10% Stun Chance (per level)
-
-_Custom Statuses is required for this enchant to work properly!_
+**Scaling:** +1 Damage (Level 1) | +0.5 Damage (per additional level)
 
 ### Surging Strike
 **Custom Tag:** `{CustomEnchantments:[{id:"surging_strike",lvl:1b}]}`
@@ -358,35 +416,8 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Scaling:** 50%/67%/75% pierce damage (based on level) [percentage of sword's attack damage]
 
-### Transfiguration
-**Custom Tag:** `{CustomEnchantments:[{id:"transfiguration",lvl:1b}]}`
-
-**Description:** Melee attacks with this weapon have a chance to turn the target into a Poultrygheist. 'Elites' and 'Bosses' cannot be converted.
-
-**Maximum Level:** 5
-
-**Scaling:** +6% Conversion Chance (per level)
-
 ## Ranged Enchantments
 Ranged Enchantments are enchantments that apply to projectiles from ranged weapons (Bows, Crossbows, and Tridents).
-
-### Bleed
-**Custom Tag:** `{CustomEnchantments:[{id:"bleed",lvl:1b}]}`
-
-**Maximum Supported Level:** 1
-
-**Description:** Arrows from this weapon inflict Bleeding I (from Custom Statuses) for 5 seconds. If the enemy was already Bleeding, instead, it increases the remaining duration by 1 second, and the potency by 1.
-
-_Custom Statuses is required for this enchant to work properly!_
-
-### Electrode
-**Custom Tag:** `{CustomEnchantments:[{id:"electrode",lvl:1b}]}`
-
-**Description:** Arrows from this weapon inflict Shocked (from Custom Statuses) for 5 seconds.
-
-**Maximum Level:** 1
-
-_Custom Statuses is required for this enchant to work properly!_
 
 ### Explosive
 **Custom Tag:** `{CustomEnchantments:[{id:"explosive",lvl:1b}]}`
@@ -399,15 +430,6 @@ You can give the explosion a custom appearance by placing Firework Item data on 
 
 **Maximum Level:** 1
 
-### Expose
-**Custom Tag:** `{CustomEnchantments:[{id:"expose",lvl:1b}]}`
-
-**Description:** Arrows from this weapon inflict Exposed II (from Custom Statuses) for 5 seconds.
-
-**Maximum Level:** 1
-
-_Custom Statuses is required for this enchant to work properly!_
-
 ### Frost
 **Custom Tag:** `{CustomEnchantments:[{id:"frost",lvl:1b}]}`
 
@@ -415,30 +437,12 @@ _Custom Statuses is required for this enchant to work properly!_
 
 **Maximum Level:** 1
 
-### Flash
-**Custom Tag:** `{CustomEnchantments:[{id:"flash",lvl:1b}]}`
-
-**Description:** Arrows from this weapon have a chance to inflict Stunned (from Custom Statuses). The duration of the stun is equal to a third of the charge/load time of the arrow. (You can overcharge the arrow to increase the time, up to a cap of 1 second.)
-
-**Maximum Level:** 1
-
-_Custom Statuses is required for this enchant to work properly!_
-
 ### Fleetfoot
 **Custom Tag:** `{CustomEnchantments:[{id:"fleetfoot",lvl:1b}]}`
 
 **Description:** While being reloaded, drawn back, or aimed, the user moves at normal walk speed.
 
 **Maximum Level:** 1
-
-### Infect
-**Custom Tag:** `{CustomEnchantments:[{id:"infect",lvl:1b}]}`
-
-**Description:** Arrows from this weapon inflict Infection (from Custom Statuses) for 5 seconds.
-
-**Maximum Level:** 1
-
-_Custom Statuses is required for this enchant to work properly!_
 
 ### Point Blank
 **Custom Tag:** `{CustomEnchantments:[{id:"point_blank",lvl:1b}]}`
@@ -448,13 +452,6 @@ _Custom Statuses is required for this enchant to work properly!_
 **Maximum Level:** 3
 
 **Scaling:** +70% Starting Bonus Damage (per level)
-
-### Possess
-**Custom Tag:** `{CustomEnchantments:[{id:"possess",lvl:1b}]}`
-
-**Description:** Ranged attacks with this weapon have a 20% chance to Possess enemies. This can only be rolled once per mob.
-
-**Maximum Level:** 1
 
 ### Overcharge
 **Custom Tag:** `{CustomEnchantments:[{id:"overcharge",lvl:1b}]}`
@@ -501,7 +498,7 @@ _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto 
 ### Deadeye
 **Custom Tag:** `{CustomEnchantments:[{id:"deadeye",lvl:1b}]}`
 
-**Description:** An enchant unique to Crossbows. This crossbow fires instant traveling bolts that auto lock onto enemies instead of arrows. Deadeye bolts do 10 damage. When combined with Trueshot, the range is increased. When combined with Curse of Encumbering, the range is decreased. When combined with Multishot, it instead creates a spread of non-autolocked bolts that spray in a fan from the attacker in the direction they are looking. The spread bolts have reduced default range and damage.
+**Description:** An enchant unique to Crossbows. This crossbow fires instant traveling bolts that travel straight. Deadeye bolts do equal damage to the bow. When combined with Trueshot, the range is increased. When combined with Curse of Encumbering, the range is decreased. When combined with Multishot, it instead creates a spread of bolts that spray in a fan from the attacker in the direction they are looking. The spread bolts have reduced default range and damage.
 
 **Maximum Level:** 1
 
@@ -522,6 +519,13 @@ _Repeating will prioritize loading tipped and spectral arrows over normal arrows
 **Maximum Level:** 7
 
 **Scaling:** +1 Arrow (per level)
+
+### Repulsion
+**Custom Tags:** `{CustomEnchantments:[{id:"repulsion",lvl:1b}]}`
+
+**Description:** While charging this Crossbow, knock enemies away from you. Melee Enchantments and effects from the Repulsion crossbow are applied.
+
+**Maximum Level:** 1
 
 ### Current
 **Custom Tag:** `{CustomEnchantments:[{id:"current",lvl:1b}]}`
@@ -612,12 +616,46 @@ _Normal Infinity does not have this effect on consumables. This special version 
 ## Curse Enchantments
 These are curse enchantments.
 
+### Curse of Clumsiness
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_clumsiness",lvl:1b}]}`
+
+**Description:** The wearer or holder takes additional fall damage.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Fall Damage (per level)
+
+### Curse of Drowning
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_drowning",lvl:1b}]}`
+
+**Description:** The wearer or holder will take 2 drowning damage every 5 seconds they are touching water.
+
+**Maximum Level:** 1
+
 ### Curse of Encumbering
 **Custom Tag:** `{CustomEnchantments:[{id:"curse_encumbering",lvl:1b}]}`
 
 **Description:** Unique to bows and crossbows. Arrows fired from the weapon have half the velocity (their damage is unaffected).
 
 **Maximum Level:** 1
+
+### Curse of Flammability
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_flammability",lvl:1b}]}`
+
+**Description:** The wearer or holder takes additional fire and lava damage.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Fire Damage (per level)
+
+### Curse of Jinxing
+**Custom Tag:** `{CustomEnchantments:[{id:"curse_jinxing",lvl:1b}]}`
+
+**Description:** The wearer or holder takes additional magic damage. (Poison and Wither)
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Magic Damage (per level)
 
 ### Curse of Malevolence
 **Custom Tag:** `{CustomEnchantments:[{id:"curse_malevolence",lvl:1b}]}`
@@ -631,9 +669,18 @@ These are curse enchantments.
 
 **Description:** Consuming the durability of this item deals damage to the user. This damage is negated by all sources of damage resistance. The damage is only taken when the durability is consumed.
 
-**Maximum Level:** 5
+**Maximum Level:** 10
 
-**Scaling:** +2 Damage
+**Scaling:** +1 Damage
+
+### Curse of Rusting
+**Custom Tag:** `{MaxDamage:100,CustomEnchantments:[{id:"curse_rusting",lvl:1b}]}`
+
+**Description:** Every 10 seconds this item takes durability damage. This only happens while the item is in your armor, hotbar, or offhand slots. Unbreaking has a chance to negate the drain, equal to its normal scaling on tools. The item will only drain durability to the value MaxDamage is set to. If MaxDamage is not set, the item will not drain.
+
+**Maximum Level:** 10
+
+**Scaling:** +1 Durability Damage (per level)
 
 ### Curse of Shattering
 **Custom Tag:** `{CustomEnchantments:[{id:"curse_shattering",lvl:1b}]}`
