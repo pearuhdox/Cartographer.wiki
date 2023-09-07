@@ -41,7 +41,7 @@ Place all applied potion effects inside the ApplyEffects nbt data, in identical 
 While an enemy is Bleeding, it takes damage every second, equal to the amount/potency of Bleeding. When Bleeding damage is taken, the remaining amount of Bleeding is cut in half. When Bleeding is added to a mob, it will add onto any existing Bleeding.
 
 ## Infection
-While an enemy is Infected, it takes 2 damage every second. Infected enemies are weakened and slowed depending on how much health they are missing. When an Infected enemy dies, it will spread Infection to the closest 2 (not currently Infected) enemies within 6 blocks. (The duration of the spread will be shared from the remaining time of Infection on the original mob.) If there are no enemies to spread it to, it deals 6 damage in a small AoE (3 block radius) instead.
+While an enemy is Infected, it takes 2 damage every second. When an Infected enemy dies, it will spread Infection to the closest 2 (not currently Infected) enemies within 6 blocks. (The duration of the spread will be shared from the remaining time of Infection on the original mob.) If there are no enemies to spread it to, it deals 6 damage in a small AoE (3 block radius) instead. Enemies Infection spreads to are briefly slowed and weakened (3 Second Duration, Slowness and Weakness 1)
 
 ## Possession
 When an enemy is possessed, it becomes blinded for 3 seconds. When the blind expires, the target attacks the nearest hostile mob to it for 6 seconds. Possessed mobs also move 20% faster.
