@@ -250,6 +250,11 @@ Traits are addons to active abilities that add additional effects to an active a
 ## Stat Traits
 Traits that modify stats on mobs (relating to abilities)
 
+### No Scaling
+`summon zombie ~ ~1 ~ {Tags:["ca.no_scaling"]}`
+
+**Effect:** Removes the scaling added by active abilities, setting any and all ability scaling to 100%. (Before modifications from other traits).
+
 ### Ability Damage
 **Custom Tags:**
 `summon zombie ~ ~1 ~ {Tags:["ca.ability_dmg+"]}`
