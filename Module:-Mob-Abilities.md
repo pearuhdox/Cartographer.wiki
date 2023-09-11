@@ -330,7 +330,7 @@ Traits that trigger when the player is hit by an ability.
 ### Overloading
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.overloading"]}`
 
-**Effect:** Mob abilities create electric strikes around attacked players. The fields deal damage and inflict Mining Fatigue and Slowness when hit by them.
+**Effect:** Mob abilities create electric strikes around attacked players. The fields deal damage and inflict Mining Fatigue when hit by them.
 
 ### Horrifying
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.horrifying"]}`
