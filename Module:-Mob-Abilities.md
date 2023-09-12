@@ -291,15 +291,19 @@ Traits that modify stats on mobs (relating to abilities)
 
 *Ability Haste Plus:* 25% Faster Cooldowns
 
-*Ability Haste Plus Plus:* 50% Faster Cooldowns
+*Ability Haste ++:* 50% Faster Cooldowns
 
-*Ability Haste Plus Plus Plus:* 100% Faster Cooldowns
+*Ability Haste +++:* 100% Faster Cooldowns
 
 *Ability Haste Minus:* 25% Slower Cooldowns
 
-*Ability Haste Minus Minus:* 50% Slower Cooldowns
+*Ability Haste --:* 50% Slower Cooldowns
 
-*Ability Haste Minus Minus Minus:* 100% Slower Cooldowns
+*Ability Haste ---:* 100% Slower Cooldowns
+
+### Ignore (Other) Traits
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.ignore_traits_active"]}` `summon zombie ~ ~1 ~ {Tags:["ca.ignore_traits_death"]}`
+Abilities (either active or death abilities) will ignore the traits (except ones above) when running the ability. (Traits will still proc in other ways based on other tags)
 
 ### Knockback
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.knockback"]}`
