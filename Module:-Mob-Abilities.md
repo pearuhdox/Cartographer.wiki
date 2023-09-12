@@ -305,7 +305,8 @@ Traits that modify stats on mobs (relating to abilities)
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.ignore_traits_active"]}` 
 
 `summon zombie ~ ~1 ~ {Tags:["ca.ignore_traits_death"]}`
-Abilities (either active or death abilities) will ignore the traits (except ones above) when running the ability. (Traits will still proc in other ways based on other tags)
+
+**Effect:** Abilities (either active or death abilities) will ignore the traits (except ones above) when running the ability. (Traits will still proc in other ways based on other tags)
 
 ### Knockback
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.knockback"]}`
