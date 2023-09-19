@@ -250,6 +250,11 @@ Traits are addons to active abilities that add additional effects to an active a
 ## Stat Traits
 Traits that modify stats on mobs (relating to abilities)
 
+### Can Despawn
+`summon zombie ~ ~1 ~ {Tags:["ca.can_despawn"]}`
+
+**Effect:** The enemy will auto despawn after 40 seconds of not finding a single target.
+
 ### No Scaling
 `summon zombie ~ ~1 ~ {Tags:["ca.no_scaling"]}`
 
