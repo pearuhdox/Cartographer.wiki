@@ -526,10 +526,20 @@ Horrifying will create a zone that horrifies everyone within while they stand wi
 
 **Effect:** When the enemy dies, they spawn in a Spectre where they die. Spectres are powerful entities with high stats and custom abilities. The mob summoned is dependent on the mob spawn egg in the offhand.
 
-### Brutal Blood
-**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.brutal_blood"]}`
+### Bloodthirst
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.blood"]}`
 
-**Effect:** When the enemy dies, all enemies within 16 blocks gain +10% Melee Attack Damage, and are healed for 4 health. This buff can stack up to +100% Attack Damage.
+**Effect:** When the enemy dies, the closest 5 enemies within 16 blocks are healed for 4 health. Additional effects can be provided using alternate tags to ca.blood (listed below). These are used instead of ca.blood.
+
+`ca.blood_b` (Brutal) - The mob gains one stack of Brutality (10% Attack Damage) (Maxes at 10 stacks, 100%)
+
+`ca.blood_r` (Relentless) - The mob gains one stack of Unrelenting (5% Speed) (Maxes at 10 stacks, 50%)
+
+`ca.blood_s` (Sacrificial) - The mob gains one stack of Sacrificial (+1 Absorption Health) (Maxes at 10 Stacks, 10 Absorption Health)
+
+`ca.blood_d` (Devious) - The mob cleanses all debuffs (Does not stack)
+
+`ca.blood_a` (Alchemic) - The mob gains whatever potion effects were in the dying mob's offhand. (Does not stack)
 
 ### Relentless Blood
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.relentless_blood"]}`
