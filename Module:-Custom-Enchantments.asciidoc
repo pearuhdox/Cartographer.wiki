@@ -344,7 +344,7 @@ _Echo is not compatible with Evocation. When combined with Evocation, Evocation 
 
 **Maximum Level:** 4
 
-**Scaling:** 1 Charge Maximum | +1 Charge (per extra level)
+**Scaling:** +1 Charge Cap (per level).
 
 ### Evocation
 **Custom Tag:** `{CustomEnchantments:[{id:"evocation",lvl:1b}]}`
