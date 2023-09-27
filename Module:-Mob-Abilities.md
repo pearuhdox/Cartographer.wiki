@@ -579,6 +579,11 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 
 **Effect:** The enemy afflicts traits on basic attacks (melee and ranged) as if they were ability activations.
 
+### Trail
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.trail"]}`
+
+**Effect:** The enemy leaves behind Area Effect Clouds as it chases a player. The clouds have whatever potion effects are in the potion in the mob's offhand slot. Mobs are _not_ immune to their own trails.
+
 ### Prevent Effects
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.prevent_effects"]}`
 
