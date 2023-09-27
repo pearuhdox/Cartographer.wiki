@@ -486,7 +486,7 @@ Death abilities are abilities that trigger when the enemy is killed. Enemies wit
 ### Bloodthirst
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.blood"]}`
 
-**Effect:** When the enemy dies, the closest 5 enemies within 16 blocks are healed for 4 health. Additional effects can be provided using alternate tags to ca.blood (listed below). These are used instead of ca.blood.
+**Effect:** When the enemy dies, the closest 5 enemies within 16 blocks are healed for 4 health. Additional effects can be provided using alternate tags to ca.blood (listed below). These are used in addition to ca.blood.
 
 `ca.blood_b` (Brutal) - The mob gains one stack of Brutality (10% Attack Damage) (Maxes at 10 stacks, 100%)
 
