@@ -340,6 +340,8 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 
 **Description:** The weapon stores Echo charges. When a melee attack is made, a charge is consumed to instantly refresh your attack cooldown. Charges are restored out of combat, or 1 when an enemy is killed. Additionally, while the player has a charge, they have 20% Knockback Resistance. When the player has no charges, they instead have a 25% Attack Speed Penalty.
 
+_Echo is not compatible with Evocation. When combined with Evocation, Evocation will not work._
+
 **Maximum Level:** 4
 
 **Scaling:** 1 Charge Maximum | +1 Charge (per extra level)
@@ -347,11 +349,13 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 ### Evocation
 **Custom Tag:** `{CustomEnchantments:[{id:"evocation",lvl:1b}]}`
 
-**Description:** 'Special' attacks (sprint attacks, critical hits, or sneaking attacks) create Evoker Fangs directed away from you. The pattern of fangs made is dependent on the type of special attack used. Special attacks briefly reduce attack speed. Evoker fangs will inflict non-damage effects (such as Fire Aspect) of other enchantments on the Evocation weapon.
+**Description:** The weapon stores Evocation charges. Critical, Sneak, or Sprint attacks create Evoker Fangs in front of you, costing 1 charge. The pattern of fangs made is dependent on the type of attack used. Evoker fangs will inflict non-damage effects (such as Fire Aspect) of other enchantments on the Evocation weapon. Charges are restored out of combat, or one for every 3 mob kills.
 
-**Maximum Level:** 3
+_Evocation is not compatible with Echo. When combined with Echo, Evocation will not work._
 
-**Scaling:** 2 Second Delay Fang Traps (-0.5 Seconds per extra level)
+**Maximum Level:** 4
+
+**Scaling:** +1 Charge Cap (per level).
 
 ### Executioner
 **Custom Tag:** `{CustomEnchantments:[{id:"executioner",lvl:1b}]}`
