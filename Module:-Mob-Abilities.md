@@ -7,9 +7,9 @@ Additionally, if it is an "active" ability, it will need to be given the tag "ca
 
 Examples:
 
-`summon zombie ~ ~1 ~ {Tags:["ca.breaker"]}` summons a basic zombie with the "breaker" ability.
+`summon zombie ~ ~1 ~ {Tags:["ca.breaker"]}` summons a basic zombie with the "Breaker" passive ability.
 
-`summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.has_active"]}` summons a basic zombie with the "nova" ability. ("ca.has_active" must also be applied, as this is an active ability.)
+`summon zombie ~ ~1 ~ {Tags:["ca.nova","ca.has_active"]}` summons a basic zombie with the "Nova" active ability. ("ca.has_active" must also be applied, as this is an active ability.)
 
 A mob may only have one "Active" ability at a time.
 A mob may also only have one "Death" ability at a time.
