@@ -567,7 +567,7 @@ Passive abilities are abilities that trigger and affect the enemy at all times.
 **Custom Tag:** `summon zombie~ ~1 ~ {Tags:["ca.mount"]}`
 **Custom Tag:** `summon zombie~ ~1 ~ {Tags:["ca.pickup"]}`
 
-**Effect:** The enemy picks up or mounts a nearby enemy near them. Enemies can only pickup enemies with the tag 'ca.mob_pickup_able', and can only mount mobs with the tag 'ca.mob_mount_able'
+**Effect:** The enemy picks up or mounts a nearby enemy near them. Enemies can only pickup enemies with the tag 'ca.pickup_able', and can only mount mobs with the tag 'ca.mount_able'
 
 ### Summon Swap
 **Custom Tag:** `summon evoker ~ ~1 ~ {Tags:["ca.summon_swap"]}`
