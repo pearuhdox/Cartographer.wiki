@@ -79,7 +79,7 @@ Colossus will scale like Mimics, but to less severe degree. Their attack damage 
 
 **Enrage:** Accelerates Charge (Gains 1 Charge Recast), Can Break Blocks, Gains 30 Seconds of Speed I
 
-### Greed
+### Colossus of Greed
 **Health:** 50 (25 Hearts)
 
 **Resistances:** 40% Damage Resistance to Projectiles
