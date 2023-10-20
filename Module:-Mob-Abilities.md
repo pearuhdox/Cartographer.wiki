@@ -123,10 +123,6 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Attack Damage:** 500% (of total Attack Damage)
 
-_The above metric is equivalent to any explosion in the game. For reference, 3 is a standard Creeper explosion._
-
-**Damage:** 100% (of total Attack Damage) per projectile. (8 Projectiles Total)
-
 ### Orbit
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.orbit","ca.has_active"]}`
 
