@@ -475,9 +475,9 @@ The full list of tags is:
 Death abilities are abilities that trigger when the enemy is killed. Enemies with Death abilities do not drop items. Death effects require the mob to have the `ca.has_death` tag to work.
 
 ### Deathbomb
-**Custom Tags:** `summon creeper ~ ~1 ~ {Tags:["ca.deathbomb"]}`
+**Custom Tags:** `summon creeper ~ ~1 ~ {Tags:["ca.deathbomb","ca.has_death"]}`
 
-**Effect:** Unique to creepers, causes Death Effects to trigger when the creeper explodes rather than on their death. The mob has this trait INSTEAD of ca.has_death.
+**Effect:** Unique to creepers, causes Death Effects to trigger when the creeper explodes rather than on their death. This tag must be applied in addition to ca.has_death and the chosen death tag on the creeper.
 
 ### Bloodthirst
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.has_death","ca.blood"]}`
