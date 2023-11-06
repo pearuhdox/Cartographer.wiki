@@ -54,6 +54,15 @@ While not enchantments, Cartographer's Arcane Notes and Lexica have entries for 
 
 **Maximum Level:** 10
 
+### Riptide
+**Custom Tag:** `{CustomEnchantments:[{id:"riptide",lvl:1b}]}`
+
+**Maximum Supported Level:** 10
+
+**Description:** Replaces the throw attack of a trident with a dash instead. The dash deals damage equal to your attack damage. When out of the water, Riptide still functions, but at half the dash distance. Additionally, when used in quick succession, Riptide dashes cover less distances (up to 5 stacks of reduced dash distance). When you hit an enemy with the dash, you will not take damage if it is a melee mob.
+
+**Scaling:** Gains additional dash distance and momentum (per level). [It is hard to quantify the distance since it is inconsistent between levels.]
+
 ### Thorns
 **Custom Tag:** `{CustomEnchantments:[{id:"thorns",lvl:1b}]}`
 
@@ -204,6 +213,15 @@ _When striking a mob that is immune to fire, Cauterize adds damage equal to Sing
 **Maximum Level:** 10
 
 **Scaling:** +5% Max Health Per Second (Duration Equals Level)
+
+### Lightborn
+**Custom Tags:** `{CustomEnchantments:[{id:"lightborn",lvl:1b}]}`
+
+**Description:** When you kill a mob, you have a chance to place a torch from your inventory in front of you.
+
+**Maximum Level:** 7
+
+**Scaling:** +15% Chance on kill (per level)
 
 ### Momentum
 **Custom Tags:** `{CustomEnchantments:[{id:"momentum",lvl:1b}]}`
@@ -388,6 +406,15 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 **Maximum Level:** 5
 
 **Scaling:** +1 Damage [per debuff] (per level)
+
+### Lethality
+**Custom Tags:** `{CustomEnchantments:[{id:"lethality",lvl:1b}]}`
+
+**Description:** The weapon's critical attacks deal additional damage.
+
+**Maximum Level:** 10
+
+**Scaling:** +10% Attack Damage on Critical Hits [Applied before the critical hit multiplier.] (per level)
 
 ### Singe
 **Custom Tag:** `{CustomEnchantments:[{id:"singe",lvl:1b}]}`
