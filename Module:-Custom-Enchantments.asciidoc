@@ -187,6 +187,15 @@ _When striking a mob that is immune to fire, Cauterize adds damage equal to Sing
 
 **Scaling:** +20% Attack Damage Maximum (per level)
 
+### Gravity
+**Custom Tags:** `{CustomEnchantments:[{id:"gravity",lvl:1b}]}`
+
+**Description:** When the holder or wearer would take fall damage near a mob, the mobs nearby take a percentage of the fall damage instead, and the player takes no fall damage.
+
+**Maximum Level:** 8
+
+**Scaling:** +25% of the fall damage is inflicted to mobs (per level of enchant).
+
 ### Lifesteal
 **Custom Tags:** `{CustomEnchantments:[{id:"lifesteal",lvl:1b}]}`
 
@@ -335,28 +344,6 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 
 **Scaling:** +2.5 Damage (per level)
 
-### Echo
-**Custom Tag:** `{CustomEnchantments:[{id:"echo",lvl:1b}]}`
-
-**Description:** The weapon stores Echo charges. When a melee attack is made, a charge is consumed to instantly refresh your attack cooldown. Charges are restored out of combat, or 1 when an enemy is killed. Additionally, while the player has a charge, they have 20% Knockback Resistance. When the player has no charges, they instead have a 25% Attack Speed Penalty.
-
-_Echo is not compatible with Evocation. When combined with Evocation, Evocation will not work._
-
-**Maximum Level:** 4
-
-**Scaling:** +1 Charge Cap (per level).
-
-### Evocation
-**Custom Tag:** `{CustomEnchantments:[{id:"evocation",lvl:1b}]}`
-
-**Description:** The weapon stores Evocation charges. Critical, Sneak, or Sprint attacks create Evoker Fangs in front of you, costing 1 charge. The pattern of fangs made is dependent on the type of attack used. Evoker fangs will inflict non-damage effects (such as Fire Aspect) of other enchantments on the Evocation weapon. Charges are restored out of combat, or one for every 3 mob kills.
-
-_Evocation is not compatible with Echo. When combined with Echo, Evocation will not work._
-
-**Maximum Level:** 4
-
-**Scaling:** +1 Charge Cap (per level).
-
 ### Executioner
 **Custom Tag:** `{CustomEnchantments:[{id:"executioner",lvl:1b}]}`
 
@@ -411,14 +398,62 @@ _Evocation is not compatible with Echo. When combined with Echo, Evocation will 
 
 **Scaling:** +1 Damage (Level 1) | +0.5 Damage (per additional level)
 
-### Surging Strike
-**Custom Tag:** `{CustomEnchantments:[{id:"surging_strike",lvl:1b}]}`
+## Melee Charge Count Enchantments
 
-**Description:** Melee attacks with this weapon pierce enemies up to 4 blocks away, dealing damage to enemies behind the target. Sprint attacks increase the distance of the pierce effect to 7 blocks. Melee on hit enchantments (such as Fire Aspect) are applied to all enemies hit.
+### Echo
+**Custom Tag:** `{CustomEnchantments:[{id:"echo",lvl:1b}]}`
 
-**Maximum Level:** 3
+**Description:** The weapon stores Echo charges. When a melee attack is made, a charge is consumed to instantly refresh your attack cooldown. Charges are restored out of combat, or 1 when an enemy is killed. Additionally, while the player has a charge, they have 20% Knockback Resistance. When the player has no charges, they instead have a 25% Attack Speed Penalty.
 
-**Scaling:** 50%/67%/75% pierce damage (based on level) [percentage of sword's attack damage]
+_Echo is not compatible with any other charge count based melee enchantments._
+
+**Maximum Level:** 4
+
+**Scaling:** +1 Charge Cap (per level).
+
+### Evocation
+**Custom Tag:** `{CustomEnchantments:[{id:"evocation",lvl:1b}]}`
+
+**Description:** The weapon stores Evocation charges. Critical, Sneak, or Sprint attacks create Evoker Fangs in front of you, costing 1 charge. The pattern of fangs made is dependent on the type of attack used. Evoker fangs will inflict non-damage effects (such as Fire Aspect) of other enchantments on the Evocation weapon. Charges are restored out of combat, or one for every 3 mob kills.
+
+Evocation is not compatible with any other charge count based melee enchantments._
+
+**Maximum Level:** 4
+
+**Scaling:** +1 Charge Cap (per level).
+
+### Sweeping
+**Custom Tag:** `{CustomEnchantments:[{id:"sweeping",lvl:1b}]}`
+
+**Description:** The weapon stores Sweeping charges. Normal and Sneak attacks cost 1 charge to do a sweep attack instead. The sweep deals 80% of your attack damage stat to all mobs that are not the primary target. 1 Sweeping Charge is restored per mob kill, and every charge is restored while out of combat.
+
+_Sweeping is not compatible with any other charge count based melee enchantments._
+
+**Maximum Level:** 4
+
+**Scaling:** +1 Charge Cap (per level).
+
+### Slamming
+**Custom Tag:** `{CustomEnchantments:[{id:"slamming",lvl:1b}]}`
+
+**Description:** The weapon stores Slamming charges. Critical attacks cost 1 charge to do a slam attack instead. The attack hits all enemies near the primary target for 80% of your attack damage stat (not the total critical damage). 1 Slamming Charge is restored per mob kill, and every charge is restored while out of combat.
+
+_Slamming is not compatible with any other charge count based melee enchantments._
+
+**Maximum Level:** 4
+
+**Scaling:** +1 Charge Cap (per level).
+
+### Thrusting
+**Custom Tag:** `{CustomEnchantments:[{id:"thrusting",lvl:1b}]}`
+
+**Description:** The weapon stores Thrusting charges. Normal and Sprint attacks cost 1 charge to do a thrust attack instead. The attack hits all enemies near in a line behind the hit target for 80% of your attack damage stat. When sprinting, the range of this attack is increased considerably. 1 Thrusting Charge is restored per mob kill, and every charge is restored while out of combat.
+
+_Thrusting is not compatible with any other charge count based melee enchantments._
+
+**Maximum Level:** 4
+
+**Scaling:** +1 Charge Cap (per level).
 
 ## Ranged Enchantments
 Ranged Enchantments are enchantments that apply to projectiles from ranged weapons (Bows, Crossbows, and Tridents).
