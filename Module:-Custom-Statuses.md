@@ -46,10 +46,10 @@ When an enemy is Charmed, it becomes blinded for 1 second. When the blind expire
 ## Infection
 While an enemy is Infected, it takes 1.5 damage every second. When an Infected enemy dies, it will spread Infection to the closest 2 (not currently Infected) enemies within 6 blocks. (The duration of the spread will be shared from the remaining time of Infection on the original mob.) If there are no enemies to spread it to, it deals 6 damage in a small AoE (3 block radius) instead. Enemies Infection spreads to are briefly slowed and weakened (3 Second Duration, Slowness and Weakness 1). They also take a tick (1.5 damage) of Infection damage.
 
-## Morphed
-While an enemy is Morphed, it is briefly turned into a Chicken with matching Health. If killed as a chicken, it drops cooked meat. It stays turned for the specified duration, and if not killed, is reverted back to the original mob it was, with the health it still had.
+## Polymorphed
+While an enemy is Polymorphed, it is briefly turned into a Chicken with matching Health. If killed as a chicken, it drops cooked meat. It stays turned for the specified duration, and if not killed, is reverted back to the original mob it was, with the health it still had.
 
-Morphed cannot be applied to an enemy for a short time after they de-morph.
+Polymorphed cannot be applied to an enemy for a short time after they de-transform.
 
 ## Oiled
 While an enemy is Oiled, nothing happens immediately. If an enemy is lit on fire while Oiled, they will ignite the Oiled effect. The effect will gain the same duration as the fire tick, and deal additional damage to the mob on each fire tick equivalent to the level of Oiled. As long as the mob stays on fire, Oiled will continue to damage the mob even if the duration of the effect would otherwise have ended.
