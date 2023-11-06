@@ -33,18 +33,29 @@ Place all applied potion effects inside the ApplyEffects nbt data, in identical 
 ## Bleeding
 While an enemy is Bleeding, it takes damage every second, equal to the amount/potency of Bleeding. When Bleeding damage is taken, the remaining amount of Bleeding is cut in half. When Bleeding is added to a mob, it will add onto any existing Bleeding.
 
+## Brittle
+When an enemy is Brittle, an amount of damage appears above their head. Taking that damage before the effect expires activates Brittle, which will then damage the mob and close nearby mobs, and remove the effect. The amount of damage required to trigger the activation, and the damage Brittle does are dependent on the effect's level. (2x the level to activate, and 1.5x the level for the damage received.)
+
 ## Exposed
 Enemies with Exposed take additional damage, based on the level of the effect.
 Exposed enemies take 10% additional damage per level.
 
+## Charmed
+When an enemy is Charmed, it becomes blinded for 1 second. When the blind expires, the target attacks the nearest hostile mob to it for the specified duration. Charmed mobs move 100% faster for the first second of the effect, then they move 40% faster until the effect expires. Charmed Creepers will instead instantly start to blow up. Charmed cannot be applied again to an enemy for a short time after the effect wears off.
 
 ## Infection
 While an enemy is Infected, it takes 1.5 damage every second. When an Infected enemy dies, it will spread Infection to the closest 2 (not currently Infected) enemies within 6 blocks. (The duration of the spread will be shared from the remaining time of Infection on the original mob.) If there are no enemies to spread it to, it deals 6 damage in a small AoE (3 block radius) instead. Enemies Infection spreads to are briefly slowed and weakened (3 Second Duration, Slowness and Weakness 1). They also take a tick (1.5 damage) of Infection damage.
 
-## Possession
-When an enemy is possessed, it becomes blinded for 3 seconds. When the blind expires, the target attacks the nearest hostile mob to it for 6 seconds. Possessed mobs also move 20% faster.
+## Morphed
+While an enemy is Morphed, it is briefly turned into a Chicken with matching Health. If killed as a chicken, it drops cooked meat. It stays turned for the specified duration, and if not killed, is reverted back to the original mob it was, with the health it still had.
 
-To make a mob Possessed, set its "ca.possess_time" score to 1.
+Morphed cannot be applied to an enemy for a short time after they de-morph.
+
+## Oiled
+While an enemy is Oiled, nothing happens immediately. If an enemy is lit on fire while Oiled, they will ignite the Oiled effect. The effect will gain the same duration as the fire tick, and deal additional damage to the mob on each fire tick equivalent to the level of Oiled. As long as the mob stays on fire, Oiled will continue to damage the mob even if the duration of the effect would otherwise have ended.
+
+## Shackled
+While an enemy is Shackled, 25% of the damage it takes will also be dealt to any *other* Shackled mob within 20 blocks.
 
 ## Shocking
 While an enemy is Shocked, it takes 1 damage every second. When it takes damage from Shocked, it also deals 0.5 damage to the closest 3 mobs within 3.5 blocks. Every third damage tick, it stuns itself for 0.75 seconds and knocking back the neighboring targets.
@@ -58,50 +69,87 @@ While an enemy is Stunned, it cannot move, attack, or cast an active ability. An
 
 Additionally, all knockback the stunned target receives is inflicted at the end of the stun effect.
 
-## Morph
-While an enemy is Morphed, it is briefly turned into a Chicken with matching Health. If killed as a chicken, it drops cooked meat. It stays turned for 4 seconds, and if not killed, is reverted back to the original mob it was, with the health it still had.
-
-Morph can only trigger one time on an entity, and cannot trigger again.
-
 # Custom Effect Application
 With Custom Statuses, items can be made to apply both vanilla and custom effects when they are used to attack mobs.
 
-To add this behavior to an item for custom status effects, an example of each syntax is provided here:
+To add this behavior to an item for custom status effects, an example of each syntax is provided here. Duration is set in ticks, and amplifier is equivalent to vanilla (0b is level 1).
 
-`/give @s diamond_sword{StatusInflict:[{Id:"bleeding",Amount:5}]}` (Amount is the tick of bleeding damage, which decays in half each time it damages)
+`/give @s splash_potion{apply_status:[{Id:"bleeding",amplifier:4b}]}` (Amplifier is the total bleed added, where 0b is 1 stack, and +1 stack per level.)
 
-`/give @s diamond_sword{StatusInflict:[{Id:"shocking",Duration:5}]}` (Duration is the time of the effect, in seconds)
+`/give @s diamond_sword{apply_status:[{Id:"shocked",duration:100}]}`
 
-`/give @s diamond_sword{StatusInflict:[{Id:"infection",Duration:5}]}` (Duration is the time of the effect, in seconds)
+`/give @s diamond_sword{apply_status:[{Id:"infected",duration:5}]}`
 
-`/give @s diamond_sword{StatusInflict:[{Id:"cloaking",Duration:5}]}` (Duration is the time of the effect, in seconds)
+`/give @s diamond_sword{apply_status:[{Id:"cloaked",duration:5}]}`
 
-`/give @s diamond_sword{StatusInflict:[{Id:"stun",Duration:1,Chance:50}]}` (Duration is the time of the effect, in seconds. Chance is the chance of triggering, where 100 is 100%)
+`/give @s diamond_sword{apply_status:[{Id:"stunned",duration:20}]}`
 
-`/give @s diamond_sword{StatusInflict:[{Id:"possession",Chance:50}]}` (Chance is the chance of triggering, where 100 is 100%)
+`/give @s diamond_sword{apply_status:[{Id:"charmed",duration:120}]}`
 
-`/give @s diamond_sword{StatusInflict:[{Id:"morph",Chance:50}]}` (Chance is the chance of triggering, where 100 is 100%)
+`/give @s diamond_sword{apply_status:[{Id:"morphed",duration:100}]}`
 
-`/give @s diamond_sword{StatusInflict:[{Id:"expose",Duration:3,Amplifier:2}]}` (Duration is the time of the effect, in seconds. Amplifier is the level of Expose, where 1 is level 1, aka 10% more damage.)
+`/give @s diamond_sword{apply_status:[{Id:"exposed",duration:120,amplifier:1b}]}`
 
-On splash or lingering potions the structure of the data is similar, but the NBT is called "CustomStatuses". Potions also have two additional background effects, "fire" and "entropy". Fire will apply fire tick to the hit mobs, and Entropy will apply basic damage (unlike Instant Health/Damage):
+On splash or lingering potions the structure of the data is similar, but the NBT is called "custom_statuses". Potions also have two additional background effects, "fire" and "entropy". Fire will apply fire tick to the hit mobs, and Entropy will apply basic damage (unlike Instant Health/Damage):
 
-`/give @s splash_potion{CustomStatuses:[{Id:"bleeding",Amount:5}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"bleeding",amplifier:4b}]}` (Amplifier is the total bleed added, where 0b is 1 stack, and +1 stack per level.)
 
-`/give @s splash_potion{CustomStatuses:[{Id:"shocking",Duration:5}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"shocked",duration:100}]}`
 
-`/give @s splash_potion{CustomStatuses:[{Id:"infection",Duration:5}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"infected",duration:5}]}`
 
-`/give @s splash_potion{CustomStatuses:[{Id:"cloaking",Duration:5}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"cloaked",duration:5}]}`
 
-`/give @s splash_potion{CustomStatuses:[{Id:"stun",Duration:1,Chance:50}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"stunned",duration:20}]}`
 
-`/give @s splash_potion{CustomStatuses:[{Id:"possession",Chance:50}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"charmed",duration:120}]}`
 
-`/give @s splash_potion{CustomStatuses:[{Id:"morph",Chance:50}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"morphed",duration:100}]}`
 
-`/give @s splash_potion{CustomStatuses:[{Id:"expose",Duration:3,Amplifier:2}]}`
+`/give @s splash_potion{custom_statuses:[{Id:"exposed",duration:120,amplifier:1b}]}`
 
-`/give @s splash_potion{CustomStatuses:[{Id:"fire",Duration:5}]}` (Duration is the length of fire tick inflicted, in seconds)
+`/give @s splash_potion{custom_statuses:[{Id:"fire",duration:100}]}` (Duration is the length of fire tick inflicted, in ticks)
 
-`/give @s splash_potion{CustomStatuses:[{Id:"entropy",Amount:5}]}` (Amount is damage dealt.)
+`/give @s splash_potion{custom_statuses:[{Id:"entropy",amplifier:5b}]}` (Amplifier is damage dealt, where 0 is 1 damage, and each level is +1 damage.)
+
+In both custom_statuses and apply_status, a percent chance can be given on each effect to make effects not always apply. Without setting this, the chance is set to 100%. Below is an example of an item that has a 50% chance of inflicting Bleeding. A chance value of 50 is equal to 50%. Chances can be set independently for each status.
+
+`/give @s diamond_sword{apply_status:[{Id:"bleeding",amplifier:4b,chance:50}]}`
+
+# Override Flags
+The following tags can be added to items to modify the conditions on which effects (custom and vanilla potion effects) are inficted.
+
+## Melee
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+
+Grants your melee attacks this effect application while wearing or holding an item with this data.
+
+## Ranged
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideRanged:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+
+Grants your melee attacks this effect application while wearing or holding an item with this data.
+
+## Critical Hits
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideCrit:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+
+Grants your melee critical hits this effect application while wearing or holding an item with this data.
+
+## Sneak Attacks
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideSneak:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+
+Grants your melee sneak attacks this effect application while wearing or holding an item with this data.
+
+## Override Sprint
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+
+Grants your melee sprint attacks this effect application while wearing or holding an item with this data.
+
+## Allow Melee Inflict
+**Syntax:** `/give @s bow{AllowMeleeInflict:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+
+Allows a weapon like a bow to inflict its effects on melee hit in addition to ranged hits.
+
+## Allow Offhand Inflict
+**Syntax:** `/give @s leather_helmet{AllowOffhandInflict:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+
+Allows an armor piece to provide Custom Status benefits when placed in the offhand slot.
