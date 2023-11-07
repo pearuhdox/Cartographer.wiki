@@ -655,7 +655,7 @@ The list of allowed tags are (per projectile):
 `ca.sh_empty` (shoots no projectile)
 
 **Additional Parameters:**
-`ca.sh_swap_vex` and `ca.sh_swap_fangs` can be applied to evokers to swap their fang and vex summons with custom projectile summons instead.
+`ca.sh_swap_vex` and `ca.sh_swap_fangs` can be applied to evokers to swap their fang and vex summons with custom projectile summons instead. (You must still apply the ca.sh_custom tag.)
 
 ### Quiver
 **Custom Tag:** `summon skeleton ~ ~1 ~ {Tags:["ca.quiver"]}`
