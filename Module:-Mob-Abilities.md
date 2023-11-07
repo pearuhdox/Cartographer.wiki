@@ -108,6 +108,9 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 ### Hookshot
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.hookshot","ca.has_active"]}`
 
+**Additional Parameters:**
+`ca.faster_hookshot` makes the hookshot drag players in faster.
+
 **Cooldown:** 8 Seconds
 
 **Effect:** The enemy laughs, and winds up an attack. After a brief delay, the enemy shoots a hook in the direction it is facing. Players caught by the hook projectile take damage and are hooked. Over the next 5 seconds or until the hookshot mob attacks the player with a basic attack, the hooked player is dragged towards the mob.
@@ -132,6 +135,16 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Additional Parameters:**
 `ca.inner_ring` and `ca.outer_ring` can be added to the mob to make the orbs orbit in a closer or further radius than normal.
+`ca.center_ring` will add the center ring back in combination with the other ring tags.
+
+**Damage:** 100% (of total Attack Damage)
+
+### Reflect
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.reflect","ca.has_active"]}`
+
+**Cooldown:** 8 Seconds
+
+**Effect:** The enemy charges up, and after a delay, attacks 4 times in a small circle around itself. While doing so, it is invulnerable to arrows and melee attacks.
 
 **Damage:** 100% (of total Attack Damage)
 
@@ -175,6 +188,16 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 **Cooldown:** 12 Seconds
 
 **Effect:** The mob charges up and launches one projectile at the nearest player. The mob launches the projectile with high speed and accuracy. (See the above example and below for custom projectiles)
+
+### Spin Shot
+**Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.spin_shot","ca.has_active","ca.sh_arrow"]}`
+
+**Cooldown:** 12 Seconds
+
+**Effect:** The mob charges up and launches 16 projectiles in a circular pattern.
+
+**Additional Parameters:**
+`ca.rotate_cw` and `ca.rotate_ccw` will change the attack to launch projectiles one at a time in that pattern, in the specified rotation (Clockwise or Counterclockwise)
 
 ### Summoner
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.summoner","ca.has_active"]}`
@@ -312,6 +335,9 @@ Traits that modify stats on mobs (relating to abilities)
 ### Knockback
 **Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.knockback"]}`
 Abilities gain the knockback of the punch or knockback level on the mainhand item of the mob. By default with nothing supplied it is set to Knockback 1.
+
+**Additional Parameters:**
+`ca.invert_kb` reverses the direction of the knockback to be towards the mob.
 
 ## Attack Traits
 Traits that trigger when the player is hit by an ability.
@@ -615,8 +641,11 @@ The list of allowed tags are (per projectile):
 `ca.sh_fireball`
 `ca.sh_dragon_fireball`
 `ca.sh_wither_skull`
+`ca.spit`
+`ca.sh_enderpearl` (only for the Sidearm ability)
 
 (Cartographer Custom Projectiles)
+`ca.sh_boomerang` (shoots Boomerang projectiles)
 `ca.sh_needle` (shoots Needle projectiles)
 `ca.sh_grenade` (shoots Grenade projectiles)
 `ca.sh_magic_missile` (shoots Magic Missile projectiles)
