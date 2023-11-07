@@ -76,80 +76,80 @@ To add this behavior to an item for custom status effects, an example of each sy
 
 `/give @s splash_potion{apply_status:[{Id:"bleeding",amplifier:4b}]}` (Amplifier is the total bleed added, where 0b is 1 stack, and +1 stack per level.)
 
-`/give @s diamond_sword{apply_status:[{Id:"shocked",duration:100}]}`
+`/give @s diamond_sword{apply_status:[{id:"shocked",duration:100}]}`
 
-`/give @s diamond_sword{apply_status:[{Id:"infected",duration:5}]}`
+`/give @s diamond_sword{apply_status:[{id:"infected",duration:5}]}`
 
-`/give @s diamond_sword{apply_status:[{Id:"cloaked",duration:5}]}`
+`/give @s diamond_sword{apply_status:[{id:"cloaked",duration:5}]}`
 
-`/give @s diamond_sword{apply_status:[{Id:"stunned",duration:20}]}`
+`/give @s diamond_sword{apply_status:[{id:"stunned",duration:20}]}`
 
-`/give @s diamond_sword{apply_status:[{Id:"charmed",duration:120}]}`
+`/give @s diamond_sword{apply_status:[{id:"charmed",duration:120}]}`
 
-`/give @s diamond_sword{apply_status:[{Id:"morphed",duration:100}]}`
+`/give @s diamond_sword{apply_status:[{id:"morphed",duration:100}]}`
 
-`/give @s diamond_sword{apply_status:[{Id:"exposed",duration:120,amplifier:1b}]}`
+`/give @s diamond_sword{apply_status:[{id:"exposed",duration:120,amplifier:1b}]}`
 
 On splash or lingering potions the structure of the data is similar, but the NBT is called "custom_statuses". Potions also have two additional background effects, "fire" and "entropy". Fire will apply fire tick to the hit mobs, and Entropy will apply basic damage (unlike Instant Health/Damage):
 
-`/give @s splash_potion{custom_statuses:[{Id:"bleeding",amplifier:4b}]}` (Amplifier is the total bleed added, where 0b is 1 stack, and +1 stack per level.)
+`/give @s splash_potion{custom_statuses:[{id:"bleeding",amplifier:4b}]}` (Amplifier is the total bleed added, where 0b is 1 stack, and +1 stack per level.)
 
-`/give @s splash_potion{custom_statuses:[{Id:"shocked",duration:100}]}`
+`/give @s splash_potion{custom_statuses:[{id:"shocked",duration:100}]}`
 
-`/give @s splash_potion{custom_statuses:[{Id:"infected",duration:5}]}`
+`/give @s splash_potion{custom_statuses:[{id:"infected",duration:5}]}`
 
-`/give @s splash_potion{custom_statuses:[{Id:"cloaked",duration:5}]}`
+`/give @s splash_potion{custom_statuses:[{id:"cloaked",duration:5}]}`
 
-`/give @s splash_potion{custom_statuses:[{Id:"stunned",duration:20}]}`
+`/give @s splash_potion{custom_statuses:[{id:"stunned",duration:20}]}`
 
-`/give @s splash_potion{custom_statuses:[{Id:"charmed",duration:120}]}`
+`/give @s splash_potion{custom_statuses:[{id:"charmed",duration:120}]}`
 
-`/give @s splash_potion{custom_statuses:[{Id:"morphed",duration:100}]}`
+`/give @s splash_potion{custom_statuses:[{id:"morphed",duration:100}]}`
 
-`/give @s splash_potion{custom_statuses:[{Id:"exposed",duration:120,amplifier:1b}]}`
+`/give @s splash_potion{custom_statuses:[{id:"exposed",duration:120,amplifier:1b}]}`
 
-`/give @s splash_potion{custom_statuses:[{Id:"fire",duration:100}]}` (Duration is the length of fire tick inflicted, in ticks)
+`/give @s splash_potion{custom_statuses:[{id:"fire",duration:100}]}` (Duration is the length of fire tick inflicted, in ticks)
 
-`/give @s splash_potion{custom_statuses:[{Id:"entropy",amplifier:5b}]}` (Amplifier is damage dealt, where 0 is 1 damage, and each level is +1 damage.)
+`/give @s splash_potion{custom_statuses:[{id:"entropy",amplifier:5b}]}` (Amplifier is damage dealt, where 0 is 1 damage, and each level is +1 damage.)
 
 In both custom_statuses and apply_status, a percent chance can be given on each effect to make effects not always apply. Without setting this, the chance is set to 100%. Below is an example of an item that has a 50% chance of inflicting Bleeding. A chance value of 50 is equal to 50%. Chances can be set independently for each status.
 
-`/give @s diamond_sword{apply_status:[{Id:"bleeding",amplifier:4b,chance:50}]}`
+`/give @s diamond_sword{apply_status:[{id:"bleeding",amplifier:4b,chance:50}]}`
 
 # Override Flags
 The following tags can be added to items to modify the conditions on which effects (custom and vanilla potion effects) are inficted.
 
 ## Melee
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Grants your melee attacks this effect application while wearing or holding an item with this data.
 
 ## Ranged
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideRanged:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideRanged:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Grants your melee attacks this effect application while wearing or holding an item with this data.
 
 ## Critical Hits
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideCrit:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideCrit:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Grants your melee critical hits this effect application while wearing or holding an item with this data.
 
 ## Sneak Attacks
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideSneak:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideSneak:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Grants your melee sneak attacks this effect application while wearing or holding an item with this data.
 
 ## Override Sprint
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Grants your melee sprint attacks this effect application while wearing or holding an item with this data.
 
 ## Allow Melee Inflict
-**Syntax:** `/give @s bow{AllowMeleeInflict:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s bow{AllowMeleeInflict:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Allows a weapon like a bow to inflict its effects on melee hit in addition to ranged hits.
 
 ## Allow Offhand Inflict
-**Syntax:** `/give @s leather_helmet{AllowOffhandInflict:1b,apply_status:[{Id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s leather_helmet{AllowOffhandInflict:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Allows an armor piece to provide Custom Status benefits when placed in the offhand slot.
