@@ -78,9 +78,9 @@ To add this behavior to an item for custom status effects, an example of each sy
 
 `/give @s diamond_sword{apply_status:[{id:"shocked",duration:100}]}`
 
-`/give @s diamond_sword{apply_status:[{id:"infected",duration:5}]}`
+`/give @s diamond_sword{apply_status:[{id:"infected",duration:100}]}`
 
-`/give @s diamond_sword{apply_status:[{id:"cloaked",duration:5}]}`
+`/give @s diamond_sword{apply_status:[{id:"cloaked",duration:100}]}`
 
 `/give @s diamond_sword{apply_status:[{id:"stunned",duration:20}]}`
 
@@ -96,9 +96,9 @@ On splash or lingering potions the structure of the data is similar, but the NBT
 
 `/give @s splash_potion{custom_statuses:[{id:"shocked",duration:100}]}`
 
-`/give @s splash_potion{custom_statuses:[{id:"infected",duration:5}]}`
+`/give @s splash_potion{custom_statuses:[{id:"infected",duration:100}]}`
 
-`/give @s splash_potion{custom_statuses:[{id:"cloaked",duration:5}]}`
+`/give @s splash_potion{custom_statuses:[{id:"cloaked",duration:100}]}`
 
 `/give @s splash_potion{custom_statuses:[{id:"stunned",duration:20}]}`
 
@@ -117,7 +117,7 @@ In both custom_statuses and apply_status, a percent chance can be given on each 
 `/give @s diamond_sword{apply_status:[{id:"bleeding",amplifier:4b,chance:50}]}`
 
 # Override Flags
-The following tags can be added to items to modify the conditions on which effects (custom and vanilla potion effects) are inficted.
+The following tags can be added to items to modify the conditions on which effects (custom and vanilla potion effects) are inflicted.
 
 ## Melee
 **Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
