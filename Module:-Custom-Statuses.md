@@ -25,9 +25,9 @@ To make a mob blind, give it vanilla Blindness.
 With Custom Statuses, items can be made to apply both vanilla and custom effects when they are used to attack mobs.
 
 To add this behavior to an item for vanilla potion effects, an example of this syntax is provided here:
-`give @s diamond_sword{ApplyEffects:[{Id:2,Duration:80,Amplifier:1b}]}`
+`give @s diamond_sword{apply_effects:[{id:"minecraft:slowness",duration:80,amplifier:1b}]}`
 
-Place all applied potion effects inside the ApplyEffects nbt data, in identical format to how they would be on a custom potion. You can copy the syntax of potion data from a website like MCStacker, so long as it is placed inside of an ApplyEffects:[] data array.
+Place all applied potion effects inside the apply_effects nbt data, in identical format to how they would be on a custom potion. You can copy the syntax of potion data from a website like MCStacker, so long as it is placed inside of an apply_effects:[] data array.
 
 # Negative Statuses (Custom Effects)
 ## Bleeding
