@@ -34,7 +34,7 @@ A mob will only use its active attack if the cooldown is finished, and if there 
 
 **Cooldown:** 20 Seconds
 
-**Effect:** The enemy charges up power, and after a delay, applies Speed II and Resistance II to the three hostile mobs closest to it. In addition, those mobs are temporarily given all on hit traits of the parent mob for a limited time, and deal 50% additional damage as *true* damage (unblockable by resistances or armor). The Augmenter's speed and damage are reduced while charging. If no mob is within range, the Augmenter buffs itself instead. The augmenter will also apply non-hit traits to itself and the 3 mobs within range.
+**Effect:** The enemy charges up power, and after a delay, applies a buff to the three hostile mobs closest to it. These mobs are temporarily given all on hit traits of the parent mob for a limited time (for the first attack it lands), and deal 50% additional damage as *true* damage (unblockable by resistances or armor). The Augmenter's speed and damage are reduced while charging. If no mob is within range, the Augmenter buffs itself instead. The augmenter will also apply non-hit traits to itself and the 3 mobs within range.
 
 ### Barrage
 **Custom Tag:** `summon zombie ~ ~1 ~ {Tags:["ca.barrage","ca.has_active","ca.sh_arrow"]}`
