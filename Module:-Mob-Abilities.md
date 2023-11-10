@@ -641,7 +641,7 @@ The list of allowed tags are (per projectile):
 `ca.sh_fireball`
 `ca.sh_dragon_fireball`
 `ca.sh_wither_skull`
-`ca.spit`
+`ca.sh_spit`
 `ca.sh_enderpearl` (only for the Sidearm ability)
 
 (Cartographer Custom Projectiles)
