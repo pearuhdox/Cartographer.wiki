@@ -561,6 +561,10 @@ _Auto Charge requires "Charged:0b" to be set. Otherwise, the item will not auto 
 
 **Maximum Level:** 1
 
+**Additional Tags:**
+
+KillCount: The number of kills required to reload this weapon (instead of 1).
+
 ### Deadeye
 **Custom Tag:** `{CustomEnchantments:[{id:"deadeye",lvl:1b}]}`
 
@@ -671,6 +675,12 @@ These are other enchantments that do not fit into other categories.
 **Maximum Level:** 1
 
 _Normal Infinity does not have this effect on consumables. This special version must be applied. This custom version of Infinity does not work on bows._
+
+**Additional Tags:**
+
+InfinityCooldown: The time (in ticks) it takes for this item to be ready again.
+InfinityKillCount: The amount of mob kills it takes for this item to be ready again.
+InfinityCharges: The number of uses this item has before it has a cooldown or kill recharge.
 
 ### Soulbound
 **Custom Tags:** `{CustomEnchantments:[{id:"soulbound",lvl:1b}]}`
