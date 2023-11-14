@@ -90,6 +90,12 @@ To add this behavior to an item for custom status effects, an example of each sy
 
 `/give @s diamond_sword{apply_status:[{id:"exposed",duration:120,amplifier:1b}]}`
 
+`/give @s diamond_sword{apply_status:[{id:"brittle",duration:120,amplifier:1b}]}`
+
+`/give @s diamond_sword{apply_status:[{id:"oiled",duration:120,amplifier:1b}]}`
+
+`/give @s diamond_sword{apply_status:[{id:"shackled",duration:120}]}`
+
 On splash or lingering potions the structure of the data is similar, but the NBT is called "custom_statuses". Potions also have two additional background effects, "fire" and "entropy". Fire will apply fire tick to the hit mobs, and Entropy will apply basic damage (unlike Instant Health/Damage):
 
 `/give @s splash_potion{custom_statuses:[{id:"bleeding",amplifier:4b}]}` (Amplifier is the total bleed added, where 0b is 1 stack, and +1 stack per level.)
@@ -107,6 +113,12 @@ On splash or lingering potions the structure of the data is similar, but the NBT
 `/give @s splash_potion{custom_statuses:[{id:"morphed",duration:100}]}`
 
 `/give @s splash_potion{custom_statuses:[{id:"exposed",duration:120,amplifier:1b}]}`
+
+`/give @s splash_potion{custom_statuses:[{id:"brittle",duration:120,amplifier:1b}]}`
+
+`/give @s splash_potion{custom_statuses:[{id:"oiled",duration:120,amplifier:1b}]}`
+
+`/give @s splash_potion{custom_statuses:[{id:"shackled",duration:120}]}`
 
 `/give @s splash_potion{custom_statuses:[{id:"fire",duration:100}]}` (Duration is the length of fire tick inflicted, in ticks)
 
@@ -140,7 +152,7 @@ Grants your melee critical hits this effect application while wearing or holding
 Grants your melee sneak attacks this effect application while wearing or holding an item with this data.
 
 ## Override Sprint
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideSprint:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Grants your melee sprint attacks this effect application while wearing or holding an item with this data.
 
