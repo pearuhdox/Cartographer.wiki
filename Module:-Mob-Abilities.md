@@ -468,7 +468,7 @@ The full list of tags is:
 **Effect:** The mob creates a shield around it that persists until it is attacked again. The shield provides the mob with Resistance 5. The number of plus signs is how many hits the mob is protected from until the shield breaks.
 
 ### Cloaking
-**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.claoking"]}`
+**Custom Tags:** `summon zombie ~ ~1 ~ {Tags:["ca.cloaking"]}`
 
 **Effect:** The mob cloaks itself with the Custom Status effect "Cloaked" for 10 seconds.
 
