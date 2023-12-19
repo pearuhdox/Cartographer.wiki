@@ -149,7 +149,7 @@ _When striking a mob that is immune to fire, Cauterize adds damage equal to Sing
 
 **Maximum Level:** 10
 
-**Scaling:** +1 Attack Damage (per level)
+**Scaling:** +10% Attack Damage (per level)
 
 ### Desperation
 **Custom Tags:** `{CustomEnchantments:[{id:"desperation",lvl:1b}]}`
@@ -158,7 +158,7 @@ _When striking a mob that is immune to fire, Cauterize adds damage equal to Sing
 
 **Maximum Level:** 10
 
-**Scaling:** +1 Attack Damage (per level)
+**Scaling:** +10% Attack Damage (per level)
 
 ### Disengage
 **Custom Tags:** `{CustomEnchantments:[{id:"disengage",lvl:1b}]}`
@@ -378,7 +378,7 @@ Melee Enchantments are enchantments that apply when attacking mobs with a melee 
 
 **Maximum Level:** 3
 
-**Scaling:** +4 Damage (per level)
+**Scaling:** +3 Damage (per level)
 
 ### Frostbite
 **Custom Tag:** `{CustomEnchantments:[{id:"frostbite",lvl:1b}]}`
