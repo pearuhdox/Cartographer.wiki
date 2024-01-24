@@ -132,14 +132,14 @@ In both custom_statuses and apply_status, a percent chance can be given on each 
 The following tags can be added to items to modify the conditions on which effects (custom and vanilla potion effects) are inflicted.
 
 ## Melee
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideMelee:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_boots{HasOverride:1b,OverrideMelee:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
 Grants your melee attacks this effect application while wearing or holding an item with this data.
 
 ## Ranged
-**Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideRanged:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
+**Syntax:** `/give @s diamond_boots{HasOverride:1b,OverrideRanged:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
 
-Grants your melee attacks this effect application while wearing or holding an item with this data.
+Grants your ranged attacks this effect application while wearing or holding an item with this data.
 
 ## Critical Hits
 **Syntax:** `/give @s diamond_sword{HasOverride:1b,OverrideCrit:1b,apply_status:[{id:"bleeding",amplifier:2b}]}`
